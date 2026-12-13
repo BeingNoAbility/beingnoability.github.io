@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <!-- Primary orbital arc gradient (Orbis Azure #137CF5 -> Cyan Accent #0EA5E9) -->
+    <linearGradient id="orbitGrad" x1="18%" y1="12%" x2="86%" y2="88%">
+      <stop offset="0%" stop-color="#137CF5"/>
+      <stop offset="52%" stop-color="#1190EF"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Open orbital arc (240° clockwise from 12 o'clock to 8 o'clock) -->
+  <path d="M 512 150 A 362 362 0 1 1 198.5 693"
+        stroke="url(#orbitGrad)"
+        stroke-width="84"
+        stroke-linecap="round"/>
+
+  <!-- 2. Orbital satellite dot -->
+  <circle cx="146" cy="543" r="43" fill="#0EA5E9"/>
+
+  <!-- 3. Back tilted document card (#38BDF8) -->
+  <g transform="rotate(8.5 540 484)">
+    <rect x="401" y="331" width="278" height="306" rx="46" fill="#38BDF8"/>
+  </g>
+
+  <!-- 4. Front upright document card (#137CF5) -->
+  <rect x="350" y="366" width="280" height="314" rx="46" fill="#137CF5"/>
+
+  <!-- 5. Card details: light-cyan badge dot + white primary bar + light-cyan secondary bar -->
+  <circle cx="430" cy="447" r="23" fill="#BAE6FD"/>
+  <rect x="399" y="523" width="181" height="29" rx="14.5" fill="#FFFFFF"/>
+  <rect x="399" y="591" width="124" height="29" rx="14.5" fill="#BAE6FD"/>
+</svg>
