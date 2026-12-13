@@ -6,9 +6,9 @@
     <meta name="color-scheme" content="light dark" />
     <meta
       name="description"
-      content="BeingNoAbility — Local-first, native-feel open-source software: WebRTC-Gateway, WebRTC-Gateway-GUI, PoolDeck, Orbis, OpenList-Glass, and GoForLinux."
+      content="BeingNoAbility 的手搓软件小窝 — 宅家折腾 NAS、囤番看漫画与随身 Linux 的好用开源小工具集：Orbis、OpenList-Glass、PoolDeck、GoForLinux、WebRTC-Gateway。"
     />
-    <title>BeingNoAbility · 本地优先的跨平台开源工具与自托管生态</title>
+    <title>BeingNoAbility 的手搓小窝 ✦ 好用顺手的个人开源小工具集</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <script>
       (function () {
@@ -35,13 +35,14 @@
             alt="BeingNoAbility"
           />
           <span>BeingNoAbility</span>
+          <span class="brand-lvl" data-i18n="brand.lvl">Lv.0 手搓小窝</span>
         </a>
 
         <nav class="nav-links" aria-label="Primary">
-          <a href="#projects" data-i18n="nav.projects">开源项目</a>
-          <a href="#ecosystem" data-i18n="nav.ecosystem">生态联动</a>
-          <a href="#principles" data-i18n="nav.principles">工程理念</a>
-          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="nav.sponsor">爱发电</a>
+          <a href="#projects" data-i18n="nav.projects">手搓小玩意</a>
+          <a href="#ecosystem" data-i18n="nav.ecosystem">宅家拼图</a>
+          <a href="#principles" data-i18n="nav.principles">一点小执念</a>
+          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="nav.sponsor">请喝奶茶 ♡</a>
         </nav>
 
         <div class="topbar-controls">
@@ -71,118 +72,149 @@
     </header>
 
     <main id="top">
-      <!-- Hero -->
       <section class="hero">
-        <div class="wrap">
-          <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="hero.eyebrow">开源创造 · 本地优先 · 跨端原生手感</span>
-          </div>
-
-          <h1>
-            <span data-i18n="hero.titleLead">打造克制、高速、开箱顺手的</span><br />
-            <span class="grad-text" data-i18n="hero.titleGrad">自托管与跨平台系统工具</span>
-          </h1>
-
-          <p class="hero-lede" data-i18n="hero.lede">
-            你好，我是 BeingNoAbility。专注于用 Rust、Go、Flutter 与 TypeScript 构建零云端劫持、零侵入后端的开源软件——涵盖零客户端 P2P 内网穿透、TrueNAS 纯本地控制台、OpenList 全端原生体验，以及即插即用的 Linux 随身工作站。
-          </p>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">
-              <span data-i18n="hero.ctaProjects">浏览全部项目</span>
-            </a>
-            <a class="btn btn-ghost" href="#quick-launch">
-              <span data-i18n="hero.ctaWebTools">免安装在线工坊</span>
-            </a>
-            <a class="btn btn-ghost" href="https://github.com/BeingNoAbility" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
-              </svg>
-              <span data-i18n="hero.ctaGithub">GitHub 主页</span>
-            </a>
-          </div>
-
-          <div class="stats-grid">
-            <div class="stat-card">
-              <div class="stat-value" data-i18n="stat.projects.val">6 款</div>
-              <div class="stat-label" data-i18n="stat.projects.label">开源核心应用与工具集</div>
+        <div class="wrap hero-layout">
+          <div class="hero-main">
+            <div class="eyebrow">
+              <span class="eyebrow-sparkle">✦</span>
+              <span data-i18n="hero.eyebrow">Lv.0 无能力者的自留地 · Cozy Indie Atelier</span>
             </div>
-            <div class="stat-card">
-              <div class="stat-value" data-i18n="stat.stacks.val">Rust · Go · Flutter · TS</div>
-              <div class="stat-label" data-i18n="stat.stacks.label">系统级性能与原生界面结合</div>
+
+            <h1>
+              <span data-i18n="hero.titleLead">你好呀，欢迎来到我的</span><br />
+              <span class="grad-text" data-i18n="hero.titleGrad">手搓软件小窝</span>
+              <span class="kaomoji">(｡･ω･｡)ﾉ♡</span>
+            </h1>
+
+            <p class="hero-lede" data-i18n="hero.lede">
+              ID 叫 BeingNoAbility（无能力者）。平时喜欢宅家折腾 NAS、装机和囤番看漫画。因为实在受不了臃肿难看的全家桶、动不动就逼人注册的云账号，还有把电脑密密麻麻的小按钮硬塞进手机和电视的反人类设计——干脆利用业余时间，把平时自己每天真正在用的小工具一个个捏出来，顺便开源分享给有同样烦恼的朋友。
+            </p>
+
+            <div class="trait-pills">
+              <span class="trait-pill" data-i18n="trait.1">✦ 囤番 &amp; 本地松鼠党</span>
+              <span class="trait-pill" data-i18n="trait.2">♡ 颜控 · 毛玻璃爱好者</span>
+              <span class="trait-pill" data-i18n="trait.3">♪ 能点一下绝不敲十行命令</span>
             </div>
-            <div class="stat-card">
-              <div class="stat-value" data-i18n="stat.platforms.val">6 大终端</div>
-              <div class="stat-label" data-i18n="stat.platforms.label">桌面 · 手机 · 平板 · Android TV · Web</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value" data-i18n="stat.privacy.val">100% 本地自控</div>
-              <div class="stat-label" data-i18n="stat.privacy.label">零云账号强绑 · 零遥测 · 零侵入</div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                <span data-i18n="hero.ctaProjects">看看我搓了啥 ✦</span>
+              </a>
+              <a class="btn btn-ghost" href="#quick-launch">
+                <span data-i18n="hero.ctaWebTools">网页直接玩 Demo</span>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/BeingNoAbility" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+                </svg>
+                <span data-i18n="hero.ctaGithub">去 GitHub 串门</span>
+              </a>
             </div>
           </div>
+
+          <aside class="atelier-card" aria-label="Atelier Mascot Card">
+            <div class="atelier-top">
+              <div class="atelier-badge">
+                <span class="online-dot"></span>
+                <span data-i18n="atelier.badge">小窝实时状态 · 营业中</span>
+              </div>
+              <span class="version-pill">HP 100%</span>
+            </div>
+
+            <div class="mascot-stage">
+              <button type="button" class="mascot-img-btn" id="mascot-btn" aria-label="Poke sleeping cat">
+                <img
+                  id="mascot-img"
+                  class="mascot-img"
+                  src="assets/mascot-cat.svg"
+                  alt="Sleeping chibi cat on a warm mini NAS"
+                />
+              </button>
+
+              <div class="rpg-stats">
+                <div class="rpg-row">
+                  <span class="rpg-key" data-i18n="rpg.k1">日常状态</span>
+                  <span class="rpg-val" data-i18n="rpg.v1">边补番边修小细节</span>
+                </div>
+                <div class="rpg-row">
+                  <span class="rpg-key" data-i18n="rpg.k2">天敌克星</span>
+                  <span class="rpg-val" data-i18n="rpg.v2">强制登录 / 满屏广告 / 丑界面</span>
+                </div>
+                <div class="rpg-row">
+                  <span class="rpg-key" data-i18n="rpg.k3">当前掉落</span>
+                  <span class="rpg-val" data-i18n="rpg.v3">6 件趁手开源小装备</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="vn-dialogue">
+              <div class="vn-speaker">
+                <span data-i18n="vn.speaker">💬 趴在热乎 NAS 上的猫猫 · 碎碎念</span>
+                <button type="button" class="poke-btn" id="poke-btn" data-i18n="vn.poke">戳一戳 ✦ 换一句</button>
+              </div>
+              <p class="vn-text" id="vn-text">「名字叫「无能力者 (Lv.0)」，没有超能力，只能靠一行行手搓代码通关日常啦。」</p>
+            </div>
+          </aside>
         </div>
       </section>
 
-      <!-- Instant Browser Tools -->
       <section class="quick-strip" id="quick-launch">
         <div class="wrap">
           <div class="strip-panel">
             <div class="strip-head">
-              <h2 class="strip-title" data-i18n="quick.title">浏览器免安装 · 在线即用工坊</h2>
-              <span class="strip-sub" data-i18n="quick.sub">打开网页即可体验交互 Demo 或生成部署配置</span>
+              <h2 class="strip-title" data-i18n="quick.title">✦ 不用装软件 · 点开网页就能直接玩</h2>
+              <span class="strip-sub" data-i18n="quick.sub">不想下安装包？下面这四个网页小工坊打开浏览器就能体验</span>
             </div>
             <div class="quick-grid">
               <a class="quick-link" href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">
                 <div class="quick-link-top">
-                  <span data-i18n="quick.gfl.title">GoForLinux 配方工坊</span>
+                  <span data-i18n="quick.gfl.title">GoForLinux 系统配方屋</span>
                   <span class="quick-arrow" aria-hidden="true">↗</span>
                 </div>
-                <p data-i18n="quick.gfl.desc">浏览器勾选发行版、驱动与软件，一键生成 #r= 配方或 Ventoy 包</p>
+                <p data-i18n="quick.gfl.desc">像点奶茶加料一样勾好系统和常用软件，一键生成装机分享链接</p>
               </a>
 
               <a class="quick-link" href="https://beingnoability.github.io/OpenList-Glass/demo/" target="_blank" rel="noopener">
                 <div class="quick-link-top">
-                  <span data-i18n="quick.olgDemo.title">OpenList-Glass 在线 Demo</span>
+                  <span data-i18n="quick.olgDemo.title">OpenList-Glass 换装试衣间</span>
                   <span class="quick-arrow" aria-hidden="true">↗</span>
                 </div>
-                <p data-i18n="quick.olgDemo.desc">实时切换 Apple HIG / Material 3 / Fluent 2 皮肤与原生相册灯箱</p>
+                <p data-i18n="quick.olgDemo.desc">在线乱戳苹果 / 安卓 / Win11 三套毛玻璃皮肤和丝滑看图灯箱</p>
               </a>
 
               <a class="quick-link" href="https://beingnoability.github.io/OpenList-Glass/#generator" target="_blank" rel="noopener">
                 <div class="quick-link-top">
-                  <span data-i18n="quick.olgGen.title">OpenList-Glass 配置器</span>
+                  <span data-i18n="quick.olgGen.title">网盘两行代码生成器</span>
                   <span class="quick-arrow" aria-hidden="true">↗</span>
                 </div>
-                <p data-i18n="quick.olgGen.desc">可视化定制外观参数，一键复制 CDN 或本地反代 2 行安装代码</p>
+                <p data-i18n="quick.olgGen.desc">挑个顺眼的氛围背景和紧凑度，复制两行代码贴进后台就搞定</p>
               </a>
 
               <a class="quick-link" href="https://beingnoability.github.io/WebRTC-Gateway/guide/config-generator" target="_blank" rel="noopener">
                 <div class="quick-link-top">
-                  <span data-i18n="quick.wrtc.title">WebRTC-Gateway 配置器</span>
+                  <span data-i18n="quick.wrtc.title">连回家配置小助手</span>
                   <span class="quick-arrow" aria-hidden="true">↗</span>
                 </div>
-                <p data-i18n="quick.wrtc.desc">交互式生成公网信令端与内网 Agent 配置文件及官方文档指南</p>
+                <p data-i18n="quick.wrtc.desc">不用背配置参数，填几个空就能生成连回家里电脑的配置单</p>
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Projects Matrix -->
       <section class="section" id="projects">
         <div class="wrap">
           <div class="section-head">
-            <h2 data-i18n="projects.title">开源项目矩阵</h2>
-            <p data-i18n="projects.sub">每一款工具都围绕真实日常痛点打磨，提供跨平台原生安装包与清晰文档。</p>
+            <h2 data-i18n="projects.title">✦ 我手搓的这 6 个小玩意儿</h2>
+            <p data-i18n="projects.sub">没有复杂的商业套路，全是平时自己在家里用着顺手、打磨干净的小工具。</p>
           </div>
 
           <div class="filter-bar">
             <div class="filter-group" role="group" aria-label="Project Categories">
-              <button type="button" class="chip-btn" data-filter="all" aria-pressed="true" data-i18n="filter.all">全部项目 (6)</button>
-              <button type="button" class="chip-btn" data-filter="network" aria-pressed="false" data-i18n="filter.network">P2P 内网穿透 (2)</button>
-              <button type="button" class="chip-btn" data-filter="storage" aria-pressed="false" data-i18n="filter.storage">文件与影音中心 (2)</button>
-              <button type="button" class="chip-btn" data-filter="system" aria-pressed="false" data-i18n="filter.system">NAS 与 Linux 系统 (2)</button>
+              <button type="button" class="chip-btn" data-filter="all" aria-pressed="true" data-i18n="filter.all">全部装备 (6)</button>
+              <button type="button" class="chip-btn" data-filter="media" aria-pressed="false" data-i18n="filter.media">🎬 追番与网盘 (2)</button>
+              <button type="button" class="chip-btn" data-filter="connect" aria-pressed="false" data-i18n="filter.connect">🔗 出门连回家 (2)</button>
+              <button type="button" class="chip-btn" data-filter="homelab" aria-pressed="false" data-i18n="filter.homelab">🏠 NAS 与装机 (2)</button>
             </div>
           </div>
 
@@ -190,37 +222,36 @@
         </div>
       </section>
 
-      <!-- Ecosystem Synergy -->
       <section class="section" id="ecosystem">
         <div class="wrap">
           <div class="section-head">
-            <h2 data-i18n="eco.title">它们如何协同工作？</h2>
-            <p data-i18n="eco.sub">从底层随身 Linux 工作站、家用 TrueNAS 存储池，到全端影音浏览与远端浏览器零客户端直连，构成一套完整的个人数字底座。</p>
+            <h2 data-i18n="eco.title">✦ 宅家数字小窝是怎么拼起来的？</h2>
+            <p data-i18n="eco.sub">这几个工具凑在一起，刚好就是我自己每天在家最舒服的一套数字生活流：</p>
           </div>
 
           <div class="eco-grid">
             <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.1.step">01 · 系统与算力环境</span>
-              <h3 data-i18n="eco.1.title">随处可启动的 Linux 工作站</h3>
-              <p data-i18n="eco.1.desc">通过网页定制配方，制作兼容 Secure Boot 的预配置装机 U 盘，或直接把完整桌面装进移动固态硬盘即插即用。</p>
+              <span class="eco-step" data-i18n="eco.1.step">SCENE 01 · 随身工作台</span>
+              <h3 data-i18n="eco.1.title">揣在兜里的个人系统盘</h3>
+              <p data-i18n="eco.1.desc">在网页选好习惯的输入法、驱动和软件刷进移动固态，插哪台电脑开机都是自己熟悉的小窝。</p>
               <div class="eco-projects">
                 <a class="eco-tag" href="https://github.com/BeingNoAbility/GoForLinux" target="_blank" rel="noopener">GoForLinux</a>
               </div>
             </div>
 
             <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.2.step">02 · 存储与容器底座</span>
-              <h3 data-i18n="eco.2.title">大白话驾驭原版 TrueNAS</h3>
-              <p data-i18n="eco.2.desc">不改 NAS 一行系统代码，纯本地管理 ZFS 盘位、3-2-1 五引擎备份、家庭共享空间、Docker Compose 与虚拟机。</p>
+              <span class="eco-step" data-i18n="eco.2.step">SCENE 02 · 家中资料库</span>
+              <h3 data-i18n="eco.2.title">让人安心的松鼠党小金库</h3>
+              <p data-i18n="eco.2.desc">照片、番剧和备份静静躺在家里 NAS，打开大白话面板看一眼硬盘温度和备份绿灯就放心了。</p>
               <div class="eco-projects">
                 <a class="eco-tag" href="https://github.com/BeingNoAbility/PoolDeck" target="_blank" rel="noopener">PoolDeck</a>
               </div>
             </div>
 
             <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.3.step">03 · 文件与影院体验</span>
-              <h3 data-i18n="eco.3.title">网页与三端客户端原生衔接</h3>
-              <p data-i18n="eco.3.desc">网页端 2 行代码升级三系系统级 PWA 外观；桌面、手机与客厅电视使用 Rust 流式代理与双原生内核畅看 4K HDR 影音。</p>
+              <span class="eco-step" data-i18n="eco.3.step">SCENE 03 · 窝在沙发追番</span>
+              <h3 data-i18n="eco.3.title">每块屏幕都有最舒服的姿势</h3>
+              <p data-i18n="eco.3.desc">网页端贴两行代码换上毛玻璃皮肤；躺沙发拿电视遥控器点开海报墙，直接看 4K 特效字幕新番。</p>
               <div class="eco-projects">
                 <a class="eco-tag" href="https://github.com/BeingNoAbility/OpenList-Glass" target="_blank" rel="noopener">OpenList-Glass</a>
                 <a class="eco-tag" href="https://github.com/BeingNoAbility/Orbis" target="_blank" rel="noopener">Orbis</a>
@@ -228,9 +259,9 @@
             </div>
 
             <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.4.step">04 · 零客户端远程直连</span>
-              <h3 data-i18n="eco.4.title">端到端加密的浏览器穿透分享</h3>
-              <p data-i18n="eco.4.desc">无需公网流量中继，无需访客安装任何 App 或 VPN，一条限时只读链接即可把本地 AI、NAS 或文件夹安全分享给远端浏览器。</p>
+              <span class="eco-step" data-i18n="eco.4.step">SCENE 04 · 出门在外连回家</span>
+              <h3 data-i18n="eco.4.title">发张临时通行证就能逛回家</h3>
+              <p data-i18n="eco.4.desc">在外面想调家里的 AI 或给朋友发个大文件夹，浏览器点开链接就能直连，用完随时收回。</p>
               <div class="eco-projects">
                 <a class="eco-tag" href="https://github.com/BeingNoAbility/WebRTC-Gateway" target="_blank" rel="noopener">WebRTC-Gateway</a>
                 <a class="eco-tag" href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI" target="_blank" rel="noopener">WebRTC-Gateway-GUI</a>
@@ -240,50 +271,35 @@
         </div>
       </section>
 
-      <!-- Engineering Principles -->
       <section class="section" id="principles">
         <div class="wrap">
           <div class="section-head">
-            <h2 data-i18n="prin.title">工程与设计准则</h2>
-            <p data-i18n="prin.sub">贯穿所有仓库的底层架构取舍与交互细节标准。</p>
+            <h2 data-i18n="prin.title">✦ 做软件时的三点小执念</h2>
+            <p data-i18n="prin.sub">虽然只是业余手搓的小作品，但有几件事一直很固执地坚持着：</p>
           </div>
 
           <div class="principles-grid">
             <div class="principle-card">
-              <div class="principle-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                </svg>
-              </div>
-              <h3 data-i18n="prin.1.title">纯本地优先与零侵入</h3>
+              <span class="principle-num" data-i18n="prin.1.tag">执念 01 · 安全感</span>
+              <h3 data-i18n="prin.1.title">自己的数据，就该安安静静待在家里</h3>
               <p data-i18n="prin.1.desc">
-                尊重上游系统与用户数据主权：PoolDeck 不改 TrueNAS 一行代码且零外网请求；OpenList-Glass 免改后端随时可逆；WebRTC-Gateway 业务流量与口令全程端到端直连。
+                不搞强制注册云账号、不塞广告也不偷偷上传遥测，更不会乱改你原本好好的服务器系统——工具应该帮忙省心，而不是喧宾夺主。
               </p>
             </div>
 
             <div class="principle-card">
-              <div class="principle-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                  <line x1="8" y1="21" x2="16" y2="21"></line>
-                  <line x1="12" y1="17" x2="12" y2="21"></line>
-                </svg>
-              </div>
-              <h3 data-i18n="prin.2.title">尊重每一块屏幕的原生直觉</h3>
+              <span class="principle-num" data-i18n="prin.2.tag">执念 02 · 顺手度</span>
+              <h3 data-i18n="prin.2.title">电脑、手机和电视，本来就不该长一个样</h3>
               <p data-i18n="prin.2.desc">
-                拒绝把桌面界面硬塞进手机或电视：桌面端讲究双栏分屏、托盘与全局快捷键；手机端贴合单手手势；客厅大屏提供确定性的遥控器焦点；Web 端自动适配三大系统设计语言。
+                电脑上有键鼠就该有双栏和快捷键；手机上要能单手大拇指够得着；躺在客厅沙发拿遥控器点电视，就该是清清楚楚的大海报。
               </p>
             </div>
 
             <div class="principle-card">
-              <div class="principle-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-              </div>
-              <h3 data-i18n="prin.3.title">默认安全，把复杂留给底层</h3>
+              <span class="principle-num" data-i18n="prin.3.tag">执念 03 · 人话感</span>
+              <h3 data-i18n="prin.3.title">把折腾留给代码，把轻松和好看留给你</h3>
               <p data-i18n="prin.3.desc">
-                用大白话替代晦涩运维术语，同时在传输层构建硬安全护栏：默认只读巡检、写操作前 Dry-Run 透明预览、TOFU 证书指纹锁、4K 写入测速防卡顿与限时可撤销分享台账。
+                能用两行代码变好看就绝不让你重装后端，能用大白话说清楚就绝不甩一堆吓人的英文缩写，还顺手做好防手滑保护。
               </p>
             </div>
           </div>
@@ -293,15 +309,15 @@
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <div data-i18n="footer.copy">BeingNoAbility · 开源软件作品集</div>
+        <div data-i18n="footer.copy">✦ BeingNoAbility 的手搓小窝 · 愿你今天也用上顺手好看的软件</div>
         <div class="footer-links">
           <a href="https://github.com/BeingNoAbility" target="_blank" rel="noopener">GitHub (@BeingNoAbility)</a>
-          <a href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">GoForLinux</a>
-          <a href="https://beingnoability.github.io/OpenList-Glass/" target="_blank" rel="noopener">OpenList-Glass</a>
           <a href="https://github.com/BeingNoAbility/Orbis" target="_blank" rel="noopener">Orbis</a>
+          <a href="https://beingnoability.github.io/OpenList-Glass/" target="_blank" rel="noopener">OpenList-Glass</a>
           <a href="https://github.com/BeingNoAbility/PoolDeck" target="_blank" rel="noopener">PoolDeck</a>
+          <a href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">GoForLinux</a>
           <a href="https://beingnoability.github.io/WebRTC-Gateway/" target="_blank" rel="noopener">WebRTC-Gateway</a>
-          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="footer.sponsor">爱发电赞助支持</a>
+          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="footer.sponsor">去爱发电投喂一杯奶茶 ♡</a>
         </div>
       </div>
     </footer>
