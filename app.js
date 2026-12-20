@@ -1,8 +1,7 @@
 (function () {
   "use strict";
 
-  var VERSION_CACHE_KEY = "bna_home_versions_v1";
-  var VERSION_CACHE_TTL = 6 * 60 * 60 * 1000; // 6 hours
+  var STATIC_VERSIONS = window.__BNA_VERSIONS__ || {};
 
   var QUOTES = {
     zh: [
@@ -28,10 +27,8 @@
   var PROJECTS = [
     {
       id: "orbis",
-      repo: "Orbis",
       name: "Orbis",
       version: "v3.1.4",
-      versionSource: "release",
       category: "media",
       logo: "assets/logos/orbis.svg",
       accent: "linear-gradient(90deg, #38bdf8, #6366f1, #ec4899)",
@@ -98,10 +95,8 @@
     },
     {
       id: "openlist-glass",
-      repo: "OpenList-Glass",
       name: "OpenList-Glass",
       version: "v1.2.0",
-      versionSource: "package",
       category: "media",
       logo: "assets/logos/openlist-glass.svg",
       accent: "linear-gradient(90deg, #0ea5e9, #6366f1, #a855f7)",
@@ -173,10 +168,8 @@
     },
     {
       id: "pooldeck",
-      repo: "PoolDeck",
       name: "PoolDeck",
       version: "v1.7.2",
-      versionSource: "release",
       category: "homelab",
       logo: "assets/logos/pooldeck.svg",
       accent: "linear-gradient(90deg, #14b8a6, #38bdf8, #f59e0b)",
@@ -255,10 +248,8 @@
     },
     {
       id: "goforlinux",
-      repo: "GoForLinux",
       name: "GoForLinux",
       version: "v1.0.0-rc.6",
-      versionSource: "release-semver",
       category: "homelab",
       logo: "assets/logos/goforlinux.svg",
       accent: "linear-gradient(90deg, #38bdf8, #818cf8, #c084fc)",
@@ -308,10 +299,8 @@
     },
     {
       id: "webrtc-gateway",
-      repo: "WebRTC-Gateway",
       name: "WebRTC-Gateway",
       version: "v5.1.0",
-      versionSource: "release",
       category: "connect",
       logo: "assets/logos/webrtc-gateway.svg",
       accent: "linear-gradient(90deg, #38bdf8, #818cf8, #f472b6)",
@@ -378,10 +367,8 @@
     },
     {
       id: "webrtc-gateway-gui",
-      repo: "WebRTC-Gateway-GUI",
       name: "WebRTC-Gateway-GUI",
       version: "v1.8.0",
-      versionSource: "release",
       category: "connect",
       logo: "assets/logos/webrtc-gateway-gui.svg",
       accent: "linear-gradient(90deg, #a855f7, #ec4899, #38bdf8)",
@@ -395,12 +382,12 @@
       },
       highlights: {
         zh: [
-          "内置已校验的 v5.1.0 核心与 Ollama、ComfyUI、Jellyfin、NAS 预设，支持反代服务、托管目录与单文件直传，拨一下开关就搞定",
+          "内置已校验的网关核心与 Ollama、ComfyUI、Jellyfin、NAS 预设，支持反代服务、托管目录与单文件直传，拨一下开关就搞定",
           "自带实时上下行速率（TX/RX）曲线和临时分享本地小账本，支持生成手机扫码二维码，不想分享了随时一键收回",
           "塞进 U 盘就能变身绿色便携版，支持开机静默自启，平时安静缩在系统托盘里不打扰"
         ],
         en: [
-          "Bundles the verified v5.1.0 core plus Ollama, ComfyUI, Jellyfin & NAS presets — share web apps, folders, or single files in clicks",
+          "Bundles the verified gateway core plus Ollama, ComfyUI, Jellyfin & NAS presets — share web apps, folders, or single files in clicks",
           "Tracks real-time TX/RX throughput charts and a local ledger of every QR & temporary share link so you can revoke access anytime",
           "Supports USB portable mode, silent autostart, and sits quietly in your system tray"
         ]
@@ -848,73 +835,14 @@
     renderPreviewModal();
   }
 
-  /* ==================== Dynamic Latest Version Sync ==================== */
-  function applyVersionsMap(versionsMap) {
-    if (!versionsMap) return;
+  /* ==================== Build-Time Static Versions ==================== */
+  function applyStaticVersions() {
     PROJECTS.forEach(function (p) {
-      var v = versionsMap[p.id];
+      var v = STATIC_VERSIONS[p.id];
       if (v && typeof v === "string") {
         p.version = v;
-        var pill = document.querySelector('[data-version-for="' + p.id + '"]');
-        if (pill) pill.textContent = v;
       }
     });
-  }
-
-  function fetchProjectVersion(p) {
-    if (p.versionSource === "package") {
-      return fetch("https://raw.githubusercontent.com/BeingNoAbility/" + p.repo + "/main/package.json")
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (pkg) { return pkg && pkg.version ? "v" + String(pkg.version).replace(/^v/, "") : null; })
-        .catch(function () { return null; });
-    }
-    if (p.versionSource === "release-semver") {
-      return fetch("https://api.github.com/repos/BeingNoAbility/" + p.repo + "/releases?per_page=8")
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (list) {
-          if (!Array.isArray(list)) return null;
-          var match = list.find(function (rel) { return rel && !rel.draft && /^v\d/.test(rel.tag_name || ""); });
-          return match ? match.tag_name : null;
-        })
-        .catch(function () { return null; });
-    }
-    return fetch("https://api.github.com/repos/BeingNoAbility/" + p.repo + "/releases/latest")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (rel) { return rel && rel.tag_name ? rel.tag_name : null; })
-      .catch(function () { return null; });
-  }
-
-  function syncLatestVersions() {
-    if (typeof fetch !== "function") return;
-    try {
-      var raw = localStorage.getItem(VERSION_CACHE_KEY);
-      if (raw) {
-        var cached = JSON.parse(raw);
-        if (cached && cached.versions && Date.now() - cached.ts < VERSION_CACHE_TTL) {
-          applyVersionsMap(cached.versions);
-          return;
-        }
-      }
-    } catch (e) {}
-
-    Promise.all(PROJECTS.map(function (p) {
-      return fetchProjectVersion(p).then(function (v) { return [p.id, v]; });
-    })).then(function (entries) {
-      var map = {};
-      var updated = 0;
-      entries.forEach(function (pair) {
-        if (pair[1]) {
-          map[pair[0]] = pair[1];
-          updated += 1;
-        }
-      });
-      if (updated > 0) {
-        applyVersionsMap(map);
-        try {
-          localStorage.setItem(VERSION_CACHE_KEY, JSON.stringify({ ts: Date.now(), versions: map }));
-        } catch (e) {}
-      }
-    }).catch(function () {});
   }
 
   function applyLang(lang) {
@@ -1039,8 +967,8 @@
       else if (e.key === "ArrowRight") stepPreview(1);
     });
 
+    applyStaticVersions();
     updateThemeIcon();
     applyLang(detectInitialLang());
-    syncLatestVersions();
   });
 })();

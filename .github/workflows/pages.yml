@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  schedule:
+    # Twice daily (02:17 & 14:17 UTC) to refresh static project versions cleanly
+    - cron: "17 2,14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -29,8 +32,13 @@ jobs:
       - name: Stage static site files
         run: |
           mkdir -p _site
-          cp index.html styles.css app.js .nojekyll _site/
+          cp index.html styles.css versions.js app.js .nojekyll _site/
           cp -r assets _site/
+
+      - name: Generate build-time static versions.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate-versions.py _site/versions.js
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
