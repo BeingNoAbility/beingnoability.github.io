@@ -148,7 +148,7 @@
     </g>
 
     <!-- ================= LEFT CONTENT: YOUTHFUL ACG BIO HEADER ================= -->
-    <rect x="44" y="34" width="268" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#C4B5FD" stroke-opacity="0.38"/>
+    <rect x="44" y="34" width="272" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#C4B5FD" stroke-opacity="0.38"/>
     <circle cx="60" cy="48" r="4" fill="#F472B6"/>
     <text x="72" y="52.5" fill="#F3E8FF" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="12.5" font-weight="700">Lv.0 无能力者的手搓小窝 · Cozy Lab</text>
 
@@ -159,15 +159,28 @@
     <text x="44" y="142" fill="#F1F5F9" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="15" font-weight="600">名为「无能力者」，遇到不顺手的软件就会忍不住自己搓一个。</text>
     <text x="44" y="168" fill="#CBD5E1" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="13" fill-opacity="0.9">宅家折腾 NAS、装机与囤番 · 讨厌臃肿全家桶和强制云账号，偏爱干净好看的小工具。</text>
 
+    <!-- Trait Pills with crisp matched SVG icons -->
     <g transform="translate(44, 194)" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+      <!-- Pill 1: Sparkle -->
       <rect x="0" y="0" width="122" height="30" rx="15" fill="#38BDF8" fill-opacity="0.16" stroke="#7DD3FC" stroke-opacity="0.4"/>
-      <text x="16" y="19.5" fill="#BAE6FD">✦ 本地松鼠党</text>
+      <path d="M21 9.5 L22.5 13.5 L26.5 15 L22.5 16.5 L21 20.5 L19.5 16.5 L15.5 15 L19.5 13.5 Z" fill="#7DD3FC"/>
+      <text x="32" y="19.5" fill="#BAE6FD">本地松鼠党</text>
 
-      <rect x="132" y="0" width="134" height="30" rx="15" fill="#F472B6" fill-opacity="0.16" stroke="#F9A8D4" stroke-opacity="0.4"/>
-      <text x="148" y="19.5" fill="#FBCFE8">♡ 颜控 &amp; 毛玻璃</text>
+      <!-- Pill 2: Heart -->
+      <rect x="132" y="0" width="136" height="30" rx="15" fill="#F472B6" fill-opacity="0.16" stroke="#F9A8D4" stroke-opacity="0.4"/>
+      <path d="M153 19.8 C153 19.8 147.2 16.4 147.2 13 C147.2 11.2 148.6 10 150.2 10 C151.4 10 152.4 10.7 153 11.6 C153.6 10.7 154.6 10 155.8 10 C157.4 10 158.8 11.2 158.8 13 C158.8 16.4 153 19.8 153 19.8 Z" fill="#F9A8D4"/>
+      <text x="165" y="19.5" fill="#FBCFE8">颜控 &amp; 毛玻璃</text>
 
-      <rect x="276" y="0" width="132" height="30" rx="15" fill="#A78BFA" fill-opacity="0.18" stroke="#C4B5FD" stroke-opacity="0.4"/>
-      <text x="292" y="19.5" fill="#DDD6FE">♪ 懒人友好派</text>
+      <!-- Pill 3: Cute Cat Paw -->
+      <rect x="278" y="0" width="124" height="30" rx="15" fill="#A78BFA" fill-opacity="0.18" stroke="#C4B5FD" stroke-opacity="0.4"/>
+      <g transform="translate(292, 8.2) scale(0.84)" fill="#DDD6FE">
+        <ellipse cx="2.9" cy="7.5" rx="1.25" ry="1.75" transform="rotate(-26 2.9 7.5)"/>
+        <ellipse cx="6.1" cy="4.4" rx="1.35" ry="1.9" transform="rotate(-10 6.1 4.4)"/>
+        <ellipse cx="9.9" cy="4.4" rx="1.35" ry="1.9" transform="rotate(10 9.9 4.4)"/>
+        <ellipse cx="13.1" cy="7.5" rx="1.25" ry="1.75" transform="rotate(26 13.1 7.5)"/>
+        <path d="M8 7.8 C5.8 7.8 4.2 9.4 4.2 11.3 C4.2 12.7 5.3 13.8 6.6 13.8 C7.3 13.8 7.6 13.4 8 13.4 C8.4 13.4 8.7 13.8 9.4 13.8 C10.7 13.8 11.8 12.7 11.8 11.3 C11.8 9.4 10.2 7.8 8 7.8 Z"/>
+      </g>
+      <text x="311" y="19.5" fill="#DDD6FE">懒人友好派</text>
     </g>
   </g>
 

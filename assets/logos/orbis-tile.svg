@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="tileBg" x1="24" y1="24" x2="488" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="orbitGrad" x1="18%" y1="12%" x2="86%" y2="88%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#tileBg)" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="10"/>
+
+  <g transform="translate(48, 48) scale(0.40625)">
+    <path d="M 512 150 A 362 362 0 1 1 198.5 693"
+          stroke="url(#orbitGrad)"
+          stroke-width="84"
+          stroke-linecap="round"/>
+    <circle cx="146" cy="543" r="43" fill="#38BDF8"/>
+    <g transform="rotate(8.5 540 484)">
+      <rect x="401" y="331" width="278" height="306" rx="46" fill="#38BDF8"/>
+    </g>
+    <rect x="350" y="366" width="280" height="314" rx="46" fill="#137CF5"/>
+    <circle cx="430" cy="447" r="23" fill="#BAE6FD"/>
+    <rect x="399" y="523" width="181" height="29" rx="14.5" fill="#FFFFFF"/>
+    <rect x="399" y="591" width="124" height="29" rx="14.5" fill="#BAE6FD"/>
+  </g>
+</svg>

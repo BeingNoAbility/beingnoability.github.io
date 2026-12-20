@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <linearGradient id="clientGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="serverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="guiPillGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+
+  <path d="M 256,24 L 448,104 L 448,328 C 448,408 360,464 256,492 C 152,464 64,408 64,328 L 64,104 Z"
+        fill="url(#shieldGrad)" stroke="url(#borderGrad)" stroke-width="10" stroke-linejoin="round" />
+
+  <g opacity="0.16" stroke="#c084fc" stroke-width="2" fill="none">
+    <circle cx="256" cy="256" r="185" stroke-dasharray="6 10" />
+    <circle cx="256" cy="256" r="135" />
+  </g>
+
+  <polygon points="256,162 328,204 328,308 256,350 184,308 184,204"
+           fill="#090d16" fill-opacity="0.9" stroke="url(#coreGrad)" stroke-width="6" stroke-linejoin="round" />
+
+  <path d="M 122,256 L 220,256 L 244,228 L 268,284 L 292,256 L 390,256"
+        fill="none" stroke="url(#beamGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 140,256 L 220,256 L 244,232 L 268,280 L 292,256 L 372,256"
+        fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <g transform="translate(122, 256)">
+    <circle cx="0" cy="0" r="28" fill="#0f172a" stroke="#38bdf8" stroke-width="4" />
+    <circle cx="0" cy="0" r="16" fill="url(#clientGrad)" />
+    <circle cx="0" cy="0" r="6" fill="#ffffff" />
+  </g>
+  <g transform="translate(390, 256)">
+    <circle cx="0" cy="0" r="28" fill="#0f172a" stroke="#f472b6" stroke-width="4" />
+    <circle cx="0" cy="0" r="16" fill="url(#serverGrad)" />
+    <circle cx="0" cy="0" r="6" fill="#ffffff" />
+  </g>
+
+  <polygon points="256,76 262,94 280,100 262,106 256,124 250,106 232,100 250,94" fill="#f472b6" opacity="0.95" />
+
+  <!-- Bold GUI Badge in bottom-right -->
+  <rect x="260" y="366" width="234" height="122" rx="61" fill="url(#guiPillGrad)" stroke="#0f172a" stroke-width="18" />
+  <text x="377" y="451" text-anchor="middle" fill="#FFFFFF" font-family="ui-rounded, 'Segoe UI', -apple-system, sans-serif" font-size="78" font-weight="900" letter-spacing="2">GUI</text>
+</svg>

@@ -1,6 +1,9 @@
 (function () {
   "use strict";
 
+  var VERSION_CACHE_KEY = "bna_home_versions_v1";
+  var VERSION_CACHE_TTL = 6 * 60 * 60 * 1000; // 6 hours
+
   var QUOTES = {
     zh: [
       "名字叫「无能力者 (Lv.0)」，没有超能力，只能靠一行行手搓代码通关日常啦。",
@@ -25,8 +28,10 @@
   var PROJECTS = [
     {
       id: "orbis",
+      repo: "Orbis",
       name: "Orbis",
-      version: "v3.0.3",
+      version: "v3.1.4",
+      versionSource: "release",
       category: "media",
       logo: "assets/logos/orbis.svg",
       accent: "linear-gradient(90deg, #38bdf8, #6366f1, #ec4899)",
@@ -40,9 +45,9 @@
       },
       highlights: {
         zh: [
-          "电脑上是效率拉满的多标签 + 左右双栏；手机上单手滑着逛；到了客厅电视直接变身海报墙影院，手机扫个码就能配好",
+          "电脑上是效率拉满的多标签 + 左右双栏；手机上单手滑着逛；到了客厅电视直接变身海报墙影院，手机扫个码就能推送站点配置",
           "看图、看 PDF、甚至压缩包里的漫画都能免下载直接点开翻页，不用苦等整个大包拖回本地",
-          "对追番党超友好：4K HDR、高规格音轨、花哨的 .ass 特效字幕和蓝光原盘字幕都能丝滑直出，换设备还能接着上次进度看"
+          "对追番党超友好：4K HDR、高规格音轨、花哨的 .ass 特效字幕和蓝光原盘字幕都能丝滑直出，换台设备还能接着上次进度续播"
         ],
         en: [
           "Dual-pane tabs on desktop, single-hand swipe navigation on mobile, and a 10-foot poster cinema wall with QR pairing on Android TV",
@@ -51,10 +56,33 @@
         ]
       },
       platforms: {
-        zh: ["电脑 Win / Mac / Linux", "手机 & 平板", "客厅 Android TV"],
+        zh: ["Win / Mac / Linux", "Android / iOS 手机平板", "客厅 Android TV"],
         en: ["Win / Mac / Linux", "Android & iOS", "Android TV"]
       },
       stackNote: "Flutter + Rust · GPL-3.0",
+      repoUrl: "https://github.com/BeingNoAbility/Orbis",
+      screenshots: [
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/Orbis/main/docs/screenshots/desktop_browser_dark.png",
+          tab: { zh: "桌面暗色", en: "Desktop Dark" },
+          caption: { zh: "桌面端暗色模式：多标签页、双栏分屏与流畅资源管理", en: "Desktop Dark: multi-tab & dual-pane file management" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/Orbis/main/docs/screenshots/desktop_browser_light.png",
+          tab: { zh: "桌面浅色", en: "Desktop Light" },
+          caption: { zh: "桌面端浅色模式：清爽原生观感与快捷筛选", en: "Desktop Light: clean native explorer feel" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/Orbis/main/docs/screenshots/tv_cinema.png",
+          tab: { zh: "电视影院", en: "Android TV" },
+          caption: { zh: "客厅 Android TV：遥控器友好的 10-foot 海报墙影院", en: "Living-room Android TV 10-foot poster cinema wall" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/Orbis/main/docs/screenshots/mobile_browser.png",
+          tab: { zh: "手机端", en: "Mobile" },
+          caption: { zh: "手机端：顶部站点胶囊秒切、单手顺手操作", en: "Mobile: one-handed navigation & floating transfer pill" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -70,8 +98,10 @@
     },
     {
       id: "openlist-glass",
+      repo: "OpenList-Glass",
       name: "OpenList-Glass",
-      version: "v1.1.3",
+      version: "v1.2.0",
+      versionSource: "package",
       category: "media",
       logo: "assets/logos/openlist-glass.svg",
       accent: "linear-gradient(90deg, #0ea5e9, #6366f1, #a855f7)",
@@ -96,10 +126,33 @@
         ]
       },
       platforms: {
-        zh: ["网页即装即用", "手机 / 电脑自适应"],
+        zh: ["网页即装即用", "手机 / 电脑自适应 PWA"],
         en: ["2-Line Web Plugin", "Mobile & Desktop PWA"]
       },
-      stackNote: "TypeScript · ~40KB · MIT",
+      stackNote: "TypeScript · ~48KB gzip · MIT",
+      repoUrl: "https://github.com/BeingNoAbility/OpenList-Glass",
+      screenshots: [
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/OpenList-Glass/main/docs/screenshots/desktop-apple-light.png",
+          tab: { zh: "苹果毛玻璃", en: "Apple Glass" },
+          caption: { zh: "电脑端苹果风格浅色：通透毛玻璃与左侧目录树", en: "Desktop Apple HIG Light with sidebar directory tree" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/OpenList-Glass/main/docs/screenshots/desktop-fluent-dark.png",
+          tab: { zh: "Win11 暗色", en: "Fluent Dark" },
+          caption: { zh: "电脑端 Windows Fluent 2 暗色 + 可视化外观面板", en: "Desktop Windows Fluent 2 Dark + live appearance panel" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/OpenList-Glass/main/docs/screenshots/mobile-apple-dark.png",
+          tab: { zh: "手机苹果暗色", en: "Mobile iOS" },
+          caption: { zh: "手机端苹果暗色：单手悬浮玻璃底栏", en: "Mobile Apple Dark with one-handed frosted dock" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/OpenList-Glass/main/docs/screenshots/mobile-material-light.png",
+          tab: { zh: "手机安卓浅色", en: "Mobile Android" },
+          caption: { zh: "手机端 Material 3 浅色：柔和圆角卡片", en: "Mobile Material 3 Light adaptive cards" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -108,7 +161,7 @@
         },
         {
           primary: false,
-          url: "https://beingnoability.github.io/OpenList-Glass/",
+          url: "https://beingnoability.github.io/OpenList-Glass/#generator",
           label: { zh: "生成两行代码", en: "Configurator" }
         },
         {
@@ -120,8 +173,10 @@
     },
     {
       id: "pooldeck",
+      repo: "PoolDeck",
       name: "PoolDeck",
-      version: "v1.2.5",
+      version: "v1.7.2",
+      versionSource: "release",
       category: "homelab",
       logo: "assets/logos/pooldeck.svg",
       accent: "linear-gradient(90deg, #14b8a6, #38bdf8, #f59e0b)",
@@ -135,13 +190,13 @@
       },
       highlights: {
         zh: [
-          "像看家电面板一样直观：哪块硬盘发热了、家里人的共享文件夹怎么分权限、重要照片有没有做好多重备份，全都一目了然",
-          "防手滑拉满：刚连上默认是「只读围观模式」，真要改设置前还会先弹一张大白话预览单给你确认，不怕点错把阵列搞崩",
-          "不改 NAS 系统里的一行代码，也不用注册任何云端账号，完全在你自己家里局域网安静运行"
+          "像看家电面板一样直观：可视化硬盘仓与温度、家庭共享空间、3-2-1 多重备份以及 570+ 应用商店，还能按 Ctrl/⌘+K 秒搜直达",
+          "顺手又防手滑：支持简易 / 专业双模式，每次写入都会先弹一张大白话预览单、危险操作需明确确认，还配有一键「只读锁」随时安心围观",
+          "不改 NAS 系统里的一行文件，也不用注册任何云账号，完全在你自己家局域网安静运行"
         ],
         en: [
-          "See visual drive bays & temps, manage family shared spaces, check 3-2-1 backups, and browse 570+ apps without cryptic jargon",
-          "Anti-oops by design: starts in Read-Only mode and previews every change in plain words before touching anything",
+          "Visual drive bays & temps, family shared spaces, 3-2-1 backups, and 570+ apps — plus Ctrl/⌘+K quick jump across everything",
+          "Calm yet capable: switch between Simple & Pro modes with plain-language change previews, explicit confirmations, and a one-tap Read-Only Lock",
           "Modifies zero bytes of your TrueNAS OS and uses zero cloud accounts or telemetry — 100% local"
         ]
       },
@@ -150,6 +205,41 @@
         en: ["Win / Mac / Linux", "Android"]
       },
       stackNote: "Flutter · Apache-2.0",
+      repoUrl: "https://github.com/BeingNoAbility/PoolDeck",
+      screenshots: [
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/zh/desktop_overview.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/en/desktop_overview.png"
+          },
+          tab: { zh: "仪表盘总览", en: "Overview" },
+          caption: { zh: "家庭 NAS 仪表盘总览：存储健康、资源脉搏与告警一目了然", en: "Home NAS overview: storage health, live pulse, and alerts at a glance" }
+        },
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/zh/desktop_storage.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/en/desktop_storage.png"
+          },
+          tab: { zh: "硬盘仓", en: "Drive Bays" },
+          caption: { zh: "可视化硬盘仓：单盘温度、S.M.A.R.T. 健康度与存储池状态", en: "Visual drive bays: temperatures, S.M.A.R.T. health, and pool rings" }
+        },
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/zh/desktop_protection.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/en/desktop_protection.png"
+          },
+          tab: { zh: "3-2-1 备份", en: "3-2-1 Backup" },
+          caption: { zh: "3-2-1 数据保护中心：快照、云同步、Restic 与 ZFS 复制", en: "3-2-1 data protection hub: snapshots, Cloud Sync, Restic & ZFS replication" }
+        },
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/zh/mobile_showcase.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/PoolDeck/main/docs/images/en/mobile_showcase.png"
+          },
+          tab: { zh: "Android 手机", en: "Android" },
+          caption: { zh: "Android 移动端：躺在沙发上随手巡检家里 NAS", en: "Android mobile app: check your home NAS comfortably from the couch" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -165,8 +255,10 @@
     },
     {
       id: "goforlinux",
+      repo: "GoForLinux",
       name: "GoForLinux",
-      version: "v0.4.0",
+      version: "v1.0.0-rc.6",
+      versionSource: "release-semver",
       category: "homelab",
       logo: "assets/logos/goforlinux.svg",
       accent: "linear-gradient(90deg, #38bdf8, #818cf8, #c084fc)",
@@ -180,21 +272,22 @@
       },
       highlights: {
         zh: [
-          "先选配料再刷盘：在界面里勾好系统（Ubuntu、Fedora KDE 或自带 Steam 游戏环境的 Bazzite）、中文输入法、N 卡驱动、Wi-Fi 和常用软件",
-          "插进移动固态硬盘就能做成即插即用的「随身个人电脑」，随便借台电脑插上开机就是你熟悉的桌面和文件，不改原电脑分区",
-          "刷盘前还会贴心地测一下 U 盘读写速度，帮你避开买到慢速假盘卡成 PPT 的坑"
+          "先选配料再刷盘：勾好系统（Ubuntu 26.04、Fedora KDE 45 或游戏版 Bazzite）、中文输入法、N 卡驱动、Wi-Fi 和常用软件，还支持 Ventoy 多配方与 gfl 命令行",
+          "插进移动固态做成即插即用的「随身个人电脑」，借哪台电脑开机都是熟悉桌面；网页配方屋可生成分享链接或扫码一键传进桌面端",
+          "刷盘前会贴心测一下 U 盘读写速度帮你避开慢速假盘，全过程安全不改原电脑分区"
         ],
         en: [
-          "Pick toppings upfront: choose Ubuntu, Fedora KDE, or gamer-ready Bazzite with input methods, NVIDIA drivers, Wi-Fi, and favorite apps pre-checked",
-          "Flash a persistent 'Linux To Go' onto an external USB SSD — plug into any PC to boot your own workspace without touching its internal drive",
-          "Includes an online browser Recipe Workshop so you can share your setup as a simple link"
+          "Pick toppings upfront: Ubuntu 26.04, Fedora KDE 45, or gamer-ready Bazzite with input methods, NVIDIA drivers, Wi-Fi, Ventoy recipes & gfl CLI",
+          "Flash a persistent 'Linux To Go' SSD that boots your workspace on any PC — plus a web Recipe Workshop with shareable links & QR handoff",
+          "Benchmarks USB drive speed before flashing so you avoid sluggish fake sticks, without touching your PC's internal drive"
         ]
       },
       platforms: {
-        zh: ["网页配方屋", "Win / Mac / Linux 桌面端"],
-        en: ["Web Recipe Workshop", "Win / Mac / Linux"]
+        zh: ["网页配方屋", "Win / Mac / Linux 桌面端 & CLI"],
+        en: ["Web Recipe Workshop", "Win / Mac / Linux & CLI"]
       },
       stackNote: "Rust + Tauri · MIT",
+      repoUrl: "https://github.com/BeingNoAbility/GoForLinux",
       links: [
         {
           primary: true,
@@ -215,8 +308,10 @@
     },
     {
       id: "webrtc-gateway",
+      repo: "WebRTC-Gateway",
       name: "WebRTC-Gateway",
-      version: "v5.0.3",
+      version: "v5.1.0",
+      versionSource: "release",
       category: "connect",
       logo: "assets/logos/webrtc-gateway.svg",
       accent: "linear-gradient(90deg, #38bdf8, #818cf8, #f472b6)",
@@ -245,6 +340,24 @@
         en: ["Any Modern Browser", "Linux / Win / Mac / Docker"]
       },
       stackNote: "Go + WebRTC · MIT",
+      repoUrl: "https://github.com/BeingNoAbility/WebRTC-Gateway",
+      screenshots: [
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway/main/assets/portal-connected.png",
+          tab: { zh: "浏览器直连", en: "Connected Portal" },
+          caption: { zh: "普通浏览器零客户端直连家里内网服务", en: "Zero-client browser P2P portal connected directly home" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway/main/assets/portal-share.png",
+          tab: { zh: "访客通行证", en: "Guest Pass" },
+          caption: { zh: "右下角浮球一键签发限时、只读、可随时作废的临时分享链接", en: "Mint time-limited, read-only, revocable guest links from the floating orb" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway/main/assets/config-generator.png",
+          tab: { zh: "配置生成器", en: "Config Generator" },
+          caption: { zh: "可视化在线配置生成器，填几个空自动导出配置单", en: "Interactive web config generator with zero flag memorization" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -265,11 +378,12 @@
     },
     {
       id: "webrtc-gateway-gui",
+      repo: "WebRTC-Gateway-GUI",
       name: "WebRTC-Gateway-GUI",
-      version: "v1.6.0",
+      version: "v1.8.0",
+      versionSource: "release",
       category: "connect",
-      logo: "assets/logos/webrtc-gateway.svg",
-      isGuiVariant: true,
+      logo: "assets/logos/webrtc-gateway-gui.svg",
       accent: "linear-gradient(90deg, #a855f7, #ec4899, #38bdf8)",
       nickname: {
         zh: "🖥️ 告别黑框框命令行的桌面懒人开关",
@@ -281,14 +395,14 @@
       },
       highlights: {
         zh: [
-          "自带核心程序和 Ollama、ComfyUI、Jellyfin、家用 NAS 等常用端口预设，选个文件夹或服务、拨一下开关就搞定",
-          "发出去过哪些临时分享链接都有清清楚楚的本地小账本，支持生成手机扫码二维码，不想分享了随时一键收回",
-          "塞进 U 盘新建个标记文件就能变成绿色便携版，平时安静缩在系统托盘里不打扰"
+          "内置已校验的 v5.1.0 核心与 Ollama、ComfyUI、Jellyfin、NAS 预设，支持反代服务、托管目录与单文件直传，拨一下开关就搞定",
+          "自带实时上下行速率（TX/RX）曲线和临时分享本地小账本，支持生成手机扫码二维码，不想分享了随时一键收回",
+          "塞进 U 盘就能变身绿色便携版，支持开机静默自启，平时安静缩在系统托盘里不打扰"
         ],
         en: [
-          "Bundles the core binary and presets for Ollama, ComfyUI, Jellyfin, and NAS — pick a folder or service and flip the switch",
-          "Keeps a tidy local ledger of every temporary link & QR code you've shared so you can revoke access in one click",
-          "Supports USB portable mode and sits quietly in your system tray"
+          "Bundles the verified v5.1.0 core plus Ollama, ComfyUI, Jellyfin & NAS presets — share web apps, folders, or single files in clicks",
+          "Tracks real-time TX/RX throughput charts and a local ledger of every QR & temporary share link so you can revoke access anytime",
+          "Supports USB portable mode, silent autostart, and sits quietly in your system tray"
         ]
       },
       platforms: {
@@ -296,6 +410,29 @@
         en: ["Windows", "macOS", "Linux Desktop"]
       },
       stackNote: "Flutter · MIT",
+      repoUrl: "https://github.com/BeingNoAbility/WebRTC-Gateway-GUI",
+      screenshots: [
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway-GUI/main/docs/screenshots/dashboard.png",
+          tab: { zh: "运行看板", en: "Dashboard" },
+          caption: { zh: "运行看板：实时上下行吞吐速率曲线与内嵌本地信令", en: "Live dashboard with TX/RX throughput charts & built-in local signaling" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway-GUI/main/docs/screenshots/setup-wizard.png",
+          tab: { zh: "三步向导", en: "Setup Wizard" },
+          caption: { zh: "分角色三步配置向导，告别手写 YAML 与命令行参数", en: "3-step guided setup wizard — zero YAML hand-editing" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway-GUI/main/docs/screenshots/agents.png",
+          tab: { zh: "节点列表", en: "Agents" },
+          caption: { zh: "穿透节点列表：密码保护、常用服务预设与自动重连", en: "Tunnel node manager with presets, passwords & auto-restart" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/WebRTC-Gateway-GUI/main/docs/screenshots/share-ledger.png",
+          tab: { zh: "分享小账本", en: "Share Ledger" },
+          caption: { zh: "安全分享本地台账：限时/只读/并发控制与二维码一键收回", en: "Local share ledger with QR codes & 1-click link revocation" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -320,13 +457,14 @@
       "nav.principles": "一点小执念",
       "nav.sponsor": "请喝奶茶 ♡",
       "theme.toggle": "切换晴空 / 夜猫模式",
+      "mascot.pokeAria": "戳一戳趴在 NAS 上睡觉的猫猫",
       "hero.eyebrow": "Lv.0 无能力者的自留地 · Cozy Indie Atelier",
       "hero.titleLead": "你好呀，欢迎来到我的",
       "hero.titleGrad": "手搓软件小窝",
       "hero.lede": "ID 叫 BeingNoAbility（无能力者）。平时喜欢宅家折腾 NAS、装机和囤番看漫画。因为实在受不了臃肿难看的全家桶、动不动就逼人注册的云账号，还有把电脑密密麻麻的小按钮硬塞进手机和电视的反人类设计——干脆利用业余时间，把平时自己每天真正在用的小工具一个个捏出来，顺便开源分享给有同样烦恼的朋友。",
-      "trait.1": "✦ 囤番 & 本地松鼠党",
-      "trait.2": "♡ 颜控 · 毛玻璃爱好者",
-      "trait.3": "♪ 能点一下绝不敲十行命令",
+      "trait.1": "囤番 & 本地松鼠党",
+      "trait.2": "颜控 · 毛玻璃爱好者",
+      "trait.3": "能点一下绝不敲十行命令",
       "hero.ctaProjects": "看看我搓了啥 ✦",
       "hero.ctaWebTools": "网页直接玩 Demo",
       "hero.ctaGithub": "去 GitHub 串门",
@@ -350,11 +488,17 @@
       "quick.wrtc.title": "连回家配置小助手",
       "quick.wrtc.desc": "不用背配置参数，填几个空就能生成连回家里电脑的配置单",
       "projects.title": "✦ 我手搓的这 6 个小玩意儿",
-      "projects.sub": "没有复杂的商业套路，全是平时自己在家里用着顺手、打磨干净的小工具。",
-      "filter.all": "全部装备 (6)",
-      "filter.media": "🎬 追番与网盘 (2)",
-      "filter.connect": "🔗 出门连回家 (2)",
-      "filter.homelab": "🏠 NAS 与装机 (2)",
+      "projects.sub": "没有复杂的商业套路，全是平时自己在家里用着顺手、打磨干净的小工具，点开卡片可预览真实界面。",
+      "filter.all": "全部装备",
+      "filter.media": "🎬 追番与网盘",
+      "filter.connect": "🔗 出门连回家",
+      "filter.homelab": "🏠 NAS 与装机",
+      "card.preview": "界面预览",
+      "preview.close": "关闭预览",
+      "preview.prev": "上一张",
+      "preview.next": "下一张",
+      "preview.hint": "支持方向键 ← / → 切换，按 Esc 关闭",
+      "preview.repo": "去仓库看看",
       "eco.title": "✦ 宅家数字小窝是怎么拼起来的？",
       "eco.sub": "这几个工具凑在一起，刚好就是我自己每天在家最舒服的一套数字生活流：",
       "eco.1.step": "SCENE 01 · 随身工作台",
@@ -391,21 +535,22 @@
       "nav.principles": "Little Obsessions",
       "nav.sponsor": "Buy Me Boba ♡",
       "theme.toggle": "Switch Day / Night Owl theme",
+      "mascot.pokeAria": "Poke the sleeping cat on the NAS",
       "hero.eyebrow": "Lv.0 Indie Maker's Hideout · Cozy Software Lab",
-      "hero.titleLead": "Hey there! Welcome to my",
-      "hero.titleGrad": "Cozy Handcrafted App Lab",
+      "hero.titleLead": "Hey! Welcome to my",
+      "hero.titleGrad": "Cozy App Lab",
       "hero.lede": "I go by BeingNoAbility ('Level 0'). When I'm not tinkering with my home NAS or catching up on anime & manga, I'm usually annoyed by bloated apps, forced cloud accounts, and tiny desktop buttons crammed onto phones and TVs — so I spend late nights crafting clean, comfy little open-source tools I actually love using every day.",
-      "trait.1": "✦ Anime & Data Hoarder",
-      "trait.2": "♡ Sucker for Frosted Glass UI",
-      "trait.3": "♪ 1-Click Over 10 Terminal Lines",
+      "trait.1": "Anime & Data Hoarder",
+      "trait.2": "Sucker for Frosted Glass UI",
+      "trait.3": "1-Click Over 10 Terminal Lines",
       "hero.ctaProjects": "See What I Made ✦",
       "hero.ctaWebTools": "Play Browser Demos",
       "hero.ctaGithub": "Visit My GitHub",
       "atelier.badge": "Atelier Status · Cozy & Online",
-      "rpg.k1": "Current Mood",
+      "rpg.k1": "Mood",
       "rpg.v1": "Watching anime & polishing UI",
-      "rpg.k2": "Natural Enemies",
-      "rpg.v2": "Forced logins / Bloatware / Ugly UI",
+      "rpg.k2": "Nemesis",
+      "rpg.v2": "Forced logins / Bloat / Ugly UI",
       "rpg.k3": "Loot Drops",
       "rpg.v3": "6 Free Open-Source Gadgets",
       "vn.speaker": "💬 Sleepy NAS Cat · Random Musing",
@@ -421,11 +566,17 @@
       "quick.wrtc.title": "Connect-Home Config Helper",
       "quick.wrtc.desc": "Fill in a few blanks to generate a ready-to-run home P2P config",
       "projects.title": "✦ 6 Little Gadgets I Crafted by Hand",
-      "projects.sub": "Zero corporate fluff — just calm, fast, everyday tools built for my own room and shared freely.",
-      "filter.all": "All Gear (6)",
-      "filter.media": "🎬 Anime & Cloud Drive (2)",
-      "filter.connect": "🔗 Connect Home (2)",
-      "filter.homelab": "🏠 NAS & Linux PC (2)",
+      "projects.sub": "Zero corporate fluff — just calm, fast, everyday tools built for my own room, with real UI previews inside.",
+      "filter.all": "All Gear",
+      "filter.media": "🎬 Anime & Drive",
+      "filter.connect": "🔗 Connect Home",
+      "filter.homelab": "🏠 NAS & Linux",
+      "card.preview": "Screenshots",
+      "preview.close": "Close preview",
+      "preview.prev": "Previous screenshot",
+      "preview.next": "Next screenshot",
+      "preview.hint": "Use ← / → keys to browse, Esc to close",
+      "preview.repo": "View on GitHub",
       "eco.title": "✦ How They Fit Together at Home",
       "eco.sub": "Put together, these six tools make up my own cozy daily digital setup:",
       "eco.1.step": "SCENE 01 · Pocket PC",
@@ -460,6 +611,12 @@
   var currentCategory = "all";
   var quoteIndex = 0;
 
+  var previewState = {
+    project: null,
+    index: 0,
+    triggerEl: null
+  };
+
   function detectInitialLang() {
     try {
       var saved = localStorage.getItem("bna_home_lang");
@@ -477,11 +634,16 @@
       .replace(/"/g, "&quot;");
   }
 
+  function formatQuoteHtml(text) {
+    var escaped = escapeHtml("「" + text + "」");
+    return escaped.replace(/(\(｀・ω・´\)|\(｡･ω･｡\)ﾉ♡)/g, '<span class="nowrap">$1</span>');
+  }
+
   function renderQuote() {
     var el = document.getElementById("vn-text");
     if (!el) return;
     var list = QUOTES[currentLang] || QUOTES.zh;
-    el.textContent = "「" + list[quoteIndex % list.length] + "」";
+    el.innerHTML = formatQuoteHtml(list[quoteIndex % list.length]);
   }
 
   function pokeCat() {
@@ -497,13 +659,33 @@
     }
   }
 
+  function renderFilterLabels() {
+    var dict = I18N[currentLang];
+    document.querySelectorAll("[data-filter]").forEach(function (btn) {
+      var cat = btn.getAttribute("data-filter") || "all";
+      var count = PROJECTS.filter(function (p) {
+        return cat === "all" || p.category === cat;
+      }).length;
+      var label = dict["filter." + cat] || cat;
+      btn.textContent = label + " (" + count + ")";
+    });
+  }
+
   function renderProjects() {
     var container = document.getElementById("projects-grid");
     if (!container) return;
 
+    var dict = I18N[currentLang];
     var filtered = PROJECTS.filter(function (p) {
       return currentCategory === "all" || p.category === currentCategory;
     });
+
+    var previewIcon =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<rect x="3" y="5" width="18" height="14" rx="3"></rect>' +
+      '<circle cx="8.5" cy="10" r="1.5"></circle>' +
+      '<path d="M21 15l-4.5-4.5a1.5 1.5 0 0 0-2.1 0L7 18"></path>' +
+      "</svg>";
 
     var html = filtered.map(function (p) {
       var highlightsHtml = p.highlights[currentLang].map(function (item) {
@@ -524,7 +706,14 @@
         );
       }).join("");
 
-      var guiBadge = p.isGuiVariant ? '<span class="gui-badge">GUI</span>' : "";
+      var previewBtnHtml = "";
+      if (p.screenshots && p.screenshots.length > 0) {
+        previewBtnHtml =
+          '<button type="button" class="card-link card-link--preview" data-preview-id="' + escapeHtml(p.id) + '">' +
+          previewIcon +
+          "<span>" + escapeHtml(dict["card.preview"]) + "</span>" +
+          "</button>";
+      }
 
       return (
         '<article class="project-card" style="--card-accent: ' + escapeHtml(p.accent) + ';">' +
@@ -532,13 +721,12 @@
             '<div class="card-header">' +
               '<div class="card-identity">' +
                 '<div class="project-logo-wrap">' +
-                  '<img class="project-logo" src="' + escapeHtml(p.logo) + '" alt="' + escapeHtml(p.name) + ' logo" loading="lazy" />' +
-                  guiBadge +
+                  '<img class="project-logo" src="' + escapeHtml(p.logo) + '" alt="' + escapeHtml(p.name) + ' logo" loading="lazy" width="44" height="44" />' +
                 "</div>" +
                 "<div>" +
                   '<div class="card-title-row">' +
                     '<h3 class="card-title">' + escapeHtml(p.name) + "</h3>" +
-                    '<span class="version-pill">' + escapeHtml(p.version) + "</span>" +
+                    '<span class="version-pill" data-version-for="' + escapeHtml(p.id) + '">' + escapeHtml(p.version) + "</span>" +
                   "</div>" +
                   '<div class="nickname-pill">' + escapeHtml(p.nickname[currentLang]) + "</div>" +
                 "</div>" +
@@ -552,13 +740,181 @@
               platformsHtml +
               '<span class="stack-mini">' + escapeHtml(p.stackNote) + "</span>" +
             "</div>" +
-            '<div class="card-actions">' + linksHtml + "</div>" +
+            '<div class="card-actions">' + linksHtml + previewBtnHtml + "</div>" +
           "</div>" +
         "</article>"
       );
     }).join("");
 
     container.innerHTML = html;
+  }
+
+  /* ==================== Screenshot Preview Modal ==================== */
+  function resolveShotUrl(shot) {
+    if (typeof shot.url === "string") return shot.url;
+    return shot.url[currentLang] || shot.url.zh || shot.url.en;
+  }
+
+  function renderPreviewModal() {
+    var p = previewState.project;
+    if (!p || !p.screenshots || !p.screenshots.length) return;
+
+    var dict = I18N[currentLang];
+    var shots = p.screenshots;
+    var idx = ((previewState.index % shots.length) + shots.length) % shots.length;
+    previewState.index = idx;
+    var shot = shots[idx];
+
+    var titleEl = document.getElementById("preview-title");
+    var counterEl = document.getElementById("preview-counter");
+    var tabsEl = document.getElementById("preview-tabs");
+    var imgEl = document.getElementById("preview-img");
+    var frameEl = document.getElementById("preview-frame");
+    var captionEl = document.getElementById("preview-caption");
+    var hintEl = document.getElementById("preview-hint");
+    var repoLinkEl = document.getElementById("preview-repo-link");
+    var repoLabelEl = document.getElementById("preview-repo-label");
+    var closeBtn = document.getElementById("preview-close");
+    var prevBtn = document.getElementById("preview-prev");
+    var nextBtn = document.getElementById("preview-next");
+
+    if (titleEl) titleEl.textContent = p.name + " · " + p.version;
+    if (counterEl) counterEl.textContent = (idx + 1) + " / " + shots.length;
+    if (captionEl) captionEl.textContent = shot.caption[currentLang];
+    if (hintEl) hintEl.textContent = dict["preview.hint"];
+    if (repoLinkEl) repoLinkEl.href = p.repoUrl;
+    if (repoLabelEl) repoLabelEl.textContent = dict["preview.repo"];
+    if (closeBtn) closeBtn.setAttribute("aria-label", dict["preview.close"]);
+    if (prevBtn) prevBtn.setAttribute("aria-label", dict["preview.prev"]);
+    if (nextBtn) nextBtn.setAttribute("aria-label", dict["preview.next"]);
+
+    if (tabsEl) {
+      tabsEl.innerHTML = shots.map(function (s, i) {
+        return (
+          '<button type="button" class="preview-tab" role="tab" aria-selected="' +
+          (i === idx ? "true" : "false") +
+          '" data-shot-index="' + i + '">' +
+          escapeHtml(s.tab[currentLang]) +
+          "</button>"
+        );
+      }).join("");
+    }
+
+    if (imgEl && frameEl) {
+      var targetUrl = resolveShotUrl(shot);
+      if (imgEl.getAttribute("src") !== targetUrl) {
+        frameEl.classList.add("is-loading");
+        imgEl.onload = function () { frameEl.classList.remove("is-loading"); };
+        imgEl.onerror = function () { frameEl.classList.remove("is-loading"); };
+        imgEl.src = targetUrl;
+      }
+      imgEl.alt = p.name + " - " + shot.caption[currentLang];
+    }
+  }
+
+  function openPreview(projectId, triggerEl) {
+    var project = PROJECTS.find(function (p) { return p.id === projectId; });
+    if (!project || !project.screenshots || !project.screenshots.length) return;
+
+    previewState.project = project;
+    previewState.index = 0;
+    previewState.triggerEl = triggerEl || null;
+
+    var modal = document.getElementById("preview-modal");
+    if (!modal) return;
+    renderPreviewModal();
+    modal.hidden = false;
+    document.body.classList.add("modal-open");
+
+    var closeBtn = document.getElementById("preview-close");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closePreview() {
+    var modal = document.getElementById("preview-modal");
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("modal-open");
+    previewState.project = null;
+    if (previewState.triggerEl && typeof previewState.triggerEl.focus === "function") {
+      previewState.triggerEl.focus();
+    }
+    previewState.triggerEl = null;
+  }
+
+  function stepPreview(delta) {
+    if (!previewState.project) return;
+    previewState.index += delta;
+    renderPreviewModal();
+  }
+
+  /* ==================== Dynamic Latest Version Sync ==================== */
+  function applyVersionsMap(versionsMap) {
+    if (!versionsMap) return;
+    PROJECTS.forEach(function (p) {
+      var v = versionsMap[p.id];
+      if (v && typeof v === "string") {
+        p.version = v;
+        var pill = document.querySelector('[data-version-for="' + p.id + '"]');
+        if (pill) pill.textContent = v;
+      }
+    });
+  }
+
+  function fetchProjectVersion(p) {
+    if (p.versionSource === "package") {
+      return fetch("https://raw.githubusercontent.com/BeingNoAbility/" + p.repo + "/main/package.json")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (pkg) { return pkg && pkg.version ? "v" + String(pkg.version).replace(/^v/, "") : null; })
+        .catch(function () { return null; });
+    }
+    if (p.versionSource === "release-semver") {
+      return fetch("https://api.github.com/repos/BeingNoAbility/" + p.repo + "/releases?per_page=8")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (list) {
+          if (!Array.isArray(list)) return null;
+          var match = list.find(function (rel) { return rel && !rel.draft && /^v\d/.test(rel.tag_name || ""); });
+          return match ? match.tag_name : null;
+        })
+        .catch(function () { return null; });
+    }
+    return fetch("https://api.github.com/repos/BeingNoAbility/" + p.repo + "/releases/latest")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rel) { return rel && rel.tag_name ? rel.tag_name : null; })
+      .catch(function () { return null; });
+  }
+
+  function syncLatestVersions() {
+    if (typeof fetch !== "function") return;
+    try {
+      var raw = localStorage.getItem(VERSION_CACHE_KEY);
+      if (raw) {
+        var cached = JSON.parse(raw);
+        if (cached && cached.versions && Date.now() - cached.ts < VERSION_CACHE_TTL) {
+          applyVersionsMap(cached.versions);
+          return;
+        }
+      }
+    } catch (e) {}
+
+    Promise.all(PROJECTS.map(function (p) {
+      return fetchProjectVersion(p).then(function (v) { return [p.id, v]; });
+    })).then(function (entries) {
+      var map = {};
+      var updated = 0;
+      entries.forEach(function (pair) {
+        if (pair[1]) {
+          map[pair[0]] = pair[1];
+          updated += 1;
+        }
+      });
+      if (updated > 0) {
+        applyVersionsMap(map);
+        try {
+          localStorage.setItem(VERSION_CACHE_KEY, JSON.stringify({ ts: Date.now(), versions: map }));
+        } catch (e) {}
+      }
+    }).catch(function () {});
   }
 
   function applyLang(lang) {
@@ -591,8 +947,15 @@
       themeBtn.setAttribute("aria-label", dict["theme.toggle"]);
     }
 
+    var mascotBtn = document.getElementById("mascot-btn");
+    if (mascotBtn) {
+      mascotBtn.setAttribute("aria-label", dict["mascot.pokeAria"]);
+    }
+
+    renderFilterLabels();
     renderQuote();
     renderProjects();
+    if (previewState.project) renderPreviewModal();
   }
 
   function updateThemeIcon() {
@@ -639,7 +1002,45 @@
       });
     });
 
+    var grid = document.getElementById("projects-grid");
+    if (grid) {
+      grid.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-preview-id]");
+        if (btn) {
+          openPreview(btn.getAttribute("data-preview-id"), btn);
+        }
+      });
+    }
+
+    var backdrop = document.getElementById("preview-backdrop");
+    var closeBtn = document.getElementById("preview-close");
+    var prevBtn = document.getElementById("preview-prev");
+    var nextBtn = document.getElementById("preview-next");
+    var tabsEl = document.getElementById("preview-tabs");
+
+    if (backdrop) backdrop.addEventListener("click", closePreview);
+    if (closeBtn) closeBtn.addEventListener("click", closePreview);
+    if (prevBtn) prevBtn.addEventListener("click", function () { stepPreview(-1); });
+    if (nextBtn) nextBtn.addEventListener("click", function () { stepPreview(1); });
+    if (tabsEl) {
+      tabsEl.addEventListener("click", function (e) {
+        var tab = e.target.closest("[data-shot-index]");
+        if (tab) {
+          previewState.index = Number(tab.getAttribute("data-shot-index")) || 0;
+          renderPreviewModal();
+        }
+      });
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (!previewState.project) return;
+      if (e.key === "Escape") closePreview();
+      else if (e.key === "ArrowLeft") stepPreview(-1);
+      else if (e.key === "ArrowRight") stepPreview(1);
+    });
+
     updateThemeIcon();
     applyLang(detectInitialLang());
+    syncLatestVersions();
   });
 })();
