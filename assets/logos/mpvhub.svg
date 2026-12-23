@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="mpvBg" x1="24" y1="24" x2="488" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#211E1A"/>
+      <stop offset="100%" stop-color="#14110F"/>
+    </linearGradient>
+    <linearGradient id="mpvAccent" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5A687"/>
+      <stop offset="52%" stop-color="#EB845C"/>
+      <stop offset="100%" stop-color="#D96B43"/>
+    </linearGradient>
+    <linearGradient id="mpvSoft" x1="130" y1="120" x2="390" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5A687" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9B6EE6" stop-opacity="0.24"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#mpvBg)" stroke="#EB845C" stroke-opacity="0.34" stroke-width="10"/>
+
+  <!-- Soft outer studio dial ring -->
+  <circle cx="256" cy="256" r="154" fill="url(#mpvSoft)" stroke="url(#mpvAccent)" stroke-width="20" stroke-dasharray="190 48" stroke-linecap="round"/>
+
+  <!-- Inner player circle -->
+  <circle cx="256" cy="256" r="102" fill="#2B2520" stroke="#F5A687" stroke-opacity="0.45" stroke-width="6"/>
+
+  <!-- Rounded cozy Play triangle -->
+  <path d="M228 206 C228 197 238 192 246 196.5 L322 241.5 C330 246.2 330 257.8 322 262.5 L246 307.5 C238 312 228 307 228 298 Z" fill="url(#mpvAccent)"/>
+
+  <!-- Hub satellite plugin dots + cozy sparkle -->
+  <circle cx="388" cy="154" r="18" fill="#9B6EE6"/>
+  <circle cx="124" cy="354" r="14" fill="#F5A687"/>
+  <path d="M114 96 L119 110 L133 115 L119 120 L114 134 L109 120 L95 115 L109 110 Z" fill="#F5CD7E"/>
+</svg>

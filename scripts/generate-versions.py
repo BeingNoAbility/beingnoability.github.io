@@ -15,6 +15,8 @@ from pathlib import Path
 OWNER = "BeingNoAbility"
 
 PROJECTS = [
+    {"id": "mpvhub", "repo": "mpvhub", "source": "release"},
+    {"id": "uvu-player", "repo": "UvU-Player", "source": "release"},
     {"id": "orbis", "repo": "Orbis", "source": "release"},
     {"id": "openlist-glass", "repo": "OpenList-Glass", "source": "package"},
     {"id": "pooldeck", "repo": "PoolDeck", "source": "release"},
@@ -24,9 +26,11 @@ PROJECTS = [
 ]
 
 FALLBACK_VERSIONS = {
+    "mpvhub": "v1.2.1",
+    "uvu-player": "v1.2.0",
     "orbis": "v3.1.4",
     "openlist-glass": "v1.2.0",
-    "pooldeck": "v1.7.2",
+    "pooldeck": "v1.7.3",
     "goforlinux": "v1.0.0-rc.6",
     "webrtc-gateway": "v5.1.0",
     "webrtc-gateway-gui": "v1.8.0",

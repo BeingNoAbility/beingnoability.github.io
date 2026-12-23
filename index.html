@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#0f1123" media="(prefers-color-scheme: dark)" />
     <meta
       name="description"
-      content="BeingNoAbility 的手搓软件小窝 — 宅家折腾 NAS、囤番看漫画与随身 Linux 的 6 款本地优先开源小工具：Orbis、OpenList-Glass、PoolDeck、GoForLinux、WebRTC-Gateway。"
+      content="BeingNoAbility 的手搓软件小窝 — 宅家折腾影音追番、NAS 与随身 Linux 的 7 款本地优先开源小工具：mpvhub、UvU-Player、Orbis、OpenList-Glass、PoolDeck、GoForLinux、WebRTC-Gateway。"
     />
     <link rel="canonical" href="https://beingnoability.github.io/" />
 
@@ -19,7 +19,7 @@
     <meta property="og:title" content="BeingNoAbility 的手搓小窝 ✦ 好用顺手的个人开源小工具集" />
     <meta
       property="og:description"
-      content="宅家折腾 NAS、装机与囤番看漫画时打磨出的 6 款本地优先开源小工具，支持网页直接玩 Demo。"
+      content="宅家折腾影音追番、NAS 与随身 Linux 时打磨出的 7 款本地优先开源小工具，支持网页直接玩 Demo 与插件商店。"
     />
     <meta property="og:image" content="https://beingnoability.github.io/assets/og-card.png" />
     <meta property="og:image:width" content="1200" />
@@ -31,7 +31,7 @@
     <meta name="twitter:title" content="BeingNoAbility 的手搓小窝 ✦ Handcrafted Indie Tools" />
     <meta
       name="twitter:description"
-      content="6 calm, local-first open-source tools for home NAS, anime/media, portable Linux, and zero-client P2P access."
+      content="7 calm, local-first open-source tools for mpv, anime/media, home NAS, portable Linux, and zero-client P2P access."
     />
     <meta name="twitter:image" content="https://beingnoability.github.io/assets/og-card.png" />
 
@@ -60,17 +60,16 @@
             class="brand-avatar"
             src="https://avatars.githubusercontent.com/u/105844676?v=4"
             alt="BeingNoAbility"
-            width="34"
-            height="34"
+            width="32"
+            height="32"
           />
           <span class="brand-name">BeingNoAbility</span>
           <span class="brand-lvl" data-i18n="brand.lvl">Lv.0 手搓小窝</span>
         </a>
 
         <nav class="nav-links" aria-label="Primary">
-          <a href="#projects" data-i18n="nav.projects">手搓小玩意</a>
-          <a href="#ecosystem" data-i18n="nav.ecosystem">宅家拼图</a>
-          <a href="#principles" data-i18n="nav.principles">一点小执念</a>
+          <a href="#quick-launch" data-i18n="nav.webTools">在线直玩</a>
+          <a href="#projects" data-i18n="nav.projects">作品货架</a>
           <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="nav.sponsor">请喝奶茶 ♡</a>
         </nav>
 
@@ -110,13 +109,13 @@
             </div>
 
             <h1>
-              <span data-i18n="hero.titleLead">你好呀，欢迎来到我的</span><br />
+              <span data-i18n="hero.titleLead">你好呀，欢迎来到我的</span>
               <span class="grad-text" data-i18n="hero.titleGrad">手搓软件小窝</span>
               <span class="kaomoji">(｡･ω･｡)ﾉ♡</span>
             </h1>
 
             <p class="hero-lede" data-i18n="hero.lede">
-              ID 叫 BeingNoAbility（无能力者）。平时喜欢宅家折腾 NAS、装机和囤番看漫画。因为实在受不了臃肿难看的全家桶、动不动就逼人注册的云账号，还有把电脑密密麻麻的小按钮硬塞进手机和电视的反人类设计——干脆利用业余时间，把平时自己每天真正在用的小工具一个个捏出来，顺便开源分享给有同样烦恼的朋友。
+              ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS 与装机真正在用的小工具一个个手搓开源。
             </p>
 
             <div class="trait-pills">
@@ -124,13 +123,13 @@
                 <svg class="pill-icon pill-icon--sky" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                   <path d="M8 1.4 L9.8 6.2 L14.6 8 L9.8 9.8 L8 14.6 L6.2 9.8 L1.4 8 L6.2 6.2 Z"></path>
                 </svg>
-                <span data-i18n="trait.1">囤番 &amp; 本地松鼠党</span>
+                <span data-i18n="trait.1">本地优先 · 拒绝云账号</span>
               </span>
               <span class="trait-pill">
                 <svg class="pill-icon pill-icon--pink" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                   <path d="M8 14 C8 14 2 10.2 2 6.2 C2 4.1 3.6 2.6 5.4 2.6 C6.7 2.6 7.5 3.3 8 4.2 C8.5 3.3 9.3 2.6 10.6 2.6 C12.4 2.6 14 4.1 14 6.2 C14 10.2 8 14 8 14 Z"></path>
                 </svg>
-                <span data-i18n="trait.2">颜控 · 毛玻璃爱好者</span>
+                <span data-i18n="trait.2">桌面 / 手机 / TV 各自顺手</span>
               </span>
               <span class="trait-pill">
                 <svg class="pill-icon pill-icon--purple" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -143,109 +142,61 @@
                 <span data-i18n="trait.3">能点一下绝不敲十行命令</span>
               </span>
             </div>
-
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#projects">
-                <span data-i18n="hero.ctaProjects">看看我搓了啥 ✦</span>
-              </a>
-              <a class="btn btn-ghost" href="#quick-launch">
-                <span data-i18n="hero.ctaWebTools">网页直接玩 Demo</span>
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/BeingNoAbility" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
-                </svg>
-                <span data-i18n="hero.ctaGithub">去 GitHub 串门</span>
-              </a>
-            </div>
           </div>
 
           <aside class="atelier-card" aria-label="Atelier Mascot Card">
             <div class="atelier-top">
               <div class="atelier-badge">
                 <span class="online-dot"></span>
-                <span data-i18n="atelier.badge">小窝实时状态 · 营业中</span>
+                <span data-i18n="atelier.badge">小窝营业中 · 7 款工具 / 9 仓库</span>
               </div>
-              <span class="version-pill">HP 100%</span>
+              <button type="button" class="poke-btn" id="poke-btn" data-i18n="vn.poke">戳猫 ✦ 换一句</button>
             </div>
 
-            <div class="mascot-stage">
+            <div class="mascot-compact">
               <button type="button" class="mascot-img-btn" id="mascot-btn" aria-label="戳一戳趴在 NAS 上睡觉的猫猫">
                 <img
                   id="mascot-img"
                   class="mascot-img"
                   src="assets/mascot-cat.svg"
                   alt="Sleeping chibi cat on a warm mini NAS"
-                  width="138"
-                  height="100"
+                  width="104"
+                  height="76"
                 />
               </button>
-
-              <div class="rpg-stats">
-                <div class="rpg-row">
-                  <span class="rpg-key" data-i18n="rpg.k1">日常状态</span>
-                  <span class="rpg-val" data-i18n="rpg.v1">边补番边修小细节</span>
-                </div>
-                <div class="rpg-row">
-                  <span class="rpg-key" data-i18n="rpg.k2">天敌克星</span>
-                  <span class="rpg-val" data-i18n="rpg.v2">强制登录 / 满屏广告 / 丑界面</span>
-                </div>
-                <div class="rpg-row">
-                  <span class="rpg-key" data-i18n="rpg.k3">当前掉落</span>
-                  <span class="rpg-val" data-i18n="rpg.v3">6 件趁手开源小装备</span>
-                </div>
+              <div class="vn-dialogue">
+                <div class="vn-speaker" data-i18n="vn.speaker">💬 趴在 NAS 上的猫猫</div>
+                <p class="vn-text" id="vn-text" aria-live="polite">「名字叫「无能力者 (Lv.0)」，没有超能力，只能靠一行行手搓代码通关日常啦。」</p>
               </div>
-            </div>
-
-            <div class="vn-dialogue">
-              <div class="vn-speaker">
-                <span data-i18n="vn.speaker">💬 趴在热乎 NAS 上的猫猫 · 碎碎念</span>
-                <button type="button" class="poke-btn" id="poke-btn" data-i18n="vn.poke">戳一戳 ✦ 换一句</button>
-              </div>
-              <p class="vn-text" id="vn-text" aria-live="polite">「名字叫「无能力者 (Lv.0)」，没有超能力，只能靠一行行手搓代码通关日常啦。」</p>
             </div>
           </aside>
         </div>
       </section>
 
-      <section class="quick-strip" id="quick-launch">
+      <section class="quick-ribbon-section" id="quick-launch" aria-label="Browser Demos">
         <div class="wrap">
-          <div class="strip-panel">
-            <div class="strip-head">
-              <h2 class="strip-title" data-i18n="quick.title">✦ 不用装软件 · 点开网页就能直接玩</h2>
-              <span class="strip-sub" data-i18n="quick.sub">不想下安装包？下面这四个网页小工坊打开浏览器就能体验</span>
-            </div>
-            <div class="quick-grid">
-              <a class="quick-link" href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">
-                <div class="quick-link-top">
-                  <span data-i18n="quick.gfl.title">GoForLinux 系统配方屋</span>
-                  <span class="quick-arrow" aria-hidden="true">↗</span>
-                </div>
-                <p data-i18n="quick.gfl.desc">像点奶茶加料一样勾好系统和常用软件，一键生成装机分享链接</p>
+          <div class="quick-ribbon">
+            <span class="quick-ribbon-label" data-i18n="quick.label">✦ 免装直玩</span>
+            <div class="quick-pills">
+              <a class="quick-pill" href="https://beingnoability.github.io/mpvhub-registry/" target="_blank" rel="noopener">
+                <span data-i18n="quick.mpvhub">mpvhub 插件商店</span>
+                <span class="quick-arrow" aria-hidden="true">↗</span>
               </a>
-
-              <a class="quick-link" href="https://beingnoability.github.io/OpenList-Glass/demo/" target="_blank" rel="noopener">
-                <div class="quick-link-top">
-                  <span data-i18n="quick.olgDemo.title">OpenList-Glass 换装试衣间</span>
-                  <span class="quick-arrow" aria-hidden="true">↗</span>
-                </div>
-                <p data-i18n="quick.olgDemo.desc">在线乱戳苹果 / 安卓 / Win11 三套毛玻璃皮肤和丝滑看图灯箱</p>
+              <a class="quick-pill" href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">
+                <span data-i18n="quick.gfl">GoForLinux 配方屋</span>
+                <span class="quick-arrow" aria-hidden="true">↗</span>
               </a>
-
-              <a class="quick-link" href="https://beingnoability.github.io/OpenList-Glass/#generator" target="_blank" rel="noopener">
-                <div class="quick-link-top">
-                  <span data-i18n="quick.olgGen.title">网盘两行代码生成器</span>
-                  <span class="quick-arrow" aria-hidden="true">↗</span>
-                </div>
-                <p data-i18n="quick.olgGen.desc">挑个顺眼的氛围背景和紧凑度，复制两行代码贴进后台就搞定</p>
+              <a class="quick-pill" href="https://beingnoability.github.io/OpenList-Glass/demo/" target="_blank" rel="noopener">
+                <span data-i18n="quick.olgDemo">OpenList-Glass 试衣间</span>
+                <span class="quick-arrow" aria-hidden="true">↗</span>
               </a>
-
-              <a class="quick-link" href="https://beingnoability.github.io/WebRTC-Gateway/guide/config-generator" target="_blank" rel="noopener">
-                <div class="quick-link-top">
-                  <span data-i18n="quick.wrtc.title">连回家配置小助手</span>
-                  <span class="quick-arrow" aria-hidden="true">↗</span>
-                </div>
-                <p data-i18n="quick.wrtc.desc">不用背配置参数，填几个空就能生成连回家里电脑的配置单</p>
+              <a class="quick-pill" href="https://beingnoability.github.io/OpenList-Glass/#generator" target="_blank" rel="noopener">
+                <span data-i18n="quick.olgGen">两行代码生成器</span>
+                <span class="quick-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="quick-pill" href="https://beingnoability.github.io/WebRTC-Gateway/guide/config-generator" target="_blank" rel="noopener">
+                <span data-i18n="quick.wrtc">连回家配置助手</span>
+                <span class="quick-arrow" aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -254,105 +205,21 @@
 
       <section class="section" id="projects">
         <div class="wrap">
-          <div class="section-head">
-            <h2 data-i18n="projects.title">✦ 我手搓的这 6 个小玩意儿</h2>
-            <p data-i18n="projects.sub">没有复杂的商业套路，全是平时自己在家里用着顺手、打磨干净的小工具，点开卡片可预览真实界面。</p>
-          </div>
+          <div class="shelf-head">
+            <div class="shelf-title-group">
+              <h2 data-i18n="projects.title">✦ 作品货架</h2>
+              <span class="shelf-hint" data-i18n="projects.sub">点任意卡片的「详情 / 截图」看完整亮点与真机界面</span>
+            </div>
 
-          <div class="filter-bar">
             <div class="filter-group" role="group" aria-label="Project Categories">
               <button type="button" class="chip-btn" data-filter="all" aria-pressed="true"></button>
               <button type="button" class="chip-btn" data-filter="media" aria-pressed="false"></button>
-              <button type="button" class="chip-btn" data-filter="connect" aria-pressed="false"></button>
               <button type="button" class="chip-btn" data-filter="homelab" aria-pressed="false"></button>
+              <button type="button" class="chip-btn" data-filter="connect" aria-pressed="false"></button>
             </div>
           </div>
 
           <div class="projects-grid" id="projects-grid"></div>
-        </div>
-      </section>
-
-      <section class="section" id="ecosystem">
-        <div class="wrap">
-          <div class="section-head">
-            <h2 data-i18n="eco.title">✦ 宅家数字小窝是怎么拼起来的？</h2>
-            <p data-i18n="eco.sub">这几个工具凑在一起，刚好就是我自己每天在家最舒服的一套数字生活流：</p>
-          </div>
-
-          <div class="eco-grid">
-            <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.1.step">SCENE 01 · 随身工作台</span>
-              <h3 data-i18n="eco.1.title">揣在兜里的个人系统盘</h3>
-              <p data-i18n="eco.1.desc">在网页选好习惯的输入法、驱动和软件刷进移动固态，插哪台电脑开机都是自己熟悉的小窝。</p>
-              <div class="eco-projects">
-                <a class="eco-tag" href="https://github.com/BeingNoAbility/GoForLinux" target="_blank" rel="noopener">GoForLinux</a>
-              </div>
-            </div>
-
-            <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.2.step">SCENE 02 · 家中资料库</span>
-              <h3 data-i18n="eco.2.title">让人安心的松鼠党小金库</h3>
-              <p data-i18n="eco.2.desc">照片、番剧和备份静静躺在家里 NAS，打开大白话面板看一眼硬盘温度和备份绿灯就放心了。</p>
-              <div class="eco-projects">
-                <a class="eco-tag" href="https://github.com/BeingNoAbility/PoolDeck" target="_blank" rel="noopener">PoolDeck</a>
-              </div>
-            </div>
-
-            <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.3.step">SCENE 03 · 窝在沙发追番</span>
-              <h3 data-i18n="eco.3.title">每块屏幕都有最舒服的姿势</h3>
-              <p data-i18n="eco.3.desc">网页端贴两行代码换上毛玻璃皮肤；躺沙发拿电视遥控器点开海报墙，直接看 4K 特效字幕新番。</p>
-              <div class="eco-projects">
-                <a class="eco-tag" href="https://github.com/BeingNoAbility/OpenList-Glass" target="_blank" rel="noopener">OpenList-Glass</a>
-                <a class="eco-tag" href="https://github.com/BeingNoAbility/Orbis" target="_blank" rel="noopener">Orbis</a>
-              </div>
-            </div>
-
-            <div class="eco-card">
-              <span class="eco-step" data-i18n="eco.4.step">SCENE 04 · 出门在外连回家</span>
-              <h3 data-i18n="eco.4.title">发张临时通行证就能逛回家</h3>
-              <p data-i18n="eco.4.desc">在外面想调家里的 AI 或给朋友发个大文件夹，浏览器点开链接就能直连，用完随时收回。</p>
-              <div class="eco-projects">
-                <a class="eco-tag" href="https://github.com/BeingNoAbility/WebRTC-Gateway" target="_blank" rel="noopener">WebRTC-Gateway</a>
-                <a class="eco-tag" href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI" target="_blank" rel="noopener">WebRTC-Gateway-GUI</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="principles">
-        <div class="wrap">
-          <div class="section-head">
-            <h2 data-i18n="prin.title">✦ 做软件时的三点小执念</h2>
-            <p data-i18n="prin.sub">虽然只是业余手搓的小作品，但有几件事一直很固执地坚持着：</p>
-          </div>
-
-          <div class="principles-grid">
-            <div class="principle-card">
-              <span class="principle-num" data-i18n="prin.1.tag">执念 01 · 安全感</span>
-              <h3 data-i18n="prin.1.title">自己的数据，就该安安静静待在家里</h3>
-              <p data-i18n="prin.1.desc">
-                不搞强制注册云账号、不塞广告也不偷偷上传遥测，更不会乱改你原本好好的服务器系统——工具应该帮忙省心，而不是喧宾夺主。
-              </p>
-            </div>
-
-            <div class="principle-card">
-              <span class="principle-num" data-i18n="prin.2.tag">执念 02 · 顺手度</span>
-              <h3 data-i18n="prin.2.title">电脑、手机和电视，本来就不该长一个样</h3>
-              <p data-i18n="prin.2.desc">
-                电脑上有键鼠就该有双栏和快捷键；手机上要能单手大拇指够得着；躺在客厅沙发拿遥控器点电视，就该是清清楚楚的大海报。
-              </p>
-            </div>
-
-            <div class="principle-card">
-              <span class="principle-num" data-i18n="prin.3.tag">执念 03 · 人话感</span>
-              <h3 data-i18n="prin.3.title">把折腾留给代码，把轻松和好看留给你</h3>
-              <p data-i18n="prin.3.desc">
-                能用两行代码变好看就绝不让你重装后端，能用大白话说清楚就绝不甩一堆吓人的英文缩写，还顺手做好防手滑保护。
-              </p>
-            </div>
-          </div>
         </div>
       </section>
     </main>
@@ -361,49 +228,69 @@
       <div class="wrap footer-inner">
         <div data-i18n="footer.copy">✦ BeingNoAbility 的手搓小窝 · 愿你今天也用上顺手好看的软件</div>
         <div class="footer-links">
-          <a href="https://github.com/BeingNoAbility" target="_blank" rel="noopener">GitHub (@BeingNoAbility)</a>
+          <a href="https://github.com/BeingNoAbility" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/BeingNoAbility/mpvhub" target="_blank" rel="noopener">mpvhub</a>
+          <a href="https://github.com/BeingNoAbility/UvU-Player" target="_blank" rel="noopener">UvU-Player</a>
           <a href="https://github.com/BeingNoAbility/Orbis" target="_blank" rel="noopener">Orbis</a>
           <a href="https://beingnoability.github.io/OpenList-Glass/" target="_blank" rel="noopener">OpenList-Glass</a>
           <a href="https://github.com/BeingNoAbility/PoolDeck" target="_blank" rel="noopener">PoolDeck</a>
           <a href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">GoForLinux</a>
-          <a href="https://beingnoability.github.io/WebRTC-Gateway/" target="_blank" rel="noopener">WebRTC-Gateway</a>
-          <a href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI" target="_blank" rel="noopener">WebRTC-Gateway-GUI</a>
-          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="footer.sponsor">去爱发电投喂一杯奶茶 ♡</a>
+          <a href="https://github.com/BeingNoAbility/WebRTC-Gateway" target="_blank" rel="noopener">WebRTC-Gateway</a>
+          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="footer.sponsor">投喂奶茶 ♡</a>
         </div>
       </div>
     </footer>
 
-    <!-- Screenshot Preview Lightbox Modal -->
-    <div class="preview-modal" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-title" hidden>
-      <div class="preview-backdrop" id="preview-backdrop"></div>
-      <div class="preview-dialog">
-        <div class="preview-head">
-          <div class="preview-head-info">
-            <h3 class="preview-title" id="preview-title"></h3>
-            <span class="preview-counter" id="preview-counter"></span>
-          </div>
-          <button type="button" class="preview-close" id="preview-close" aria-label="关闭预览">✕</button>
-        </div>
-
-        <div class="preview-tabs" id="preview-tabs" role="tablist"></div>
-
-        <div class="preview-stage">
-          <button type="button" class="preview-arrow preview-arrow--prev" id="preview-prev" aria-label="上一张">‹</button>
-          <figure class="preview-figure">
-            <div class="preview-img-frame" id="preview-frame">
-              <img id="preview-img" src="" alt="" decoding="async" />
+    <!-- Project Detail & Screenshot Modal -->
+    <div class="detail-modal" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+      <div class="detail-backdrop" id="detail-backdrop"></div>
+      <div class="detail-dialog">
+        <div class="detail-head">
+          <div class="detail-identity">
+            <div class="detail-logo-wrap">
+              <img id="detail-logo" src="" alt="" width="34" height="34" />
             </div>
-            <figcaption class="preview-caption" id="preview-caption"></figcaption>
-          </figure>
-          <button type="button" class="preview-arrow preview-arrow--next" id="preview-next" aria-label="下一张">›</button>
+            <div class="detail-head-text">
+              <div class="detail-title-row">
+                <h3 class="detail-title" id="detail-title"></h3>
+                <span class="version-pill" id="detail-version"></span>
+                <span class="detail-stack" id="detail-stack"></span>
+              </div>
+              <p class="detail-tagline" id="detail-tagline"></p>
+            </div>
+          </div>
+          <button type="button" class="detail-close" id="detail-close" aria-label="关闭详情">✕</button>
         </div>
 
-        <div class="preview-foot">
-          <span class="preview-hint" id="preview-hint"></span>
-          <a class="card-link card-link--primary" id="preview-repo-link" href="#" target="_blank" rel="noopener">
-            <span id="preview-repo-label">去仓库看看</span>
-            <span aria-hidden="true">↗</span>
-          </a>
+        <div class="detail-body">
+          <div class="preview-block" id="preview-block" hidden>
+            <div class="preview-toolbar">
+              <div class="preview-tabs" id="preview-tabs" role="tablist"></div>
+              <span class="preview-counter" id="preview-counter"></span>
+            </div>
+            <div class="preview-stage">
+              <button type="button" class="preview-arrow preview-arrow--prev" id="preview-prev" aria-label="上一张">‹</button>
+              <figure class="preview-figure">
+                <div class="preview-img-frame" id="preview-frame">
+                  <img id="preview-img" src="" alt="" decoding="async" />
+                </div>
+                <figcaption class="preview-caption" id="preview-caption"></figcaption>
+              </figure>
+              <button type="button" class="preview-arrow preview-arrow--next" id="preview-next" aria-label="下一张">›</button>
+            </div>
+          </div>
+
+          <div class="detail-highlights-wrap">
+            <h4 class="detail-subhead" id="detail-highlights-heading">核心亮点</h4>
+            <ul class="detail-highlights" id="detail-highlights"></ul>
+          </div>
+
+          <div class="detail-companion" id="detail-companion" hidden></div>
+        </div>
+
+        <div class="detail-foot">
+          <div class="detail-platforms" id="detail-platforms"></div>
+          <div class="detail-actions" id="detail-actions"></div>
         </div>
       </div>
     </div>
