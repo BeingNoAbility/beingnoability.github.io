@@ -1,48 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" width="220" height="160" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 138" width="200" height="138" fill="none">
   <defs>
-    <linearGradient id="nasBody" x1="30" y1="86" x2="190" y2="148" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E2243"/>
-      <stop offset="100%" stop-color="#12152B"/>
+    <linearGradient id="nasGrad" x1="26" y1="84" x2="174" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B89BA"/>
+      <stop offset="100%" stop-color="#53709E"/>
     </linearGradient>
-    <linearGradient id="cushionGlow" x1="20" y1="20" x2="200" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.18"/>
-    </linearGradient>
+    <radialGradient id="cloudHalo" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#DCEEFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#DCEEFF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <ellipse cx="110" cy="100" rx="92" ry="50" fill="url(#cushionGlow)"/>
+  <!-- Soft fluffy sky halo behind NAS -->
+  <ellipse cx="100" cy="84" rx="88" ry="44" fill="url(#cloudHalo)"/>
+  <ellipse cx="100" cy="128" rx="68" ry="6" fill="#A9CFF4" fill-opacity="0.28"/>
 
-  <path d="M34 38 L36.5 44 L42.5 46.5 L36.5 49 L34 55 L31.5 49 L25.5 46.5 L31.5 44 Z" fill="#FBBF24"/>
-  <path d="M186 52 L188 56.5 L192.5 58.5 L188 60.5 L186 65 L184 60.5 L179.5 58.5 L184 56.5 Z" fill="#F472B6"/>
+  <!-- Soft Sky-Slate 4-Bay Mini NAS -->
+  <rect x="28" y="84" width="144" height="42" rx="12" fill="url(#nasGrad)"/>
+  <rect x="29" y="85" width="142" height="40" rx="11" stroke="#A6CBF5" stroke-opacity="0.38" stroke-width="1.2"/>
+  <rect x="39" y="92" width="24" height="26" rx="5" fill="#425982"/>
+  <rect x="69" y="92" width="24" height="26" rx="5" fill="#425982"/>
+  <rect x="99" y="92" width="24" height="26" rx="5" fill="#425982"/>
+  <rect x="129" y="92" width="24" height="26" rx="5" fill="#425982"/>
+  <!-- Bay latches -->
+  <rect x="45" y="109" width="12" height="2.4" rx="1.2" fill="#637EA9" fill-opacity="0.7"/>
+  <rect x="75" y="109" width="12" height="2.4" rx="1.2" fill="#637EA9" fill-opacity="0.7"/>
+  <rect x="105" y="109" width="12" height="2.4" rx="1.2" fill="#637EA9" fill-opacity="0.7"/>
+  <rect x="135" y="109" width="12" height="2.4" rx="1.2" fill="#637EA9" fill-opacity="0.7"/>
+  <!-- Soft pastel status LEDs -->
+  <rect x="46" y="97" width="10" height="2.8" rx="1.4" fill="#8AEAC0"/>
+  <rect x="76" y="97" width="10" height="2.8" rx="1.4" fill="#8AEAC0"/>
+  <rect x="106" y="97" width="10" height="2.8" rx="1.4" fill="#94D2FF"/>
+  <rect x="136" y="97" width="10" height="2.8" rx="1.4" fill="#FFA8CE"/>
 
-  <rect x="42" y="88" width="136" height="56" rx="13" fill="url(#nasBody)" stroke="#6366F1" stroke-width="2"/>
-  <rect x="55" y="98" width="22" height="36" rx="5" fill="#292F58"/>
-  <rect x="83" y="98" width="22" height="36" rx="5" fill="#292F58"/>
-  <rect x="111" y="98" width="22" height="36" rx="5" fill="#292F58"/>
-  <rect x="139" y="98" width="22" height="36" rx="5" fill="#292F58"/>
-  <circle cx="66" cy="106" r="3" fill="#34D399"/>
-  <circle cx="94" cy="106" r="3" fill="#34D399"/>
-  <circle cx="122" cy="106" r="3" fill="#38BDF8"/>
-  <circle cx="150" cy="106" r="3" fill="#FBBF24"/>
+  <!-- Sleek Lazy Sleeping Anime Cat (Cat A proportions, soft #7A94BA lineart, peacefully napping) -->
+  <g transform="translate(32, 34)">
+    <!-- Gently draped tail hanging cozily over NAS corner -->
+    <path d="M104 49 C124 49, 132 58, 126 67 C122 73, 114 70, 117 65" stroke="#7A94BA" stroke-width="6.2" stroke-linecap="round"/>
+    <path d="M104 49 C124 49, 132 58, 126 67 C122 73, 114 70, 117 65" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
 
-  <g transform="translate(54, 38)">
-    <path d="M88 46 C108 46, 110 26, 94 25 C84 25, 83 34, 90 38" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none"/>
-    <ellipse cx="58" cy="38" rx="38" ry="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-    <ellipse cx="72" cy="31" rx="13" ry="9" fill="#FBCFE8"/>
-    <ellipse cx="50" cy="26" rx="8" ry="5" fill="#FDE68A"/>
-    <circle cx="28" cy="33" r="21" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-    <polygon points="11,20 15,3 28,15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
-    <polygon points="14,18 17,8 25,15" fill="#F472B6"/>
-    <polygon points="32,15 45,3 48,20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
-    <polygon points="35,15 43,8 45,18" fill="#F472B6"/>
-    <path d="M17 33 Q21 37 25 33" stroke="#4C1D95" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-    <path d="M32 33 Q36 37 40 33" stroke="#4C1D95" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-    <ellipse cx="15" cy="38" rx="3.8" ry="2" fill="#F472B6" fill-opacity="0.65"/>
-    <ellipse cx="42" cy="38" rx="3.8" ry="2" fill="#F472B6" fill-opacity="0.65"/>
-    <path d="M25.5 38 Q27 41 28.5 38 Q30 41 31.5 38" stroke="#4C1D95" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-    <ellipse cx="21" cy="51" rx="7.5" ry="4.2" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <ellipse cx="38" cy="52" rx="7.5" ry="4.2" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="60" y="9" fill="#A78BFA" font-family="ui-rounded, 'Segoe UI', sans-serif" font-size="14" font-weight="700">z</text>
-    <text x="74" y="-1" fill="#38BDF8" font-family="ui-rounded, 'Segoe UI', sans-serif" font-size="17" font-weight="800">Z</text>
+    <!-- Low, sleek stretched sleeping body (not fat/round!) -->
+    <path d="M34 50 C36 33, 56 26, 78 27 C99 28, 111 37, 111 48.5 C111 51.5, 106 52, 98 52 L36 52 C34.5 52, 34 51.2, 34 50 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Subtle soft sky back shading -->
+    <path d="M68 29 C86 29.5, 100 35, 106 43 C94 40, 80 38, 66 32 Z" fill="#EBF5FF"/>
+
+    <!-- Relaxed slightly-tilted pointed anime ears -->
+    <path d="M16 33 L10.5 16.5 L27 23.5 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M17.2 29.8 L14 20.5 L23.5 24.5 Z" fill="#FFA4CA"/>
+    <path d="M46 31.5 L50.5 15.5 L35.5 23 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M44.6 28.5 L47.2 19.6 L38.5 24 Z" fill="#FFA4CA"/>
+
+    <!-- Sleek head resting low on tucked paws -->
+    <path d="M13 38 C13 27.5, 20.5 22.5, 31 22.5 C41.5 22.5, 49 27.5, 49 38 C49 46.8, 41.5 51.2, 31 51.2 C20.5 51.2, 13 46.8, 13 38 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.6"/>
+    <!-- Tiny forehead fur tuft -->
+    <path d="M29 22.8 Q31 25.5 32.5 22.8" stroke="#9BB4D6" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Peaceful downward-curved sleeping eyes (︶  ︶) -->
+    <path d="M19 37.5 Q22.5 41.2 26 37.5" stroke="#53688A" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M36 37.5 Q39.5 41.2 43 37.5" stroke="#53688A" stroke-width="1.75" stroke-linecap="round"/>
+    <!-- Soft outer sleepy lash hint -->
+    <path d="M18.6 38.2 L17.3 39.2" stroke="#7A94BA" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M43.4 38.2 L44.7 39.2" stroke="#7A94BA" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Soft sakura blush -->
+    <ellipse cx="18" cy="42" rx="3.2" ry="1.6" fill="#FF9AC5" fill-opacity="0.68"/>
+    <ellipse cx="44" cy="42" rx="3.2" ry="1.6" fill="#FF9AC5" fill-opacity="0.68"/>
+
+    <!-- Tiny relaxed sleeping mouth -->
+    <path d="M28.6 43.2 Q31 45 33.4 43.2" stroke="#53688A" stroke-width="1.45" stroke-linecap="round"/>
+
+    <!-- Tucked front paws resting on NAS edge -->
+    <rect x="19" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.4"/>
+    <rect x="32.5" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.4"/>
+
+    <!-- Cozy floating z z Z sleep drift -->
+    <text x="58" y="19" fill="#82BFFA" font-family="ui-rounded, system-ui, sans-serif" font-size="11" font-weight="800" opacity="0.88">z</text>
+    <text x="68" y="10" fill="#60B3FA" font-family="ui-rounded, system-ui, sans-serif" font-size="13.5" font-weight="800" opacity="0.92">z</text>
+    <text x="80" y="1" fill="#F48AB8" font-family="ui-rounded, system-ui, sans-serif" font-size="16" font-weight="900">Z</text>
   </g>
 </svg>

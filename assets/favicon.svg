@@ -1,39 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E1B4B"/>
-      <stop offset="52%" stop-color="#37286A"/>
-      <stop offset="100%" stop-color="#6D286B"/>
-    </linearGradient>
-    <linearGradient id="rim" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7DD3FC"/>
-      <stop offset="50%" stop-color="#A78BFA"/>
-      <stop offset="100%" stop-color="#F472B6"/>
+    <linearGradient id="favSky" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF7FF"/>
+      <stop offset="100%" stop-color="#CBE6FF"/>
     </linearGradient>
   </defs>
 
-  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg)" stroke="url(#rim)" stroke-width="2.4"/>
+  <!-- Soft Fluffy Sky-Blue Postcard Tile -->
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#favSky)" stroke="#8EC5FA" stroke-width="2"/>
+  <rect x="7.5" y="7.5" width="49" height="49" rx="12" stroke="#9ACCF8" stroke-width="1.2" stroke-dasharray="3 2.5" opacity="0.85"/>
 
-  <!-- Cute 4-point sparkle -->
-  <path d="M49 12 L50.6 15.6 L54.2 17.2 L50.6 18.8 L49 22.4 L47.4 18.8 L43.8 17.2 L47.4 15.6 Z" fill="#FDE68A"/>
+  <!-- Small sakura sparkle accent -->
+  <path d="M49 12 L50.4 15.2 L53.6 16.6 L50.4 18 L49 21.2 L47.6 18 L44.4 16.6 L47.6 15.2 Z" fill="#F48AB8"/>
 
-  <!-- Chibi cat ears -->
-  <polygon points="15,28 18,14 29,22" fill="#FFFFFF"/>
-  <polygon points="17.5,26 19.5,17.5 26.5,22.5" fill="#F472B6"/>
-  <polygon points="49,28 46,14 35,22" fill="#FFFFFF"/>
-  <polygon points="46.5,26 44.5,17.5 37.5,22.5" fill="#F472B6"/>
+  <!-- Sleek relaxed pointed ears (soft #7A94BA lineart) -->
+  <path d="M16 32 L13 15 L28 23.5 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M17.5 28.5 L16 19.5 L24.5 24.5 Z" fill="#FFA4CA"/>
+  <path d="M48 32 L51 15 L36 23.5 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M46.5 28.5 L48 19.5 L39.5 24.5 Z" fill="#FFA4CA"/>
 
-  <!-- Chibi cat head -->
-  <ellipse cx="32" cy="36" rx="18.5" ry="15.5" fill="#FFFFFF"/>
+  <!-- Sleek sleepy anime cat head -->
+  <path d="M14 37 C14 26, 22 21, 32 21 C42 21, 50 26, 50 37 C50 46.5, 42 52, 32 52 C22 52, 14 46.5, 14 37 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2"/>
 
-  <!-- Sleeping happy eyes -->
-  <path d="M21 35.5 Q24.5 39 28 35.5" stroke="#4C1D95" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-  <path d="M36 35.5 Q39.5 39 43 35.5" stroke="#4C1D95" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <!-- Peaceful downward sleepy eyes (︶  ︶) -->
+  <path d="M20.5 36.5 Q24 40.5 27.5 36.5" stroke="#53688A" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path d="M36.5 36.5 Q40 40.5 43.5 36.5" stroke="#53688A" stroke-width="2.2" stroke-linecap="round" fill="none"/>
 
-  <!-- Blush cheeks -->
-  <ellipse cx="19" cy="40" rx="3.2" ry="1.8" fill="#F472B6" fill-opacity="0.72"/>
-  <ellipse cx="45" cy="40" rx="3.2" ry="1.8" fill="#F472B6" fill-opacity="0.72"/>
-
-  <!-- Tiny w mouth -->
-  <path d="M29 40.5 Q30.5 43 32 40.5 Q33.5 43 35 40.5" stroke="#4C1D95" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+  <!-- 10% Sakura blush & tiny peaceful smile -->
+  <ellipse cx="20" cy="41.5" rx="3.4" ry="1.8" fill="#FF9AC5" fill-opacity="0.72"/>
+  <ellipse cx="44" cy="41.5" rx="3.4" ry="1.8" fill="#FF9AC5" fill-opacity="0.72"/>
+  <path d="M29.2 42.5 Q32 44.8 34.8 42.5" stroke="#53688A" stroke-width="1.8" stroke-linecap="round" fill="none"/>
 </svg>

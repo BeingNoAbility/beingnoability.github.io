@@ -1,188 +1,213 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" fill="none">
   <defs>
-    <linearGradient id="skyCard" x1="0" y1="0" x2="920" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#151833"/>
-      <stop offset="52%" stop-color="#23224A"/>
-      <stop offset="100%" stop-color="#37285C"/>
+    <!-- 60% Cloud-white paper + soft fluffy sky glow -->
+    <linearGradient id="pcBg" x1="0" y1="0" x2="920" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F9FF"/>
+      <stop offset="52%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5FAFF"/>
     </linearGradient>
-
-    <linearGradient id="windowSky" x1="600" y1="26" x2="860" y2="195" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1A2147"/>
-      <stop offset="52%" stop-color="#3B2D6B"/>
-      <stop offset="82%" stop-color="#8A4B86"/>
-      <stop offset="100%" stop-color="#F48FB1"/>
-    </linearGradient>
-
-    <linearGradient id="screenGrad" x1="590" y1="108" x2="710" y2="188" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="55%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#F472B6"/>
-    </linearGradient>
-
-    <radialGradient id="pinkGlow" cx="0.82" cy="0.78" r="0.45">
-      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    <radialGradient id="skyAuraL" cx="14%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#B8DFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B8DFFF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cyanGlow" cx="0.18" cy="0.15" r="0.48">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="pinkAuraR" cx="88%" cy="12%" r="40%">
+      <stop offset="0%" stop-color="#FFD0E6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFD0E6" stop-opacity="0"/>
     </radialGradient>
+
+    <!-- Soft dreamy sky inside window -->
+    <linearGradient id="winSky" x1="600" y1="36" x2="868" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6BBDFC"/>
+      <stop offset="62%" stop-color="#BCE3FF"/>
+      <stop offset="100%" stop-color="#EDF7FF"/>
+    </linearGradient>
+
+    <!-- Soft slate-blue NAS gradient -->
+    <linearGradient id="nasBody" x1="752" y1="168" x2="858" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B89BA"/>
+      <stop offset="100%" stop-color="#516E9C"/>
+    </linearGradient>
 
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="916" height="256" rx="24"/>
+      <rect x="5" y="5" width="910" height="254" rx="20"/>
     </clipPath>
     <clipPath id="winClip">
-      <rect x="596" y="28" width="276" height="162" rx="14"/>
+      <rect x="606" y="42" width="268" height="132" rx="10"/>
     </clipPath>
+
+    <!-- Perforated Stamp Mask (real scalloped stamp edges!) -->
+    <filter id="stampShadow" x="-16%" y="-16%" width="132%" height="132%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#5FA6E8" flood-opacity="0.28"/>
+    </filter>
+    <mask id="stampMask">
+      <rect x="0" y="0" width="58" height="64" rx="2" fill="#FFFFFF"/>
+      <circle cx="0" cy="8" r="2.6" fill="#000"/><circle cx="0" cy="18" r="2.6" fill="#000"/>
+      <circle cx="0" cy="28" r="2.6" fill="#000"/><circle cx="0" cy="38" r="2.6" fill="#000"/>
+      <circle cx="0" cy="48" r="2.6" fill="#000"/><circle cx="0" cy="58" r="2.6" fill="#000"/>
+      <circle cx="58" cy="8" r="2.6" fill="#000"/><circle cx="58" cy="18" r="2.6" fill="#000"/>
+      <circle cx="58" cy="28" r="2.6" fill="#000"/><circle cx="58" cy="38" r="2.6" fill="#000"/>
+      <circle cx="58" cy="48" r="2.6" fill="#000"/><circle cx="58" cy="58" r="2.6" fill="#000"/>
+      <circle cx="9" cy="0" r="2.6" fill="#000"/><circle cx="19" cy="0" r="2.6" fill="#000"/>
+      <circle cx="29" cy="0" r="2.6" fill="#000"/><circle cx="39" cy="0" r="2.6" fill="#000"/>
+      <circle cx="49" cy="0" r="2.6" fill="#000"/>
+      <circle cx="9" cy="64" r="2.6" fill="#000"/><circle cx="19" cy="64" r="2.6" fill="#000"/>
+      <circle cx="29" cy="64" r="2.6" fill="#000"/><circle cx="39" cy="64" r="2.6" fill="#000"/>
+      <circle cx="49" cy="64" r="2.6" fill="#000"/>
+    </mask>
   </defs>
 
+  <!-- Outer Pure Japanese Postcard Surface -->
   <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="916" height="256" rx="24" fill="url(#skyCard)"/>
-    <rect x="2" y="2" width="916" height="256" rx="24" fill="url(#cyanGlow)"/>
-    <rect x="2" y="2" width="916" height="256" rx="24" fill="url(#pinkGlow)"/>
+    <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#pcBg)"/>
+    <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#skyAuraL)"/>
+    <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#pinkAuraR)"/>
 
-    <!-- Subtle Dot Pattern -->
-    <g fill="#FFFFFF" fill-opacity="0.06">
-      <circle cx="44" cy="36" r="1.5"/><circle cx="76" cy="36" r="1.5"/><circle cx="108" cy="36" r="1.5"/><circle cx="140" cy="36" r="1.5"/>
-      <circle cx="44" cy="68" r="1.5"/><circle cx="76" cy="68" r="1.5"/><circle cx="108" cy="68" r="1.5"/><circle cx="140" cy="68" r="1.5"/>
-      <circle cx="44" cy="236" r="1.5"/><circle cx="76" cy="236" r="1.5"/><circle cx="108" cy="236" r="1.5"/>
-    </g>
+    <!-- Inner Dashed Postcard Frame (圆中有方) -->
+    <rect x="14" y="14" width="892" height="236" rx="14" stroke="#9ACCF8" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 4"/>
 
-    <!-- Decorative 4-Point Anime Sparkles -->
-    <path d="M518 40 L521 48 L529 51 L521 54 L518 62 L515 54 L507 51 L515 48 Z" fill="#FDE68A" fill-opacity="0.9"/>
-    <path d="M554 76 L556 81 L561 83 L556 85 L554 90 L552 85 L547 83 L552 81 Z" fill="#7DD3FC" fill-opacity="0.85"/>
-    <path d="M522 200 L524.5 206 L530.5 208.5 L524.5 211 L522 217 L519.5 211 L513.5 208.5 L519.5 206 Z" fill="#F9A8D4" fill-opacity="0.85"/>
+    <!-- Subtle Letter Ruled Lines behind left copy -->
+    <line x1="44" y1="154" x2="532" y2="154" stroke="#A6D2FA" stroke-opacity="0.34" stroke-width="1"/>
+    <line x1="44" y1="178" x2="532" y2="178" stroke="#A6D2FA" stroke-opacity="0.34" stroke-width="1"/>
 
-    <!-- ================= RIGHT SCENE: COZY ANIME ROOM WINDOW & DESK ================= -->
-    <rect x="590" y="22" width="288" height="174" rx="18" fill="#12142B" stroke="#4C447C" stroke-width="2"/>
-    <g clip-path="url(#winClip)">
-      <rect x="596" y="28" width="276" height="162" fill="url(#windowSky)"/>
-
-      <!-- Shooting Star -->
-      <line x1="636" y1="68" x2="686" y2="46" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.78"/>
-      <circle cx="636" cy="68" r="2.3" fill="#FEF08A"/>
-
-      <!-- Stars in Sky -->
-      <circle cx="622" cy="46" r="1.4" fill="#FFFFFF" fill-opacity="0.9"/>
-      <circle cx="718" cy="44" r="1.6" fill="#FFFFFF" fill-opacity="0.85"/>
-      <circle cx="754" cy="66" r="1.2" fill="#FEF08A" fill-opacity="0.9"/>
-      <circle cx="670" cy="86" r="1.3" fill="#FFFFFF" fill-opacity="0.75"/>
-      <path d="M786 42 L788 47 L793 49 L788 51 L786 56 L784 51 L779 49 L784 47 Z" fill="#FEF08A" fill-opacity="0.92"/>
-
-      <!-- Crescent Moon -->
-      <path d="M828 48 A 19 19 0 1 0 848 74 A 15 15 0 1 1 828 48 Z" fill="#FEF3C7"/>
-
-      <!-- Soft Anime Twilight Clouds -->
-      <g fill="#FBCFE8" fill-opacity="0.32">
-        <ellipse cx="655" cy="148" rx="52" ry="15"/>
-        <ellipse cx="688" cy="144" rx="34" ry="13"/>
-        <ellipse cx="812" cy="138" rx="48" ry="13"/>
-        <ellipse cx="780" cy="142" rx="30" ry="10"/>
+    <!-- Real Scalloped Pink Cat-Paw Postage Stamp + Circular & Wavy Postmark -->
+    <g transform="translate(490, 26)">
+      <!-- Circular Postmark & Wavy Cancellation Lines -->
+      <g opacity="0.62">
+        <circle cx="-16" cy="33" r="21" stroke="#F48AB8" stroke-width="1.3" stroke-dasharray="3 2"/>
+        <circle cx="-16" cy="33" r="15.5" stroke="#F48AB8" stroke-width="1"/>
+        <text x="-16" y="31.5" text-anchor="middle" fill="#D45A90" font-family="ui-rounded, system-ui, sans-serif" font-size="6.4" font-weight="800">SKY POST</text>
+        <text x="-16" y="39.5" text-anchor="middle" fill="#D45A90" font-family="ui-rounded, system-ui, sans-serif" font-size="5.8" font-weight="800">LV.0 ♡</text>
+        <path d="M8 23 Q18 18 28 23 T48 23 T68 23" stroke="#76B0E8" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M8 33 Q18 28 28 33 T48 33 T68 33" stroke="#76B0E8" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M8 43 Q18 38 28 43 T48 43 T68 43" stroke="#76B0E8" stroke-width="1.2" stroke-linecap="round"/>
       </g>
-
-      <!-- Distant Cozy Rooftops Silhouette -->
-      <path d="M596 166 L618 166 L618 154 L638 154 L638 162 L662 162 L662 148 L688 148 L688 164 L752 164 L752 152 L782 152 L782 160 L812 160 L812 145 L842 145 L842 162 L872 162 L872 190 L596 190 Z" fill="#1E1B42" fill-opacity="0.85"/>
-      <rect x="668" y="154" width="5" height="6" rx="1" fill="#FDE68A" fill-opacity="0.85"/>
-      <rect x="677" y="154" width="5" height="6" rx="1" fill="#FDE68A" fill-opacity="0.65"/>
-      <rect x="820" y="151" width="5" height="6" rx="1" fill="#F9A8D4" fill-opacity="0.85"/>
-      <rect x="829" y="151" width="5" height="6" rx="1" fill="#FDE68A" fill-opacity="0.85"/>
-
-      <!-- Window Mullions -->
-      <line x1="734" y1="28" x2="734" y2="190" stroke="#181936" stroke-width="4"/>
-      <line x1="596" y1="108" x2="872" y2="108" stroke="#181936" stroke-width="3.5"/>
+      <!-- Perforated Stamp (gently tilted, with crisp sky shadow so scalloped teeth stand out!) -->
+      <g transform="translate(24, 2) rotate(3)" filter="url(#stampShadow)">
+        <g mask="url(#stampMask)">
+          <rect x="0" y="0" width="58" height="64" fill="#FFFFFF"/>
+          <rect x="6" y="6" width="46" height="52" rx="3" fill="#FFF2F8" stroke="#F4A0C6" stroke-width="1.2"/>
+        </g>
+        <!-- Cute 4-toe cat paw inside stamp -->
+        <g transform="translate(20, 15) scale(1.12)" fill="#F48AB8">
+          <ellipse cx="2.9" cy="7.5" rx="1.25" ry="1.75" transform="rotate(-26 2.9 7.5)"/>
+          <ellipse cx="6.1" cy="4.4" rx="1.35" ry="1.9" transform="rotate(-10 6.1 4.4)"/>
+          <ellipse cx="9.9" cy="4.4" rx="1.35" ry="1.9" transform="rotate(10 9.9 4.4)"/>
+          <ellipse cx="13.1" cy="7.5" rx="1.25" ry="1.75" transform="rotate(26 13.1 7.5)"/>
+          <path d="M8 7.8 C5.8 7.8 4.2 9.4 4.2 11.3 C4.2 12.7 5.3 13.8 6.6 13.8 C7.3 13.8 7.6 13.4 8 13.4 C8.4 13.4 8.7 13.8 9.4 13.8 C10.7 13.8 11.8 12.7 11.8 11.3 C11.8 9.4 10.2 7.8 8 7.8 Z"/>
+        </g>
+        <text x="29" y="51" text-anchor="middle" fill="#C24C82" font-family="ui-rounded, system-ui, sans-serif" font-size="8.2" font-weight="800">LV.0</text>
+      </g>
     </g>
 
-    <!-- Warm Wooden Desk Surface -->
-    <rect x="564" y="212" width="332" height="18" rx="7" fill="#3B2A4A" stroke="#5B4670" stroke-width="1.5"/>
+    <!-- ================= RIGHT SCENE: DREAMY SKY WINDOW & LAZY SLEEPING CAT ON NAS ================= -->
+    <!-- Soft sky-framed window (NO harsh black outline) -->
+    <rect x="601" y="37" width="278" height="142" rx="14" fill="#FFFFFF" stroke="#9ACCF8" stroke-width="1.8"/>
+    <g clip-path="url(#winClip)">
+      <rect x="606" y="42" width="268" height="132" fill="url(#winSky)"/>
 
-    <!-- Indie Maker Monitor -->
-    <rect x="632" y="192" width="24" height="20" rx="3" fill="#2A2749"/>
-    <rect x="618" y="208" width="52" height="5" rx="2.5" fill="#474275"/>
-    <rect x="580" y="114" width="128" height="82" rx="11" fill="#0F1329" stroke="#6366F1" stroke-width="2"/>
-    <rect x="587" y="121" width="114" height="68" rx="7" fill="url(#screenGrad)" fill-opacity="0.22"/>
-    <circle cx="596" cy="129" r="2.5" fill="#F472B6"/>
-    <circle cx="604" cy="129" r="2.5" fill="#FBBF24"/>
-    <circle cx="612" cy="129" r="2.5" fill="#34D399"/>
-    <rect x="596" y="140" width="54" height="7" rx="3.5" fill="#7DD3FC" fill-opacity="0.9"/>
-    <rect x="596" y="153" width="82" height="6" rx="3" fill="#C4B5FD" fill-opacity="0.75"/>
-    <rect x="596" y="165" width="66" height="6" rx="3" fill="#F9A8D4" fill-opacity="0.75"/>
-    <path d="M680 144 C680 141, 685 141, 685 144 C685 141, 690 141, 690 144 C690 148, 685 151, 685 151 C685 151, 680 148, 680 144 Z" fill="#F472B6"/>
+      <!-- Fluffy anime clouds -->
+      <path d="M618 98 H714 C714 88 704 82 693 84 C688 74 674 71 663 78 C653 73 638 77 634 87 C624 86 618 91 618 98 Z" fill="#FFFFFF" fill-opacity="0.94"/>
+      <path d="M778 82 H862 C862 73 853 68 843 70 C837 61 824 60 816 67 C806 64 795 69 792 76 C784 75 778 78 778 82 Z" fill="#FFFFFF" fill-opacity="0.92"/>
 
-    <!-- Steaming Hot Tea Mug -->
-    <path d="M728 177 C726 171, 731 167, 729 161" stroke="#FBCFE8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
-    <path d="M737 175 C735 169, 740 165, 738 159" stroke="#FBCFE8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.55"/>
-    <rect x="721" y="183" width="24" height="29" rx="6" fill="#FCE7F3" stroke="#F472B6" stroke-width="1.5"/>
-    <path d="M745 190 H749 A 5 5 0 0 1 749 202 H745" stroke="#FCE7F3" stroke-width="3" fill="none"/>
-    <path d="M729 197 Q733 201 737 197" stroke="#DB2777" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+      <!-- 10% Sakura petals drifting in sky -->
+      <ellipse cx="722" cy="108" rx="4.5" ry="2.4" transform="rotate(-24 722 108)" fill="#FFA2CA"/>
+      <ellipse cx="776" cy="96" rx="4" ry="2.2" transform="rotate(20 776 96)" fill="#FFA2CA"/>
+      <ellipse cx="696" cy="64" rx="3.4" ry="1.9" transform="rotate(14 696 64)" fill="#FFB3D4"/>
 
-    <!-- Mini 4-Bay HomeLab NAS Box -->
-    <rect x="764" y="164" width="96" height="48" rx="10" fill="#13172E" stroke="#4F46E5" stroke-width="1.8"/>
-    <rect x="773" y="172" width="16" height="32" rx="4" fill="#1E2444"/>
-    <rect x="793" y="172" width="16" height="32" rx="4" fill="#1E2444"/>
-    <rect x="813" y="172" width="16" height="32" rx="4" fill="#1E2444"/>
-    <rect x="833" y="172" width="16" height="32" rx="4" fill="#1E2444"/>
-    <circle cx="781" cy="178" r="2.2" fill="#34D399"/>
-    <circle cx="801" cy="178" r="2.2" fill="#34D399"/>
-    <circle cx="821" cy="178" r="2.2" fill="#38BDF8"/>
-    <circle cx="841" cy="178" r="2.2" fill="#FBBF24"/>
+      <!-- Soft distant horizon -->
+      <path d="M606 152 L632 152 L632 141 L654 141 L654 148 L682 148 L682 135 L710 135 L710 150 L768 150 L768 139 L798 139 L798 146 L826 146 L826 135 L854 135 L854 150 L874 150 L874 174 L606 174 Z" fill="#8BBEEB" fill-opacity="0.4"/>
 
-    <!-- CHIBI ANIME CAT SLEEPING ON TOP OF THE WARM NAS -->
-    <g transform="translate(774, 126)">
-      <path d="M66 34 C80 34, 82 20, 70 19 C63 19, 62 26, 67 28" stroke="#FFF1F2" stroke-width="7" stroke-linecap="round" fill="none"/>
-      <ellipse cx="42" cy="28" rx="28" ry="15" fill="#FFF1F2"/>
-      <ellipse cx="52" cy="23" rx="10" ry="7" fill="#FBCFE8"/>
-      <circle cx="21" cy="24" r="15" fill="#FFF1F2"/>
-      <polygon points="9,15 12,3 21,11" fill="#FFF1F2"/>
-      <polygon points="11,13 13,6 19,11" fill="#F472B6"/>
-      <polygon points="24,11 33,3 35,15" fill="#FFF1F2"/>
-      <polygon points="26,11 32,6 33,13" fill="#F472B6"/>
-      <path d="M13 24 Q16 27 19 24" stroke="#4C1D95" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-      <path d="M24 24 Q27 27 30 24" stroke="#4C1D95" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-      <ellipse cx="12" cy="27.5" rx="2.6" ry="1.4" fill="#F472B6" fill-opacity="0.7"/>
-      <ellipse cx="31" cy="27.5" rx="2.6" ry="1.4" fill="#F472B6" fill-opacity="0.7"/>
-      <path d="M19.5 27.5 Q20.5 29.5 21.5 27.5 Q22.5 29.5 23.5 27.5" stroke="#4C1D95" stroke-width="1.4" stroke-linecap="round" fill="none"/>
-      <ellipse cx="16" cy="38" rx="5.5" ry="3.2" fill="#FFFFFF"/>
-      <ellipse cx="28" cy="39" rx="5.5" ry="3.2" fill="#FFFFFF"/>
-      <text x="44" y="6" fill="#C4B5FD" font-family="ui-rounded, 'Segoe UI', sans-serif" font-size="11" font-weight="700">z</text>
-      <text x="54" y="-2" fill="#7DD3FC" font-family="ui-rounded, 'Segoe UI', sans-serif" font-size="13" font-weight="800">Z</text>
+      <!-- Gentle white-sky window mullions -->
+      <line x1="740" y1="42" x2="740" y2="174" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2.4"/>
+      <line x1="606" y1="108" x2="874" y2="108" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2.4"/>
     </g>
 
-    <!-- ================= LEFT CONTENT: YOUTHFUL ACG BIO HEADER ================= -->
-    <rect x="44" y="34" width="272" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#C4B5FD" stroke-opacity="0.38"/>
-    <circle cx="60" cy="48" r="4" fill="#F472B6"/>
-    <text x="72" y="52.5" fill="#F3E8FF" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="12.5" font-weight="700">Lv.0 无能力者的手搓小窝 · Cozy Lab</text>
+    <!-- Soft Desk Shelf -->
+    <rect x="574" y="206" width="314" height="14" rx="7" fill="#E6F3FF" stroke="#9ACCF8" stroke-width="1.6"/>
 
-    <text x="44" y="106" font-family="ui-rounded, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="33" font-weight="800">
-      <tspan fill="#FFFFFF">Hi, I'm </tspan><tspan fill="#7DD3FC">Being</tspan><tspan fill="#C4B5FD">No</tspan><tspan fill="#F9A8D4">Ability</tspan>
+    <!-- Minimal Cute Monitor -->
+    <rect x="636" y="190" width="18" height="16" rx="2.5" fill="#DCEEFF" stroke="#8FB8E2" stroke-width="1.5"/>
+    <rect x="590" y="118" width="110" height="72" rx="11" fill="#FFFFFF" stroke="#8FB8E2" stroke-width="1.6"/>
+    <rect x="596" y="124" width="98" height="60" rx="7" fill="#F2F9FF" stroke="#CBE3FC" stroke-width="1.1"/>
+    <circle cx="605" cy="132" r="2.3" fill="#F48AB8"/>
+    <circle cx="613" cy="132" r="2.3" fill="#6BBDFC"/>
+    <circle cx="621" cy="132" r="2.3" fill="#C4E1FC"/>
+    <rect x="605" y="143" width="44" height="5.2" rx="2.6" fill="#68B8FA"/>
+    <rect x="605" y="153" width="68" height="4.8" rx="2.4" fill="#C4E1FC"/>
+    <rect x="605" y="163" width="50" height="4.8" rx="2.4" fill="#FFC5DE"/>
+
+    <!-- Cute Warm Mug -->
+    <rect x="716" y="182" width="21" height="24" rx="5.5" fill="#FFFFFF" stroke="#8FB8E2" stroke-width="1.5"/>
+    <path d="M737 188 H741 A 4 4 0 0 1 741 198 H737" stroke="#8FB8E2" stroke-width="1.5" fill="none"/>
+    <path d="M722.5 194 Q726.5 197 730.5 194" stroke="#F48AB8" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Soft Slate-Blue 4-Bay NAS -->
+    <rect x="754" y="169" width="102" height="37" rx="9" fill="url(#nasBody)"/>
+    <rect x="762" y="175" width="17" height="24" rx="3.5" fill="#425982"/>
+    <rect x="784" y="175" width="17" height="24" rx="3.5" fill="#425982"/>
+    <rect x="806" y="175" width="17" height="24" rx="3.5" fill="#425982"/>
+    <rect x="828" y="175" width="17" height="24" rx="3.5" fill="#425982"/>
+    <rect x="766" y="179" width="9" height="2.4" rx="1.2" fill="#8AEAC0"/>
+    <rect x="788" y="179" width="9" height="2.4" rx="1.2" fill="#8AEAC0"/>
+    <rect x="810" y="179" width="9" height="2.4" rx="1.2" fill="#94D2FF"/>
+    <rect x="832" y="179" width="9" height="2.4" rx="1.2" fill="#FFA8CE"/>
+
+    <!-- Sleek Lazy Sleeping Cat A on NAS (matching site mascot!) -->
+    <g transform="translate(756, 134) scale(0.70)">
+      <path d="M104 49 C124 49, 132 58, 126 67 C122 73, 114 70, 117 65" stroke="#7A94BA" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M104 49 C124 49, 132 58, 126 67 C122 73, 114 70, 117 65" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round"/>
+      <path d="M34 50 C36 33, 56 26, 78 27 C99 28, 111 37, 111 48.5 C111 51.5, 106 52, 98 52 L36 52 C34.5 52, 34 51.2, 34 50 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M68 29 C86 29.5, 100 35, 106 43 C94 40, 80 38, 66 32 Z" fill="#EBF5FF"/>
+      <path d="M16 33 L10.5 16.5 L27 23.5 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M17.2 29.8 L14 20.5 L23.5 24.5 Z" fill="#FFA4CA"/>
+      <path d="M46 31.5 L50.5 15.5 L35.5 23 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M44.6 28.5 L47.2 19.6 L38.5 24 Z" fill="#FFA4CA"/>
+      <path d="M13 38 C13 27.5, 20.5 22.5, 31 22.5 C41.5 22.5, 49 27.5, 49 38 C49 46.8, 41.5 51.2, 31 51.2 C20.5 51.2, 13 46.8, 13 38 Z" fill="#FFFFFF" stroke="#7A94BA" stroke-width="2"/>
+      <path d="M19 37.5 Q22.5 41.2 26 37.5" stroke="#53688A" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M36 37.5 Q39.5 41.2 43 37.5" stroke="#53688A" stroke-width="2.1" stroke-linecap="round"/>
+      <ellipse cx="18" cy="42" rx="3.4" ry="1.7" fill="#FF9AC5" fill-opacity="0.72"/>
+      <ellipse cx="44" cy="42" rx="3.4" ry="1.7" fill="#FF9AC5" fill-opacity="0.72"/>
+      <path d="M28.6 43.2 Q31 45 33.4 43.2" stroke="#53688A" stroke-width="1.7" stroke-linecap="round"/>
+      <rect x="19" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.8"/>
+      <rect x="32.5" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.8"/>
+      <text x="58" y="18" fill="#FFFFFF" font-family="ui-rounded, system-ui, sans-serif" font-size="13" font-weight="800">z</text>
+      <text x="72" y="7" fill="#F48AB8" font-family="ui-rounded, system-ui, sans-serif" font-size="17" font-weight="900">Z</text>
+    </g>
+
+    <!-- ================= LEFT POSTCARD TYPOGRAPHY & SOFT 6:3:1 TAGS ================= -->
+    <rect x="44" y="38" width="248" height="26" rx="8" fill="#FFFFFF" stroke="#9ACCF8" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <circle cx="59" cy="51" r="4" fill="#F48AB8"/>
+    <text x="71" y="55.2" fill="#2D6FB3" font-family="ui-rounded, 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="11.8" font-weight="800">晴空邮局 · Lv.0 无能力者的手搓小窝</text>
+
+    <text x="44" y="110" font-family="ui-rounded, 'Hiragino Maru Gothic ProN', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="35" font-weight="900">
+      <tspan fill="#304769">Hi, I'm </tspan><tspan fill="#55A7F4">BeingNo</tspan><tspan fill="#F48AB8">Ability</tspan>
     </text>
 
-    <text x="44" y="142" fill="#F1F5F9" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="15" font-weight="600">名为「无能力者」，遇到不顺手的软件就会忍不住自己搓一个。</text>
-    <text x="44" y="168" fill="#CBD5E1" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="13" fill-opacity="0.9">宅家折腾 NAS、装机与囤番 · 讨厌臃肿全家桶和强制云账号，偏爱干净好看的小工具。</text>
+    <text x="44" y="146" fill="#375175" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="14.8" font-weight="700">名为「无能力者」，遇到不顺手的软件就会忍不住自己搓一个。</text>
+    <text x="44" y="170" fill="#647DA2" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12.8" font-weight="600">宅家折腾影音追番、NAS 与装机 · 拒绝强制云账号，偏爱干净顺手的小工具。</text>
 
-    <!-- Trait Pills with crisp matched SVG icons -->
-    <g transform="translate(44, 194)" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', -apple-system, sans-serif" font-size="12.5" font-weight="600">
-      <!-- Pill 1: Sparkle -->
-      <rect x="0" y="0" width="122" height="30" rx="15" fill="#38BDF8" fill-opacity="0.16" stroke="#7DD3FC" stroke-opacity="0.4"/>
-      <path d="M21 9.5 L22.5 13.5 L26.5 15 L22.5 16.5 L21 20.5 L19.5 16.5 L15.5 15 L19.5 13.5 Z" fill="#7DD3FC"/>
-      <text x="32" y="19.5" fill="#BAE6FD">本地松鼠党</text>
+    <!-- 3 Soft Sky-Dominant Postcard Tags (6:3:1) -->
+    <g transform="translate(44, 196)" font-family="ui-rounded, 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12" font-weight="800">
+      <rect x="0" y="0" width="114" height="28" rx="9" fill="#FFFFFF" stroke="#9ACCF8" stroke-width="1.4"/>
+      <path d="M18 9 L19.4 12.6 L23 14 L19.4 15.4 L18 19 L16.6 15.4 L13 14 L16.6 12.6 Z" fill="#60B3FA"/>
+      <text x="29" y="18.2" fill="#2D6FB3">本地松鼠党</text>
 
-      <!-- Pill 2: Heart -->
-      <rect x="132" y="0" width="136" height="30" rx="15" fill="#F472B6" fill-opacity="0.16" stroke="#F9A8D4" stroke-opacity="0.4"/>
-      <path d="M153 19.8 C153 19.8 147.2 16.4 147.2 13 C147.2 11.2 148.6 10 150.2 10 C151.4 10 152.4 10.7 153 11.6 C153.6 10.7 154.6 10 155.8 10 C157.4 10 158.8 11.2 158.8 13 C158.8 16.4 153 19.8 153 19.8 Z" fill="#F9A8D4"/>
-      <text x="165" y="19.5" fill="#FBCFE8">颜控 &amp; 毛玻璃</text>
+      <rect x="126" y="0" width="124" height="28" rx="9" fill="#FFF3F8" stroke="#F4A0C6" stroke-width="1.4"/>
+      <path d="M144 18.5 C144 18.5 138.6 15.3 138.6 12.1 C138.6 10.4 139.9 9.3 141.4 9.3 C142.5 9.3 143.4 9.9 144 10.8 C144.6 9.9 145.5 9.3 146.6 9.3 C148.1 9.3 149.4 10.4 149.4 12.1 C149.4 15.3 144 18.5 144 18.5 Z" fill="#F48AB8"/>
+      <text x="155" y="18.2" fill="#C24C82">颜控 &amp; 治愈</text>
 
-      <!-- Pill 3: Cute Cat Paw -->
-      <rect x="278" y="0" width="124" height="30" rx="15" fill="#A78BFA" fill-opacity="0.18" stroke="#C4B5FD" stroke-opacity="0.4"/>
-      <g transform="translate(292, 8.2) scale(0.84)" fill="#DDD6FE">
+      <rect x="262" y="0" width="114" height="28" rx="9" fill="#FFFFFF" stroke="#9ACCF8" stroke-width="1.4"/>
+      <g transform="translate(274, 7.6) scale(0.8)" fill="#60B3FA">
         <ellipse cx="2.9" cy="7.5" rx="1.25" ry="1.75" transform="rotate(-26 2.9 7.5)"/>
         <ellipse cx="6.1" cy="4.4" rx="1.35" ry="1.9" transform="rotate(-10 6.1 4.4)"/>
         <ellipse cx="9.9" cy="4.4" rx="1.35" ry="1.9" transform="rotate(10 9.9 4.4)"/>
         <ellipse cx="13.1" cy="7.5" rx="1.25" ry="1.75" transform="rotate(26 13.1 7.5)"/>
         <path d="M8 7.8 C5.8 7.8 4.2 9.4 4.2 11.3 C4.2 12.7 5.3 13.8 6.6 13.8 C7.3 13.8 7.6 13.4 8 13.4 C8.4 13.4 8.7 13.8 9.4 13.8 C10.7 13.8 11.8 12.7 11.8 11.3 C11.8 9.4 10.2 7.8 8 7.8 Z"/>
       </g>
-      <text x="311" y="19.5" fill="#DDD6FE">懒人友好派</text>
+      <text x="292" y="18.2" fill="#2D6FB3">懒人友好派</text>
     </g>
   </g>
 
-  <rect x="2" y="2" width="916" height="256" rx="24" stroke="#C4B5FD" stroke-opacity="0.3" stroke-width="2"/>
+  <!-- Soft Fluffy Sky Outer Border (no harsh dark ink!) -->
+  <rect x="5" y="5" width="910" height="254" rx="20" stroke="#9ACCF8" stroke-opacity="0.72" stroke-width="1.8"/>
 </svg>

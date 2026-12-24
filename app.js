@@ -6,6 +6,7 @@
   var QUOTES = {
     zh: [
       "名字叫「无能力者 (Lv.0)」，没有超能力，只能靠一行行手搓代码通关日常啦。",
+      "唔姆……NAS 顶上暖呼呼的最适合睡懒觉了，戳醒我就顺手逛逛下面的明信片小工具吧～",
       "NAS 里的番剧和漫画囤得比看得还快……松鼠党应该都懂这种安全感吧！",
       "能用两行代码换上好看皮肤的事，绝不让你重装整个服务端 (｀・ω・´)",
       "原版 mpv 很好用，就是手改配置太折腾——干脆给它配个可视化面板和插件商店。",
@@ -15,6 +16,7 @@
     ],
     en: [
       "Named 'BeingNoAbility (Lv.0)' — no superpowers here, just crafting cozy tools to clear daily life.",
+      "Mmh… the warm NAS top is prime nap territory! Since you poked me awake, go peek at the postcards below~",
       "My NAS anime backlog grows way faster than I can watch it... fellow data hoarders understand that peace of mind!",
       "If 2 lines of code can give your cloud drive a glass makeover, nobody should have to reinstall a server (｀・ω・´)",
       "Stock mpv is awesome, just tedious to configure by hand — so I built a cozy control center and plugin store for it.",
@@ -27,12 +29,16 @@
   var PROJECTS = [
     {
       id: "mpvhub",
+      stampNo: "NO.01",
       name: "mpvhub",
       version: "v1.2.1",
       category: "media",
       logo: "assets/logos/mpvhub.svg",
-      accent: "linear-gradient(90deg, #f5a687, #eb845c, #9b6ee6)",
-      companionBadge: { zh: "32 插件商店", en: "32-Pkg Store" },
+      badge: { zh: "插件商店", en: "32 Plugins" },
+      friendlyPlatforms: {
+        zh: "电脑三端 · 手机扫码遥控",
+        en: "Win / Mac / Linux · QR Phone Remote"
+      },
       summary: {
         zh: "原版 mpv 的可视化面板、签名插件/着色器商店与手机扫码遥控。",
         en: "Visual control center, signed plugin & shader store, and QR phone remote for stock mpv."
@@ -80,12 +86,16 @@
     },
     {
       id: "uvu-player",
+      stampNo: "NO.02",
       name: "UvU-Player",
       version: "v1.2.0",
       category: "media",
       logo: "assets/logos/uvu-player.png",
-      accent: "linear-gradient(90deg, #60a5fa, #818cf8, #f4a4b8)",
-      companionBadge: { zh: "弹幕 & 剧评", en: "Danmaku" },
+      badge: { zh: "弹幕剧评", en: "Danmaku" },
+      friendlyPlatforms: {
+        zh: "Android 手机 · 客厅 TV",
+        en: "Android Phone · Android TV"
+      },
       summary: {
         zh: "无海报墙、直来直去的 Android / TV 目录视频播放器，可选配弹幕与 Bangumi 评论插件。",
         en: "Clean, no-bloat Android & Android TV folder video player with optional Danmaku & Bangumi comments."
@@ -144,11 +154,16 @@
     },
     {
       id: "orbis",
+      stampNo: "NO.03",
       name: "Orbis",
       version: "v3.1.4",
       category: "media",
       logo: "assets/logos/orbis.svg",
-      accent: "linear-gradient(90deg, #38bdf8, #6366f1, #ec4899)",
+      badge: { zh: "三端影院", en: "3-Screen" },
+      friendlyPlatforms: {
+        zh: "电脑 · 手机平板 · 客厅电视",
+        en: "Desktop · Mobile · Android TV"
+      },
       summary: {
         zh: "全能三端 OpenList / WebDAV 管家：电脑双栏、手机单手、TV 海报墙影院与压缩包漫画直翻。",
         en: "Multi-screen OpenList & WebDAV media hub: dual-pane desktop, one-hand mobile & TV poster cinema."
@@ -207,11 +222,16 @@
     },
     {
       id: "openlist-glass",
+      stampNo: "NO.04",
       name: "OpenList-Glass",
       version: "v1.2.0",
       category: "media",
       logo: "assets/logos/openlist-glass.svg",
-      accent: "linear-gradient(90deg, #0ea5e9, #6366f1, #a855f7)",
+      badge: { zh: "两行换肤", en: "2-Line UI" },
+      friendlyPlatforms: {
+        zh: "网页即装即用 · 全端自适应",
+        en: "2-Line Web Plugin · Mobile & Desktop PWA"
+      },
       summary: {
         zh: "后台贴 2 行代码免改服务端，自动换上苹果 / 安卓 / Win11 毛玻璃皮肤。",
         en: "Paste 2 lines with zero server edits to dress OpenList in adaptive Apple, Material 3, or Fluent skins."
@@ -275,11 +295,16 @@
     },
     {
       id: "pooldeck",
+      stampNo: "NO.05",
       name: "PoolDeck",
       version: "v1.7.3",
       category: "homelab",
       logo: "assets/logos/pooldeck.svg",
-      accent: "linear-gradient(90deg, #14b8a6, #38bdf8, #f59e0b)",
+      badge: { zh: "说人话NAS", en: "TrueNAS" },
+      friendlyPlatforms: {
+        zh: "电脑三端 · Android 手机",
+        en: "Win / Mac / Linux · Android"
+      },
       summary: {
         zh: "说人话的本地 TrueNAS 25.10+ 面板：可视化硬盘仓、3-2-1 备份、改前预览与一键只读锁。",
         en: "Calm, local-first TrueNAS 25.10+ deck with visual drive bays, 3-2-1 backup, previews & read-only lock."
@@ -350,11 +375,16 @@
     },
     {
       id: "goforlinux",
+      stampNo: "NO.06",
       name: "GoForLinux",
       version: "v1.0.0-rc.6",
       category: "homelab",
       logo: "assets/logos/goforlinux.svg",
-      accent: "linear-gradient(90deg, #38bdf8, #818cf8, #c084fc)",
+      badge: { zh: "点奶茶装机", en: "Linux USB" },
+      friendlyPlatforms: {
+        zh: "网页配方屋 · 桌面 & CLI",
+        en: "Web Recipe Shop · Desktop & CLI"
+      },
       summary: {
         zh: "像点奶茶一样选好系统和驱动，一键刷出随身 Linux SSD 或装机 U 盘。",
         en: "Pick Linux editions, drivers & apps online, then flash a plug-and-boot Linux SSD or installer USB."
@@ -396,6 +426,8 @@
     },
     {
       id: "webrtc-gateway",
+      stampNo: "NO.07",
+      stampPink: true,
       name: "WebRTC-Gateway",
       version: "v5.1.0",
       guiVersionId: "webrtc-gateway-gui",
@@ -404,7 +436,11 @@
       category: "connect",
       logo: "assets/logos/webrtc-gateway.svg",
       guiLogo: "assets/logos/webrtc-gateway-gui.svg",
-      accent: "linear-gradient(90deg, #38bdf8, #818cf8, #ec4899)",
+      badge: { zh: "免装连回家", en: "Zero-VPN" },
+      friendlyPlatforms: {
+        zh: "普通浏览器点开即连 · 全平台服务端",
+        en: "Any Modern Browser · Cross-Platform"
+      },
       summary: {
         zh: "发条链接即可用普通浏览器 P2P 加密直连家里 NAS / 本地 AI（Ollama、ComfyUI），访客免装 VPN 与客户端。",
         en: "Zero-client P2P browser access to your home NAS or local AI (Ollama / ComfyUI) — friends just click a link."
@@ -485,85 +521,91 @@
 
   var I18N = {
     zh: {
-      "page.title": "BeingNoAbility 的手搓小窝 ✦ 好用顺手的个人开源小工具集",
-      "brand.lvl": "Lv.0 手搓小窝",
-      "nav.webTools": "在线直玩",
-      "nav.projects": "作品货架",
+      "page.title": "BeingNoAbility 的手搓小窝 ✦ 晴空开源小物铺",
+      "brand.lvl": "LV.0",
+      "nav.webTools": "免装直玩",
+      "nav.projects": "小物明信片",
       "nav.sponsor": "请喝奶茶 ♡",
-      "theme.toggle": "切换晴空 / 夜猫模式",
-      "mascot.pokeAria": "戳一戳趴在 NAS 上睡觉的猫猫",
-      "hero.eyebrow": "Lv.0 无能力者的自留地 · Cozy Indie Atelier",
+      "theme.toggle": "切换晴空 / 星夜模式",
+      "mascot.pokeAria": "戳一戳趴在 NAS 上睡懒觉的猫猫",
+      "hero.eyebrow": "晴空邮局 · Lv.0 无能力者的手搓明信片",
       "hero.titleLead": "你好呀，欢迎来到我的",
       "hero.titleGrad": "手搓软件小窝",
-      "hero.lede": "ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS 与装机真正在用的小工具一个个手搓开源。",
+      "hero.lede": "ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS 与装机真正在用的小工具一个个捏顺手、寄给你免费开源。",
       "trait.1": "本地优先 · 拒绝云账号",
       "trait.2": "桌面 / 手机 / TV 各自顺手",
       "trait.3": "能点一下绝不敲十行命令",
-      "atelier.badge": "小窝营业中 · 7 款工具 / 9 仓库",
-      "vn.speaker": "💬 趴在 NAS 上的猫猫",
-      "vn.poke": "戳猫 ✦ 换一句",
+      "atelier.kicker": "SKY POST · POSTCARD",
+      "atelier.from": "FROM: Lv.0 小窝 · 7 款小物",
+      "vn.speaker": "Dear Visitor ♡",
+      "vn.poke": "戳猫",
       "quick.label": "✦ 免装直玩",
       "quick.mpvhub": "mpvhub 插件商店",
       "quick.gfl": "GoForLinux 配方屋",
       "quick.olgDemo": "OpenList-Glass 试衣间",
       "quick.olgGen": "两行代码生成器",
       "quick.wrtc": "连回家配置助手",
-      "projects.title": "✦ 作品货架",
-      "projects.sub": "点任意卡片的「详情 / 截图」看完整亮点与真机界面",
+      "projects.title": "✦ 小物明信片",
+      "projects.sub": "点任意明信片的「截图 & 详情」查看完整亮点与真机界面",
       "filter.all": "全部",
-      "filter.media": "🎬 追番与影音",
-      "filter.homelab": "🏠 NAS 与装机",
-      "filter.connect": "🔗 出门连回家",
-      "card.details": "详情",
+      "filter.media": "追番影音",
+      "filter.homelab": "NAS 装机",
+      "filter.connect": "连回家",
+      "card.details": "看详情",
       "card.detailsShots": "截图 & 详情",
+      "gui.note": "♡ 附赠小信笺 · 官方懒人桌面开关",
       "gui.download": "下载懒人桌面版",
       "gui.repo": "GUI 仓库",
-      "detail.highlights": "核心亮点",
+      "detail.badgeSuffix": "晴空明信片详情",
+      "detail.highlights": "✦ 核心亮点",
       "detail.close": "关闭详情",
       "detail.prev": "上一张",
       "detail.next": "下一张",
-      "footer.copy": "✦ BeingNoAbility 的手搓小窝 · 愿你今天也用上顺手好看的软件",
-      "footer.sponsor": "投喂奶茶 ♡"
+      "footer.copy": "✦ BeingNoAbility 的晴空小窝 · 愿你今天也用上干净顺手的好工具",
+      "footer.sponsor": "请喝奶茶 ♡"
     },
     en: {
-      "page.title": "BeingNoAbility's Cozy Lab ✦ Handcrafted Local-First Indie Tools",
-      "brand.lvl": "Lv.0 Cozy Lab",
+      "page.title": "BeingNoAbility's Sky Postcard Atelier ✦ Local-First Indie Tools",
+      "brand.lvl": "LV.0",
       "nav.webTools": "Web Demos",
-      "nav.projects": "App Shelf",
+      "nav.projects": "Postcards",
       "nav.sponsor": "Buy Me Boba ♡",
-      "theme.toggle": "Switch Day / Night Owl theme",
-      "mascot.pokeAria": "Poke the sleeping cat on the NAS",
-      "hero.eyebrow": "Lv.0 Indie Maker's Hideout · Cozy Software Lab",
+      "theme.toggle": "Switch Sky / Starlight theme",
+      "mascot.pokeAria": "Poke the lazy sleeping cat on the NAS",
+      "hero.eyebrow": "Sky Post · Lv.0 Indie Maker's Postcards",
       "hero.titleLead": "Hey! Welcome to my",
       "hero.titleGrad": "Cozy App Lab",
-      "hero.lede": "I go by BeingNoAbility (Lv.0). Tired of bloated suites, forced cloud logins, and cramped TV/mobile UIs — so I craft calm, local-first open-source tools I actually use at home every day.",
-      "trait.1": "Local-First · No Cloud Logins",
-      "trait.2": "Native PC, Phone & TV UI",
-      "trait.3": "1-Click Over 10 CLI Lines",
-      "atelier.badge": "Online · 7 Apps / 9 Repos",
-      "vn.speaker": "💬 Sleepy NAS Cat",
-      "vn.poke": "Poke Cat ✦ Next",
+      "hero.lede": "I go by BeingNoAbility (Lv.0). Tired of bloated suites, forced cloud logins, and cramped TV/mobile UIs — so I craft calm, local-first open-source tools I use at home daily.",
+      "trait.1": "Local-First · No Cloud",
+      "trait.2": "Native PC, Phone & TV",
+      "trait.3": "1-Click Over CLI",
+      "atelier.kicker": "SKY POST · POSTCARD",
+      "atelier.from": "FROM: Lv.0 Atelier · 7 Apps",
+      "vn.speaker": "Dear Visitor ♡",
+      "vn.poke": "Poke",
       "quick.label": "✦ Try in Browser",
-      "quick.mpvhub": "mpvhub Plugin Store",
+      "quick.mpvhub": "mpvhub Plugins",
       "quick.gfl": "GoForLinux Recipes",
       "quick.olgDemo": "OpenList-Glass Demo",
-      "quick.olgGen": "2-Line Snippet Maker",
-      "quick.wrtc": "WebRTC Config Helper",
-      "projects.title": "✦ App Shelf",
-      "projects.sub": "Click Details / UI on any card for full highlights & real screenshots",
+      "quick.olgGen": "2-Line Generator",
+      "quick.wrtc": "WebRTC Config",
+      "projects.title": "✦ App Postcards",
+      "projects.sub": "Click UI & Details on any postcard for highlights & real screenshots",
       "filter.all": "All",
-      "filter.media": "🎬 Anime & Media",
-      "filter.homelab": "🏠 NAS & Linux",
-      "filter.connect": "🔗 Connect Home",
+      "filter.media": "Anime & Media",
+      "filter.homelab": "NAS & Linux",
+      "filter.connect": "Connect Home",
       "card.details": "Details",
       "card.detailsShots": "UI & Details",
+      "gui.note": "♡ Enclosed Note · Official Desktop Switchboard",
       "gui.download": "Download Desktop GUI",
       "gui.repo": "GUI Repo",
-      "detail.highlights": "Highlights",
+      "detail.badgeSuffix": "SKY POSTCARD",
+      "detail.highlights": "✦ Highlights",
       "detail.close": "Close details",
       "detail.prev": "Previous screenshot",
       "detail.next": "Next screenshot",
-      "footer.copy": "✦ BeingNoAbility's Cozy Lab · Hope you find something comfy to use today",
+      "footer.copy": "✦ BeingNoAbility's Sky Postcard Atelier · Hope you find something comfy today",
       "footer.sponsor": "Buy Me Boba ♡"
     }
   };
@@ -571,6 +613,7 @@
   var currentLang = "zh";
   var currentCategory = "all";
   var quoteIndex = 0;
+  var catSleepTimer = null;
 
   var detailState = {
     project: null,
@@ -607,16 +650,44 @@
     el.innerHTML = formatQuoteHtml(list[quoteIndex % list.length]);
   }
 
+  function spawnCatHearts() {
+    var host = document.getElementById("mascot-btn");
+    if (!host) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var marks = ["♡", "✦", "♡"];
+    var colors = ["#f48ab8", "#60b3fa", "#f48ab8"];
+    for (var i = 0; i < 3; i++) {
+      var el = document.createElement("span");
+      el.className = "heart-pop";
+      el.textContent = marks[i];
+      el.style.color = colors[i];
+      el.style.left = (24 + i * 22 + (Math.random() * 8 - 4)) + "%";
+      el.style.top = (6 + (i % 2) * 8) + "px";
+      el.style.animationDelay = (i * 0.08) + "s";
+      host.appendChild(el);
+      (function (node) {
+        setTimeout(function () { node.remove(); }, 950);
+      })(el);
+    }
+  }
+
   function pokeCat() {
     var list = QUOTES[currentLang] || QUOTES.zh;
     quoteIndex = (quoteIndex + 1) % list.length;
     renderQuote();
+    spawnCatHearts();
 
-    var img = document.getElementById("mascot-img");
-    if (img) {
-      img.classList.remove("poked");
-      void img.offsetWidth;
-      img.classList.add("poked");
+    var stage = document.getElementById("mascot-btn");
+    if (stage) {
+      stage.classList.remove("is-awake");
+      void stage.offsetWidth;
+      stage.classList.add("is-awake");
+      if (catSleepTimer) clearTimeout(catSleepTimer);
+      catSleepTimer = setTimeout(function () {
+        stage.classList.remove("is-awake");
+        catSleepTimer = null;
+      }, 2800);
     }
   }
 
@@ -642,16 +713,23 @@
     });
 
     var previewIcon =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
       '<rect x="3" y="5" width="18" height="14" rx="3"></rect>' +
       '<circle cx="8.5" cy="10" r="1.5"></circle>' +
       '<path d="M21 15l-4.5-4.5a1.5 1.5 0 0 0-2.1 0L7 18"></path>' +
       "</svg>";
 
     var infoIcon =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
       '<circle cx="12" cy="12" r="9"></circle>' +
       '<path d="M12 16v-4M12 8h.01"></path>' +
+      "</svg>";
+
+    var waveSvg =
+      '<svg class="card-postmark-wave" viewBox="0 0 54 28" fill="none" aria-hidden="true">' +
+      '<path d="M2 7 Q10 3 18 7 T34 7 T50 7" stroke="var(--postmark-sky)" stroke-width="1.2" stroke-linecap="round"></path>' +
+      '<path d="M2 14 Q10 10 18 14 T34 14 T50 14" stroke="var(--postmark-sky)" stroke-width="1.2" stroke-linecap="round"></path>' +
+      '<path d="M2 21 Q10 17 18 21 T34 21 T50 21" stroke="var(--postmark-sky)" stroke-width="1.2" stroke-linecap="round"></path>' +
       "</svg>";
 
     var html = filtered.map(function (p) {
@@ -673,48 +751,65 @@
         "<span>" + escapeHtml(detailBtnLabel) + "</span>" +
         "</button>";
 
-      var companionBadgeHtml = p.companionBadge
-        ? '<span class="companion-pill">' + escapeHtml(p.companionBadge[currentLang]) + "</span>"
-        : "";
+      var stampCls = p.stampPink ? "real-stamp real-stamp--pink" : "real-stamp";
+      var stampClusterHtml =
+        '<div class="card-stamp-cluster">' +
+          waveSvg +
+          '<div class="' + stampCls + '" aria-hidden="true">' +
+            '<div class="real-stamp-inner">' +
+              '<span class="stamp-no">' + escapeHtml(p.stampNo) + "</span>" +
+              '<span class="stamp-tag">' + escapeHtml(p.badge[currentLang]) + "</span>" +
+            "</div>" +
+          "</div>" +
+        "</div>";
 
-      var metaLine = p.platforms[currentLang].join(" · ") + " · " + p.stackNote;
+      var metaLine = p.friendlyPlatforms[currentLang];
+
+      var topRowHtml =
+        '<div class="card-top-row">' +
+          '<div class="card-identity">' +
+            '<div class="project-logo-wrap">' +
+              '<img class="project-logo" src="' + escapeHtml(p.logo) + '" alt="' + escapeHtml(p.name) + ' logo" width="32" height="32" />' +
+            "</div>" +
+            '<div class="card-heading">' +
+              '<div class="card-title-row">' +
+                '<h3 class="card-title">' + escapeHtml(p.name) + "</h3>" +
+                '<span class="version-tag">' + escapeHtml(p.version) + "</span>" +
+              "</div>" +
+              '<div class="card-meta-line">' + escapeHtml(metaLine) + "</div>" +
+            "</div>" +
+          "</div>" +
+          stampClusterHtml +
+        "</div>";
 
       if (p.wide) {
         return (
-          '<article class="project-card project-card--wide" style="--card-accent: ' + escapeHtml(p.accent) + ';">' +
-            '<div class="wide-body">' +
-              '<div class="card-main">' +
-                '<div class="card-identity">' +
-                  '<div class="project-logo-wrap">' +
-                    '<img class="project-logo" src="' + escapeHtml(p.logo) + '" alt="' + escapeHtml(p.name) + ' logo" width="38" height="38" />' +
-                  "</div>" +
-                  '<div class="card-heading">' +
+          '<article class="pc-card project-card project-card--wide">' +
+            '<div class="pc-inner">' +
+              '<div class="wide-body">' +
+                '<div class="card-main">' +
+                  topRowHtml +
+                  '<p class="card-oneliner letter-lines">' + escapeHtml(p.summary[currentLang]) + "</p>" +
+                  '<div class="card-foot"><div class="card-actions">' + linksHtml + detailBtnHtml + "</div></div>" +
+                "</div>" +
+                '<div class="family-subcard">' +
+                  '<div class="family-note-label">' + escapeHtml(dict["gui.note"]) + "</div>" +
+                  '<div class="family-sub-head">' +
+                    '<img src="' + escapeHtml(p.guiLogo) + '" alt="WebRTC-Gateway-GUI logo" width="34" height="34" />' +
                     '<div class="card-title-row">' +
-                      '<h3 class="card-title">' + escapeHtml(p.name) + "</h3>" +
-                      '<span class="version-pill">' + escapeHtml(p.version) + "</span>" +
+                      '<span class="family-sub-title">WebRTC-Gateway-GUI</span>' +
+                      '<span class="version-tag">' + escapeHtml(p.guiVersion) + "</span>" +
                     "</div>" +
-                    '<div class="card-meta-line">' + escapeHtml(metaLine) + "</div>" +
                   "</div>" +
-                "</div>" +
-                '<p class="card-oneliner">' + escapeHtml(p.summary[currentLang]) + "</p>" +
-                '<div class="card-actions">' + linksHtml + detailBtnHtml + "</div>" +
-              "</div>" +
-              '<div class="family-subcard">' +
-                '<div class="family-sub-head">' +
-                  '<img src="' + escapeHtml(p.guiLogo) + '" alt="WebRTC-Gateway-GUI logo" width="34" height="34" />' +
-                  '<div class="card-title-row">' +
-                    '<span class="family-sub-title">WebRTC-Gateway-GUI</span>' +
-                    '<span class="version-pill">' + escapeHtml(p.guiVersion) + "</span>" +
+                  '<p class="family-sub-desc letter-lines">' + escapeHtml(p.guiSummary[currentLang]) + "</p>" +
+                  '<div class="family-sub-links">' +
+                    '<a class="card-link card-link--primary" href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI/releases" target="_blank" rel="noopener">' +
+                      "<span>" + escapeHtml(dict["gui.download"]) + '</span><span aria-hidden="true">↗</span>' +
+                    "</a>" +
+                    '<a class="card-link" href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI" target="_blank" rel="noopener">' +
+                      "<span>" + escapeHtml(dict["gui.repo"]) + '</span><span aria-hidden="true">↗</span>' +
+                    "</a>" +
                   "</div>" +
-                "</div>" +
-                '<p class="family-sub-desc">' + escapeHtml(p.guiSummary[currentLang]) + "</p>" +
-                '<div class="family-sub-links">' +
-                  '<a class="card-link card-link--primary" href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI/releases" target="_blank" rel="noopener">' +
-                    "<span>" + escapeHtml(dict["gui.download"]) + "</span><span aria-hidden=\"true\">↗</span>" +
-                  "</a>" +
-                  '<a class="card-link" href="https://github.com/BeingNoAbility/WebRTC-Gateway-GUI" target="_blank" rel="noopener">' +
-                    "<span>" + escapeHtml(dict["gui.repo"]) + "</span><span aria-hidden=\"true\">↗</span>" +
-                  "</a>" +
                 "</div>" +
               "</div>" +
             "</div>" +
@@ -723,25 +818,15 @@
       }
 
       return (
-        '<article class="project-card" style="--card-accent: ' + escapeHtml(p.accent) + ';">' +
-          '<div class="card-main">' +
-            '<div class="card-identity">' +
-              '<div class="project-logo-wrap">' +
-                '<img class="project-logo" src="' + escapeHtml(p.logo) + '" alt="' + escapeHtml(p.name) + ' logo" width="38" height="38" />' +
-              "</div>" +
-              '<div class="card-heading">' +
-                '<div class="card-title-row">' +
-                  '<h3 class="card-title">' + escapeHtml(p.name) + "</h3>" +
-                  '<span class="version-pill">' + escapeHtml(p.version) + "</span>" +
-                  companionBadgeHtml +
-                "</div>" +
-                '<div class="card-meta-line">' + escapeHtml(metaLine) + "</div>" +
+        '<article class="pc-card project-card">' +
+          '<div class="pc-inner">' +
+            '<div class="card-main">' +
+              topRowHtml +
+              '<p class="card-oneliner letter-lines">' + escapeHtml(p.summary[currentLang]) + "</p>" +
+              '<div class="card-foot">' +
+                '<div class="card-actions">' + linksHtml + detailBtnHtml + "</div>" +
               "</div>" +
             "</div>" +
-            '<p class="card-oneliner">' + escapeHtml(p.summary[currentLang]) + "</p>" +
-          "</div>" +
-          '<div class="card-foot">' +
-            '<div class="card-actions">' + linksHtml + detailBtnHtml + "</div>" +
           "</div>" +
         "</article>"
       );
@@ -810,6 +895,7 @@
     if (!p) return;
 
     var dict = I18N[currentLang];
+    var barCodeEl = document.getElementById("detail-bar-code");
     var logoEl = document.getElementById("detail-logo");
     var titleEl = document.getElementById("detail-title");
     var verEl = document.getElementById("detail-version");
@@ -824,6 +910,7 @@
     var prevBtn = document.getElementById("preview-prev");
     var nextBtn = document.getElementById("preview-next");
 
+    if (barCodeEl) barCodeEl.textContent = p.stampNo + " · " + p.name + " · " + dict["detail.badgeSuffix"];
     if (logoEl) {
       logoEl.src = p.logo;
       logoEl.alt = p.name + " logo";
