@@ -10,9 +10,10 @@
 :root {
   --bg: #f4faff;
   --bg-glow:
-    radial-gradient(760px 360px at 12% 0%, rgba(166, 218, 255, 0.56), transparent 72%),
-    radial-gradient(600px 320px at 88% 6%, rgba(255, 206, 229, 0.34), transparent 70%),
-    radial-gradient(540px 280px at 50% 94%, rgba(196, 232, 255, 0.36), transparent 70%);
+    radial-gradient(740px 350px at 12% 0%, rgba(166, 218, 255, 0.55), transparent 72%),
+    radial-gradient(480px 240px at 54% 0%, rgba(255, 232, 168, 0.30), transparent 68%),
+    radial-gradient(580px 310px at 90% 6%, rgba(255, 206, 229, 0.32), transparent 70%),
+    radial-gradient(540px 280px at 50% 94%, rgba(196, 232, 255, 0.34), transparent 70%);
   --header-bg: rgba(244, 250, 255, 0.86);
   --card: rgba(255, 255, 255, 0.97);
   --soft: #edf6ff;
@@ -38,6 +39,12 @@
   --pink: #f48ab8;
   --pink-border: rgba(244, 138, 184, 0.48);
   --pink-text: #c24c82;
+
+  --gold: #f2b63d;
+  --gold-soft: #fff9e6;
+  --gold-border: rgba(242, 194, 92, 0.72);
+  --gold-text: #b27616;
+  --sun-icon: #e5a324;
 
   --stamp-paper: #ffffff;
   --stamp-fill: #ecf6ff;
@@ -69,8 +76,9 @@
 [data-theme="dark"] {
   --bg: #151e33;
   --bg-glow:
-    radial-gradient(760px 360px at 12% 0%, rgba(110, 188, 255, 0.22), transparent 72%),
-    radial-gradient(600px 320px at 88% 6%, rgba(255, 158, 204, 0.14), transparent 70%),
+    radial-gradient(740px 350px at 12% 0%, rgba(110, 188, 255, 0.22), transparent 72%),
+    radial-gradient(460px 220px at 54% 2%, rgba(255, 218, 128, 0.11), transparent 68%),
+    radial-gradient(580px 310px at 90% 6%, rgba(255, 158, 204, 0.14), transparent 70%),
     radial-gradient(540px 280px at 50% 94%, rgba(92, 168, 245, 0.14), transparent 70%);
   --header-bg: rgba(21, 30, 51, 0.86);
   --card: rgba(30, 41, 68, 0.96);
@@ -97,6 +105,12 @@
   --pink: #ff9ac7;
   --pink-border: rgba(255, 154, 199, 0.38);
   --pink-text: #ffb8d8;
+
+  --gold: #ffd97d;
+  --gold-soft: rgba(255, 217, 125, 0.14);
+  --gold-border: rgba(255, 217, 125, 0.44);
+  --gold-text: #ffe299;
+  --sun-icon: #ffd97d;
 
   --stamp-paper: #29385c;
   --stamp-fill: #202c4a;
@@ -226,12 +240,21 @@ img {
 .brand-lvl {
   padding: 2px 7px;
   border-radius: 7px;
-  background: var(--soft);
-  border: 1px dashed var(--dash);
-  color: var(--sky-text);
+  background: var(--gold-soft);
+  border: 1px dashed var(--gold-border);
+  color: var(--gold-text);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.04em;
+}
+
+.spark-gold {
+  color: var(--gold);
+  margin-right: 2px;
+}
+
+#icon-sun {
+  color: var(--sun-icon);
 }
 
 .nav-links {
@@ -542,6 +565,10 @@ img {
 
 .tag-icon--sky {
   color: var(--sky);
+}
+
+.tag-icon--gold {
+  color: var(--gold);
 }
 
 .tag-icon--pink {
@@ -1529,7 +1556,7 @@ img {
   position: absolute;
   left: 0;
   top: 0;
-  color: var(--pink);
+  color: var(--gold);
   font-size: 11px;
 }
 

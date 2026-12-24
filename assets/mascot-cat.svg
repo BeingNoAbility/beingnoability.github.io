@@ -68,13 +68,17 @@
     <!-- Tiny relaxed sleeping mouth -->
     <path d="M28.6 43.2 Q31 45 33.4 43.2" stroke="#53688A" stroke-width="1.45" stroke-linecap="round"/>
 
+    <!-- Cute 2% Butter-Gold Collar Bell -->
+    <circle cx="31" cy="50.4" r="3.1" fill="#FFD970" stroke="#C88C24" stroke-width="1.2"/>
+    <circle cx="31" cy="51.1" r="0.72" fill="#C88C24"/>
+
     <!-- Tucked front paws resting on NAS edge -->
     <rect x="19" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.4"/>
     <rect x="32.5" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.4"/>
 
     <!-- Cozy floating z z Z sleep drift -->
     <text x="58" y="19" fill="#82BFFA" font-family="ui-rounded, system-ui, sans-serif" font-size="11" font-weight="800" opacity="0.88">z</text>
-    <text x="68" y="10" fill="#60B3FA" font-family="ui-rounded, system-ui, sans-serif" font-size="13.5" font-weight="800" opacity="0.92">z</text>
+    <text x="68" y="10" fill="#F2B63D" font-family="ui-rounded, system-ui, sans-serif" font-size="13.5" font-weight="800" opacity="0.95">z</text>
     <text x="80" y="1" fill="#F48AB8" font-family="ui-rounded, system-ui, sans-serif" font-size="16" font-weight="900">Z</text>
   </g>
 </svg>

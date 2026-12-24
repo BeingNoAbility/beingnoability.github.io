@@ -539,13 +539,13 @@
       "atelier.from": "FROM: Lv.0 小窝 · 7 款小物",
       "vn.speaker": "Dear Visitor ♡",
       "vn.poke": "戳猫",
-      "quick.label": "✦ 免装直玩",
+      "quick.label": "免装直玩",
       "quick.mpvhub": "mpvhub 插件商店",
       "quick.gfl": "GoForLinux 配方屋",
       "quick.olgDemo": "OpenList-Glass 试衣间",
       "quick.olgGen": "两行代码生成器",
       "quick.wrtc": "连回家配置助手",
-      "projects.title": "✦ 小物明信片",
+      "projects.title": "小物明信片",
       "projects.sub": "点任意明信片的「截图 & 详情」查看完整亮点与真机界面",
       "filter.all": "全部",
       "filter.media": "追番影音",
@@ -557,11 +557,11 @@
       "gui.download": "下载懒人桌面版",
       "gui.repo": "GUI 仓库",
       "detail.badgeSuffix": "晴空明信片详情",
-      "detail.highlights": "✦ 核心亮点",
+      "detail.highlights": "核心亮点",
       "detail.close": "关闭详情",
       "detail.prev": "上一张",
       "detail.next": "下一张",
-      "footer.copy": "✦ BeingNoAbility 的晴空小窝 · 愿你今天也用上干净顺手的好工具",
+      "footer.copy": "BeingNoAbility 的晴空小窝 · 愿你今天也用上干净顺手的好工具",
       "footer.sponsor": "请喝奶茶 ♡"
     },
     en: {
@@ -583,13 +583,13 @@
       "atelier.from": "FROM: Lv.0 Atelier · 7 Apps",
       "vn.speaker": "Dear Visitor ♡",
       "vn.poke": "Poke",
-      "quick.label": "✦ Try in Browser",
+      "quick.label": "Try in Browser",
       "quick.mpvhub": "mpvhub Plugins",
       "quick.gfl": "GoForLinux Recipes",
       "quick.olgDemo": "OpenList-Glass Demo",
       "quick.olgGen": "2-Line Generator",
       "quick.wrtc": "WebRTC Config",
-      "projects.title": "✦ App Postcards",
+      "projects.title": "App Postcards",
       "projects.sub": "Click UI & Details on any postcard for highlights & real screenshots",
       "filter.all": "All",
       "filter.media": "Anime & Media",
@@ -601,11 +601,11 @@
       "gui.download": "Download Desktop GUI",
       "gui.repo": "GUI Repo",
       "detail.badgeSuffix": "SKY POSTCARD",
-      "detail.highlights": "✦ Highlights",
+      "detail.highlights": "Highlights",
       "detail.close": "Close details",
       "detail.prev": "Previous screenshot",
       "detail.next": "Next screenshot",
-      "footer.copy": "✦ BeingNoAbility's Sky Postcard Atelier · Hope you find something comfy today",
+      "footer.copy": "BeingNoAbility's Sky Postcard Atelier · Hope you find something comfy today",
       "footer.sponsor": "Buy Me Boba ♡"
     }
   };
@@ -656,7 +656,7 @@
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     var marks = ["♡", "✦", "♡"];
-    var colors = ["#f48ab8", "#60b3fa", "#f48ab8"];
+    var colors = ["#f48ab8", "#f2b63d", "#60b3fa"];
     for (var i = 0; i < 3; i++) {
       var el = document.createElement("span");
       el.className = "heart-pop";
@@ -757,7 +757,7 @@
           waveSvg +
           '<div class="' + stampCls + '" aria-hidden="true">' +
             '<div class="real-stamp-inner">' +
-              '<span class="stamp-no">' + escapeHtml(p.stampNo) + "</span>" +
+              '<span class="stamp-no"><span class="spark-gold">✦</span>' + escapeHtml(p.stampNo) + "</span>" +
               '<span class="stamp-tag">' + escapeHtml(p.badge[currentLang]) + "</span>" +
             "</div>" +
           "</div>" +

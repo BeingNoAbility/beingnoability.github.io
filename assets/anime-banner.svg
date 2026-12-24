@@ -10,6 +10,10 @@
       <stop offset="0%" stop-color="#B8DFFF" stop-opacity="0.48"/>
       <stop offset="100%" stop-color="#B8DFFF" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="sunAuraM" cx="52%" cy="4%" r="36%">
+      <stop offset="0%" stop-color="#FFE8A8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFE8A8" stop-opacity="0"/>
+    </radialGradient>
     <radialGradient id="pinkAuraR" cx="88%" cy="12%" r="40%">
       <stop offset="0%" stop-color="#FFD0E6" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#FFD0E6" stop-opacity="0"/>
@@ -60,6 +64,7 @@
   <g clip-path="url(#cardClip)">
     <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#pcBg)"/>
     <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#skyAuraL)"/>
+    <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#sunAuraM)"/>
     <rect x="5" y="5" width="910" height="254" rx="20" fill="url(#pinkAuraR)"/>
 
     <!-- Inner Dashed Postcard Frame (圆中有方) -->
@@ -76,7 +81,7 @@
         <circle cx="-16" cy="33" r="21" stroke="#F48AB8" stroke-width="1.3" stroke-dasharray="3 2"/>
         <circle cx="-16" cy="33" r="15.5" stroke="#F48AB8" stroke-width="1"/>
         <text x="-16" y="31.5" text-anchor="middle" fill="#D45A90" font-family="ui-rounded, system-ui, sans-serif" font-size="6.4" font-weight="800">SKY POST</text>
-        <text x="-16" y="39.5" text-anchor="middle" fill="#D45A90" font-family="ui-rounded, system-ui, sans-serif" font-size="5.8" font-weight="800">LV.0 ♡</text>
+        <text x="-16" y="39.5" text-anchor="middle" fill="#E3A325" font-family="ui-rounded, system-ui, sans-serif" font-size="6.1" font-weight="900">✦ LV.0</text>
         <path d="M8 23 Q18 18 28 23 T48 23 T68 23" stroke="#76B0E8" stroke-width="1.2" stroke-linecap="round"/>
         <path d="M8 33 Q18 28 28 33 T48 33 T68 33" stroke="#76B0E8" stroke-width="1.2" stroke-linecap="round"/>
         <path d="M8 43 Q18 38 28 43 T48 43 T68 43" stroke="#76B0E8" stroke-width="1.2" stroke-linecap="round"/>
@@ -168,9 +173,10 @@
       <ellipse cx="18" cy="42" rx="3.4" ry="1.7" fill="#FF9AC5" fill-opacity="0.72"/>
       <ellipse cx="44" cy="42" rx="3.4" ry="1.7" fill="#FF9AC5" fill-opacity="0.72"/>
       <path d="M28.6 43.2 Q31 45 33.4 43.2" stroke="#53688A" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="31" cy="50.4" r="3.1" fill="#FFD970" stroke="#C88C24" stroke-width="1.4"/>
       <rect x="19" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.8"/>
       <rect x="32.5" y="48.5" width="11" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#7A94BA" stroke-width="1.8"/>
-      <text x="58" y="18" fill="#FFFFFF" font-family="ui-rounded, system-ui, sans-serif" font-size="13" font-weight="800">z</text>
+      <text x="58" y="18" fill="#FFD970" font-family="ui-rounded, system-ui, sans-serif" font-size="13" font-weight="900">z</text>
       <text x="72" y="7" fill="#F48AB8" font-family="ui-rounded, system-ui, sans-serif" font-size="17" font-weight="900">Z</text>
     </g>
 
@@ -186,10 +192,10 @@
     <text x="44" y="146" fill="#375175" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="14.8" font-weight="700">名为「无能力者」，遇到不顺手的软件就会忍不住自己搓一个。</text>
     <text x="44" y="170" fill="#647DA2" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12.8" font-weight="600">宅家折腾影音追番、NAS 与装机 · 拒绝强制云账号，偏爱干净顺手的小工具。</text>
 
-    <!-- 3 Soft Sky-Dominant Postcard Tags (6:3:1) -->
+    <!-- 3 Soft Sky-Dominant Postcard Tags (60:30:8:2) -->
     <g transform="translate(44, 196)" font-family="ui-rounded, 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12" font-weight="800">
       <rect x="0" y="0" width="114" height="28" rx="9" fill="#FFFFFF" stroke="#9ACCF8" stroke-width="1.4"/>
-      <path d="M18 9 L19.4 12.6 L23 14 L19.4 15.4 L18 19 L16.6 15.4 L13 14 L16.6 12.6 Z" fill="#60B3FA"/>
+      <path d="M18 9 L19.4 12.6 L23 14 L19.4 15.4 L18 19 L16.6 15.4 L13 14 L16.6 12.6 Z" fill="#F2B63D"/>
       <text x="29" y="18.2" fill="#2D6FB3">本地松鼠党</text>
 
       <rect x="126" y="0" width="124" height="28" rx="9" fill="#FFF3F8" stroke="#F4A0C6" stroke-width="1.4"/>
