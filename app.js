@@ -10,6 +10,7 @@
       "NAS 里的番剧和漫画囤得比看得还快……松鼠党应该都懂这种安全感吧！",
       "能用两行代码换上好看皮肤的事，绝不让你重装整个服务端 (｀・ω・´)",
       "原版 mpv 很好用，就是手改配置太折腾——干脆给它配个可视化面板和插件商店。",
+      "把原生 Linux 桌面和容器安全塞进主力机，还不碰相册、卸载不留痕，折腾党安心多了。",
       "深夜改完最后一个小细节、看着界面丝滑跑起来的感觉，爽感不亚于单抽出金 ✦",
       "这里每款工具都是我自己每天在用的，哪里不顺手我自己第一个受不了。",
       "有好玩的脑洞或者抓到了野生 Bug？随时来 GitHub 拍拍我，看到都会回～"
@@ -20,6 +21,7 @@
       "My NAS anime backlog grows way faster than I can watch it... fellow data hoarders understand that peace of mind!",
       "If 2 lines of code can give your cloud drive a glass makeover, nobody should have to reinstall a server (｀・ω・´)",
       "Stock mpv is awesome, just tedious to configure by hand — so I built a cozy control center and plugin store for it.",
+      "Running a native Linux desktop & OCI containers on a daily phone without touching photos or leaving clutter feels awesome.",
       "Squashing that last 2 AM UI stutter hits with the exact same dopamine rush as pulling an SSR ✦",
       "Every app here is something I actually use at home every day — if it's annoying, I'm the first victim.",
       "Got a fun idea or spotted a wild bug? Come say hi on GitHub anytime!"
@@ -31,7 +33,7 @@
       id: "mpvhub",
       stampNo: "NO.01",
       name: "mpvhub",
-      version: "v1.2.1",
+      version: "v1.4.1",
       category: "media",
       logo: "assets/logos/mpvhub.svg",
       badge: { zh: "插件商店", en: "32 Plugins" },
@@ -40,19 +42,19 @@
         en: "Win / Mac / Linux · QR Phone Remote"
       },
       summary: {
-        zh: "原版 mpv 的可视化面板、签名插件/着色器商店与手机扫码遥控。",
-        en: "Visual control center, signed plugin & shader store, and QR phone remote for stock mpv."
+        zh: "原版 mpv 的可视化控制中心、签名插件/着色器商店、快捷键管理与手机扫码遥控。",
+        en: "Visual control center, signed plugin & shader store, keybindings manager, and QR phone remote for stock mpv."
       },
       highlights: {
         zh: [
-          "不魔改、不 Fork 原版 mpv：用滑块和开关可视化调校画质、硬解、音频与字幕，完整保留你手写的 mpv.conf 注释",
-          "内置官方签名源（mpvhub-registry）：32 个经过 SHA-256 校验的插件、Anime4K 着色器与免费中文字体，7 套一键配方（追番弹幕、HDR 影院、助眠、语言学习等）",
-          "局域网手机扫码即变遥控器，随手切集、查书签、调插件；支持 Win / Mac / Linux 单二进制开箱即用"
+          "不魔改、不 Fork 原版 mpv（兼容 0.37–0.42）：滑块可视化调校画质、硬解、音字幕语言预设与 input.conf 快捷键，实机 Dry-run 校验并完整保留手写注释与自定义着色器",
+          "内置官方签名源（mpvhub-registry）：32 个经 Ed25519 验签与 SHA-256 校验的包（12 款官方第一方插件 + 20 款社区精选包/着色器/字体）及 7 套零冲突一键配方",
+          "局域网手机扫码即变副屏遥控器，支持多窗口切换、着色器热切与追番弹幕联动；单二进制开箱即用支持 Win / Mac / Linux"
         ],
         en: [
-          "Works alongside official, unmodified mpv — tune quality, hardware decoding, audio & subs visually without losing hand-written mpv.conf comments",
-          "Ed25519-signed plugin & shader store (mpvhub-registry): 32 verified packages (uosc, ModernZ, Anime4K, uvu-anime) plus 7 conflict-free 1-click Starter Packs",
-          "Scan a QR code on Wi-Fi to turn your phone into a live playback & episode remote; single binary for Windows, macOS & Linux"
+          "Works alongside official, unmodified mpv (0.37–0.42): tune quality, hwdec, audio/subtitle language presets & input.conf keybindings visually with real-mpv dry-run checks without losing hand-written comments or custom shaders",
+          "Ed25519-signed official store (mpvhub-registry): 32 verified packages (12 official first-party plugins + 20 curated community plugins, Anime4K shaders & fonts) plus 7 conflict-free 1-click Starter Packs",
+          "Scan a QR code on home Wi-Fi to turn your phone into a multi-window playback & shader remote; single zero-dep binary for Windows, macOS & Linux"
         ]
       },
       platforms: {
@@ -66,6 +68,26 @@
         url: "https://github.com/BeingNoAbility/mpvhub-registry",
         linkLabel: { zh: "插件源仓库", en: "Registry Repo" }
       },
+      screenshots: [
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/mpvhub/main/docs/assets/studio-store-zh.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/mpvhub/main/docs/assets/studio-store-en.png"
+          },
+          tab: { zh: "插件商店", en: "Plugin Store" },
+          caption: { zh: "可视化控制中心插件商店与 7 套开箱配方，一键安装签名插件与着色器", en: "Studio Plugin Store & 7 Starter Packs with 1-click signed installs" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/mpvhub/main/docs/assets/studio-mpvconf-dark.png",
+          tab: { zh: "可视化配置", en: "mpv.conf UI" },
+          caption: { zh: "可视化 mpv.conf 调参、实时 Diff 预览与本机实机校验（深色模式）", en: "Visual mpv.conf tuning with live diff preview & real-mpv validation (Dark)" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/mpvhub/main/docs/assets/companion-remote.png",
+          tab: { zh: "手机遥控", en: "Phone Remote" },
+          caption: { zh: "局域网手机扫码副屏遥控器：切窗、热切着色器预设与扩展控制", en: "LAN QR Phone Companion: switch windows, swap shaders & control extensions" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -88,7 +110,7 @@
       id: "uvu-player",
       stampNo: "NO.02",
       name: "UvU-Player",
-      version: "v1.2.0",
+      version: "v1.3.1",
       category: "media",
       logo: "assets/logos/uvu-player.png",
       badge: { zh: "弹幕剧评", en: "Danmaku" },
@@ -102,14 +124,14 @@
       },
       highlights: {
         zh: [
-          "安静纯粹：没有花哨海报墙与信息流推荐，打开即可直接浏览并播放本机、SMB2/3 与 WebDAV 中的高清视频，也支持被外部 App 调起",
-          "双版本任选：完整版（full）装配弹幕与 Bangumi 本集评论扩展，纯净版（pure）完全剔除第三方源；弹幕扩展还支持给桌面原版 mpv 使用",
-          "手机与客厅 Android TV 各自顺手：大目录自然排序与方向右键快速跳转、10-Foot 双栏遥控设置，支持杜比视界 / HDR / libass"
+          "安静纯粹：没有花哨海报墙与信息流推荐，打开即可直接浏览并播放本机、SMB2/3 与 WebDAV 中的高清视频，也支持被外部 App 调起并联动选集与字幕",
+          "双版本任选：完整版（full）装配弹幕与 Bangumi 本集评论扩展，纯净版（pure）完全剔除第三方源；支持 .uvubak 加密备份与独立 WebDAV 云同步",
+          "手机与客厅 Android TV 各自顺手：大目录自然排序与方向右键快速跳转、TV 手机扫码助手与 10-Foot 双栏设置，支持杜比视界 / HDR / libass"
         ],
         en: [
-          "Quiet & direct: zero poster-wall bloat or feeds — browse and play local, SMB2/3, and WebDAV videos right away, or launch as an external player",
-          "Pick Full (with Danmaku & Bangumi episode comments) or Pure (zero third-party plugins); the anime plugin also works with stock desktop mpv",
-          "Tailored for both phone and 10-foot Android TV remotes with fast large-folder jump index, HDR/Dolby Vision & libass subtitle support"
+          "Quiet & direct: zero poster-wall bloat or feeds — browse and play local, SMB2/3, and WebDAV videos right away, or launch as an external player with sibling playlist & subtitle handoff",
+          "Pick Full (with Danmaku & Bangumi episode comments) or Pure (zero third-party plugins); supports encrypted .uvubak backups & isolated WebDAV sync",
+          "Tailored for both phone and 10-foot Android TV remotes with fast large-folder jump index, TV QR phone helper, HDR/Dolby Vision & libass subtitle support"
         ]
       },
       platforms: {
@@ -117,6 +139,12 @@
         en: ["Android Phone/Tablet", "Android TV"]
       },
       stackNote: "Kotlin + Compose · GPL-3.0",
+      companionInfo: {
+        zh: "可选自建只读 API 网关：cfdanban（Cloudflare Workers 签名转发弹弹play 与 Bangumi，同时服务 UvU-Player 与 mpvhub）",
+        en: "Optional self-hosted gateway: cfdanban (Cloudflare Workers read-only proxy for DanDanPlay & Bangumi, shared with mpvhub)",
+        url: "https://github.com/BeingNoAbility/cfdanban",
+        linkLabel: { zh: "网关仓库", en: "Gateway Repo" }
+      },
       screenshots: [
         {
           url: "https://raw.githubusercontent.com/BeingNoAbility/UvU-Player/main/img/screenshots/phone-player.jpg",
@@ -156,7 +184,7 @@
       id: "orbis",
       stampNo: "NO.03",
       name: "Orbis",
-      version: "v3.1.4",
+      version: "v3.2.1",
       category: "media",
       logo: "assets/logos/orbis.svg",
       badge: { zh: "三端影院", en: "3-Screen" },
@@ -377,7 +405,7 @@
       id: "goforlinux",
       stampNo: "NO.06",
       name: "GoForLinux",
-      version: "v1.0.0-rc.6",
+      version: "v1.0.0",
       category: "homelab",
       logo: "assets/logos/goforlinux.svg",
       badge: { zh: "点奶茶装机", en: "Linux USB" },
@@ -386,19 +414,19 @@
         en: "Web Recipe Shop · Desktop & CLI"
       },
       summary: {
-        zh: "像点奶茶一样选好系统和驱动，一键刷出随身 Linux SSD 或装机 U 盘。",
-        en: "Pick Linux editions, drivers & apps online, then flash a plug-and-boot Linux SSD or installer USB."
+        zh: "装机前实时预览桌面风格、预配驱动与常用软件，一键做出 Ubuntu 26.04 启动盘或随身移动固态 Linux To Go。",
+        en: "Live-preview desktop styles and pre-pack drivers & apps before flashing an Ubuntu 26.04 USB or portable Linux To Go SSD."
       },
       highlights: {
         zh: [
-          "先选配料再刷盘：支持 Ubuntu 26.04、Fedora KDE 45 与游戏版 Bazzite，预勾中文输入法、N 卡驱动、Wi-Fi、Ventoy 多配方与 gfl CLI",
-          "插进移动固态做成即插即用的「随身个人电脑」，借哪台电脑开机都是熟悉的桌面；网页配方屋可分享链接或扫码一键传进桌面端",
-          "刷盘前贴心测 U 盘读写速度避开慢速假盘，全过程不改动电脑原本的硬盘分区"
+          "开机即用的 Ubuntu 26.04 LTS（纯净 Flatpak 版）安装 U 盘：刷盘前实时预览桌面布局与深浅主题，预勾中文输入法、显卡驱动、国内源与离线软件包，并自动体检双系统防踩坑",
+          "随身 Linux To Go：把完整持久化 Ubuntu 装进 ≥64 GB 外置移动固态硬盘，插哪台 UEFI 电脑都是熟悉的桌面，不改宿主机硬盘并自带跨系统共享文件区",
+          "同时支持任意 Linux 发行版 Raw ISO 直刷、假容量 U 盘探针、写后 SHA-256 核验与「一键恢复满容量」；网页配方屋可生成链接直传桌面端或 gfl CLI"
         ],
         en: [
-          "Pre-configure Ubuntu 26.04, Fedora KDE 45, or gamer-ready Bazzite with input methods, NVIDIA drivers, Wi-Fi, Ventoy & gfl CLI",
-          "Flash a persistent 'Linux To Go' USB SSD to boot your own workspace anywhere — share recipes via #r= link or QR handoff",
-          "Benchmarks USB drive speed before flashing to dodge fake slow drives without touching internal partitions"
+          "Ready-to-use Ubuntu 26.04 LTS (Clean Flatpak) installer USB: live-preview desktop layouts & themes, pre-pack input methods, GPU drivers, mirrors & offline bundles with Dual-Boot Doctor",
+          "Portable Linux To Go: flash persistent Ubuntu onto a 64 GB+ external SSD to boot your own workspace on any UEFI PC without touching internal drives, plus a shared exFAT partition",
+          "Also flashes any distro via Raw ISO pass-through with fake-capacity probing, post-write SHA-256 verification & 1-click full-capacity restore; share recipes from Web Studio to Desktop or gfl CLI"
         ]
       },
       platforms: {
@@ -406,6 +434,40 @@
         en: ["Web Recipe Shop", "Win / Mac / Linux & CLI"]
       },
       stackNote: "Rust + Tauri · MIT",
+      screenshots: [
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/zh-step1-system.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/en-step1-system.png"
+          },
+          tab: { zh: "模式与预览", en: "Live Preview" },
+          caption: { zh: "装机前实时预览桌面布局、壁纸与系统风格", en: "Live-preview desktop layout, wallpaper & style before flashing" }
+        },
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/zh-step1-dark.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/en-step1-dark.png"
+          },
+          tab: { zh: "深色主题", en: "Dark Mode" },
+          caption: { zh: "深色模式与 GNOME 50 桌面个性化设置", en: "Dark mode & GNOME 50 desktop personalization preview" }
+        },
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/zh-step2-apps.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/en-step2-apps.png"
+          },
+          tab: { zh: "软件套装", en: "App Bundles" },
+          caption: { zh: "按场景勾选显卡驱动、中文输入法、常用软件与离线打包", en: "Pick GPU drivers, input methods, scene bundles & offline packing" }
+        },
+        {
+          url: {
+            zh: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/zh-step4-l2g.png",
+            en: "https://raw.githubusercontent.com/BeingNoAbility/GoForLinux/main/docs/images/en-step4-l2g.png"
+          },
+          tab: { zh: "随身固态", en: "Linux To Go" },
+          caption: { zh: "Linux To Go 移动硬盘系统分区与跨平台共享文件区实时分配", en: "Linux To Go SSD partition & cross-OS shared vault allocation" }
+        }
+      ],
       links: [
         {
           primary: true,
@@ -425,8 +487,122 @@
       ]
     },
     {
-      id: "webrtc-gateway",
+      id: "aegisbox",
       stampNo: "NO.07",
+      name: "AegisBox",
+      version: "v1.1.2",
+      category: "homelab",
+      logo: "assets/logos/aegisbox.svg",
+      badge: { zh: "手机Linux", en: "Linux & OCI" },
+      friendlyPlatforms: {
+        zh: "Android 13–16+ · KernelSU Root",
+        en: "Android 13–16+ · KernelSU Root"
+      },
+      summary: {
+        zh: "在 KernelSU Root 的安卓手机上运行原生 Linux 桌面与 OCI 容器——彻底隔离、零内核侵入、卸载 100% 无痕。",
+        en: "Run native Linux desktops & OCI containers on KernelSU-rooted Android — strict isolation, zero kernel mods & traceless uninstall."
+      },
+      highlights: {
+        zh: [
+          "三条安全底线：零刷入模块与内核补丁、全局保持 SELinux Enforcing、零申请手机存储权限不碰 /sdcard，哪怕运行中强行卸载也能数秒自动清干净",
+          "一键部署 Ubuntu / Debian / Alpine / Arch，支持 OverlayFS 一键还原点 1 秒回滚与 .abox 整机流式备份；内置原生 OCI / Docker Compose 引擎无需 dockerd",
+          "内置多标签原生终端与 60/120 Hz 硬件加速 X11 图形桌面（Turnip / VirGL 三轨加速、自适应横竖屏与外接显示器），无缝兼容手机 VPN 与息屏自动冻结省电"
+        ],
+        en: [
+          "Uncompromising safety: zero root modules or kernel patches, SELinux stays Enforcing, zero storage permissions (never touches /sdcard), and 100% traceless uninstall even while running",
+          "1-tap Ubuntu, Debian, Alpine & Arch hosts with instant OverlayFS restore points and .abox streaming backups, plus a native OCI / Docker Compose engine without dockerd",
+          "Built-in tabbed terminal & 60/120 Hz hardware-accelerated X11 desktop (Turnip / VirGL, adaptive fullscreen & external display), seamless VPN passthrough & screen-off cgroup freeze"
+        ]
+      },
+      platforms: {
+        zh: ["Android 13–16+ (arm64 / x86_64)", "KernelSU / 标准 su"],
+        en: ["Android 13–16+ (arm64 / x86_64)", "KernelSU / Standard su"]
+      },
+      stackNote: "Kotlin + Rust + C++20 · GPL-3.0",
+      screenshots: [
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/AegisBox/main/docs/assets/screenshots/linux-light.png",
+          tab: { zh: "Linux 宿主机", en: "Linux Host" },
+          caption: { zh: "Linux 宿主机管理（浅色）：多发行版一键创建、还原点与桌面/终端直达", en: "Linux hosts (Light): multi-distro management, restore points & desktop launch" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/AegisBox/main/docs/assets/screenshots/linux-dark.png",
+          tab: { zh: "深色模式", en: "Dark Mode" },
+          caption: { zh: "Linux 宿主机管理（深色）：Material 3 动态配色与实时资源状态", en: "Linux hosts (Dark): clean Material 3 layout & live host status" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/AegisBox/main/docs/assets/screenshots/containers-light.png",
+          tab: { zh: "OCI 容器", en: "Containers" },
+          caption: { zh: "原生 OCI 容器与 compose.yaml 多服务编排，无需 dockerd", en: "Native OCI containers & compose.yaml stacks without dockerd" }
+        },
+        {
+          url: "https://raw.githubusercontent.com/BeingNoAbility/AegisBox/main/docs/assets/screenshots/settings-light.png",
+          tab: { zh: "安全与设置", en: "Settings" },
+          caption: { zh: "内核隔离级别、代理网络、存储防爆盘哨兵与图形渲染轨配置", en: "Kernel isolation level, VPN proxy bridge, storage guard & GPU tracks" }
+        }
+      ],
+      links: [
+        {
+          primary: true,
+          url: "https://github.com/BeingNoAbility/AegisBox/releases",
+          label: { zh: "下载 APK", en: "Download APK" }
+        },
+        {
+          primary: false,
+          url: "https://github.com/BeingNoAbility/AegisBox",
+          label: { zh: "GitHub", en: "GitHub" }
+        }
+      ]
+    },
+    {
+      id: "reldock",
+      stampNo: "NO.08",
+      name: "RelDock",
+      version: "Live",
+      category: "homelab",
+      logo: "assets/logos/reldock.svg",
+      badge: { zh: "软件工作台", en: "App Dock" },
+      friendlyPlatforms: {
+        zh: "网页直用 · 四端官方包 · 一键 Fork",
+        en: "Web App · 4 OSes · 1-Click Fork"
+      },
+      summary: {
+        zh: "严格零成本、可一键 Fork 的跨平台开源软件工作台：直连四端官方安装包、供应链哈希核验、10ms 版本雷达与换机导出。",
+        en: "Zero-cost forkable GitHub Pages open-source app workbench with verified official installers, 10ms version radar & stack exporters."
+      },
+      highlights: {
+        zh: [
+          "顶部显式设备与架构切换，直连 Win / Mac / Android / Linux 最合适单一官方安装包；已收录 59 款精选开源软件与 4 套场景装机包，支持平替词检索与简易/专业双模式",
+          "三档供应链透明校验（Homebrew / Scoop 跨源 SHA-256 互证 + 构建溯源）与异常冻结哨兵：一旦检测仓库易主、哈希篡改或体积暴增立即冻结下载",
+          "「我的软件」开页 ~10ms 本地完成版本雷达比对，一键导出 UniGetUI .ubundle、Brewfile、WinGet、Scoop、Flatpak 与 Obtainium 换机清单，并可 3 步零配置 Fork 自建"
+        ],
+        en: [
+          "Explicit OS & Arch switcher highlights the single best official installer across Win / Mac / Android / Linux for 59 curated FOSS apps & 4 starter packs, with Simple & Pro modes",
+          "3-tier supply-chain verification (cross-registry SHA-256 checks & attestations) plus anomaly freeze sentinel halting hijacked repos, altered hashes, or suspicious size spikes",
+          "~10ms local version radar in My Apps with 1-click export to UniGetUI .ubundle, Brewfile, WinGet, Scoop, Flatpak & Obtainium — fork and self-host on GitHub Pages at $0/mo"
+        ]
+      },
+      platforms: {
+        zh: ["纯静态网页工作台", "Win / Mac / Android / Linux 装机"],
+        en: ["Pure GitHub Pages Web App", "Win / Mac / Android / Linux"]
+      },
+      stackNote: "TypeScript + Astro 5 · MIT",
+      links: [
+        {
+          primary: true,
+          url: "https://beingnoability.github.io/RelDock/",
+          label: { zh: "打开工作台", en: "Open Workbench" }
+        },
+        {
+          primary: false,
+          url: "https://github.com/BeingNoAbility/RelDock",
+          label: { zh: "GitHub", en: "GitHub" }
+        }
+      ]
+    },
+    {
+      id: "webrtc-gateway",
+      stampNo: "NO.09",
       stampPink: true,
       name: "WebRTC-Gateway",
       version: "v5.1.0",
@@ -531,16 +707,17 @@
       "hero.eyebrow": "晴空邮局 · Lv.0 无能力者的手搓明信片",
       "hero.titleLead": "你好呀，欢迎来到我的",
       "hero.titleGrad": "手搓软件小窝",
-      "hero.lede": "ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS 与装机真正在用的小工具一个个捏顺手、寄给你免费开源。",
+      "hero.lede": "ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS、随身/手机 Linux 与开源装机真正在用的小工具一个个捏顺手、寄给你免费开源。",
       "trait.1": "本地优先 · 拒绝云账号",
       "trait.2": "桌面 / 手机 / TV 各自顺手",
       "trait.3": "能点一下绝不敲十行命令",
       "atelier.kicker": "SKY POST · POSTCARD",
-      "atelier.from": "FROM: Lv.0 小窝 · 7 款小物",
+      "atelier.from": "FROM: Lv.0 小窝 · 9 款小物",
       "vn.speaker": "Dear Visitor ♡",
       "vn.poke": "戳猫",
       "quick.label": "免装直玩",
       "quick.mpvhub": "mpvhub 插件商店",
+      "quick.reldock": "RelDock 开源软件工作台",
       "quick.gfl": "GoForLinux 配方屋",
       "quick.olgDemo": "OpenList-Glass 试衣间",
       "quick.olgGen": "两行代码生成器",
@@ -549,7 +726,7 @@
       "projects.sub": "点任意明信片的「截图 & 详情」查看完整亮点与真机界面",
       "filter.all": "全部",
       "filter.media": "追番影音",
-      "filter.homelab": "NAS 装机",
+      "filter.homelab": "NAS · 系统",
       "filter.connect": "连回家",
       "card.details": "看详情",
       "card.detailsShots": "截图 & 详情",
@@ -562,29 +739,30 @@
       "detail.prev": "上一张",
       "detail.next": "下一张",
       "footer.copy": "BeingNoAbility 的晴空小窝 · 愿你今天也用上干净顺手的好工具",
-      "footer.sponsor": "请喝奶茶 ♡"
+      "footer.afdian": "爱发电 ♡"
     },
     en: {
       "page.title": "BeingNoAbility's Sky Postcard Atelier ✦ Local-First Indie Tools",
       "brand.lvl": "LV.0",
       "nav.webTools": "Web Demos",
       "nav.projects": "Postcards",
-      "nav.sponsor": "Buy Me Boba ♡",
+      "nav.sponsor": "Ko-fi ♡",
       "theme.toggle": "Switch Sky / Starlight theme",
       "mascot.pokeAria": "Poke the lazy sleeping cat on the NAS",
       "hero.eyebrow": "Sky Post · Lv.0 Indie Maker's Postcards",
       "hero.titleLead": "Hey! Welcome to my",
       "hero.titleGrad": "Cozy App Lab",
-      "hero.lede": "I go by BeingNoAbility (Lv.0). Tired of bloated suites, forced cloud logins, and cramped TV/mobile UIs — so I craft calm, local-first open-source tools I use at home daily.",
+      "hero.lede": "I go by BeingNoAbility (Lv.0). Tired of bloated suites, forced cloud logins, and cramped multi-device UIs — so I craft calm, local-first open-source tools for media, NAS, Linux & FOSS workflows.",
       "trait.1": "Local-First · No Cloud",
       "trait.2": "Native PC, Phone & TV",
       "trait.3": "1-Click Over CLI",
       "atelier.kicker": "SKY POST · POSTCARD",
-      "atelier.from": "FROM: Lv.0 Atelier · 7 Apps",
+      "atelier.from": "FROM: Lv.0 Atelier · 9 Apps",
       "vn.speaker": "Dear Visitor ♡",
       "vn.poke": "Poke",
       "quick.label": "Try in Browser",
       "quick.mpvhub": "mpvhub Plugins",
+      "quick.reldock": "RelDock App Dock",
       "quick.gfl": "GoForLinux Recipes",
       "quick.olgDemo": "OpenList-Glass Demo",
       "quick.olgGen": "2-Line Generator",
@@ -593,7 +771,7 @@
       "projects.sub": "Click UI & Details on any postcard for highlights & real screenshots",
       "filter.all": "All",
       "filter.media": "Anime & Media",
-      "filter.homelab": "NAS & Linux",
+      "filter.homelab": "NAS & Systems",
       "filter.connect": "Connect Home",
       "card.details": "Details",
       "card.detailsShots": "UI & Details",
@@ -606,7 +784,7 @@
       "detail.prev": "Previous screenshot",
       "detail.next": "Next screenshot",
       "footer.copy": "BeingNoAbility's Sky Postcard Atelier · Hope you find something comfy today",
-      "footer.sponsor": "Buy Me Boba ♡"
+      "footer.afdian": "Afdian ♡"
     }
   };
 
@@ -1046,6 +1224,14 @@
     var mascotBtn = document.getElementById("mascot-btn");
     if (mascotBtn) {
       mascotBtn.setAttribute("aria-label", dict["mascot.pokeAria"]);
+    }
+
+    var navSponsor = document.getElementById("nav-sponsor");
+    if (navSponsor) {
+      navSponsor.setAttribute(
+        "href",
+        currentLang === "en" ? "https://ko-fi.com/beingnoability" : "https://afdian.com/a/BeingNoAbility"
+      );
     }
 
     renderFilterLabels();

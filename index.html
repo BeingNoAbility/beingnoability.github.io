@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#151e33" media="(prefers-color-scheme: dark)" />
     <meta
       name="description"
-      content="BeingNoAbility 的晴空手搓小窝 — 宅家折腾影音追番、NAS 与随身 Linux 的 7 款本地优先开源小工具：mpvhub、UvU-Player、Orbis、OpenList-Glass、PoolDeck、GoForLinux、WebRTC-Gateway。"
+      content="BeingNoAbility 的晴空手搓小窝 — 宅家折腾影音追番、NAS、随身与手机 Linux 及开源装机的 9 款本地优先开源小工具：mpvhub、UvU-Player、Orbis、OpenList-Glass、PoolDeck、GoForLinux、AegisBox、RelDock、WebRTC-Gateway。"
     />
     <link rel="canonical" href="https://beingnoability.github.io/" />
 
@@ -19,7 +19,7 @@
     <meta property="og:title" content="BeingNoAbility 的手搓小窝 ✦ 晴空明信片小物铺" />
     <meta
       property="og:description"
-      content="宅家折腾影音追番、NAS 与随身 Linux 时打磨出的 7 款本地优先开源小工具，支持网页直接玩 Demo 与插件商店。"
+      content="宅家折腾影音追番、NAS、随身与手机 Linux 时打磨出的 9 款本地优先开源小工具，支持网页直接玩 Demo、软件工作台与插件商店。"
     />
     <meta property="og:image" content="https://beingnoability.github.io/assets/og-card.png" />
     <meta property="og:image:width" content="1200" />
@@ -31,7 +31,7 @@
     <meta name="twitter:title" content="BeingNoAbility's Sky Postcard Atelier ✦ Local-First Indie Tools" />
     <meta
       name="twitter:description"
-      content="7 calm, local-first open-source tools for mpv, anime/media, home NAS, portable Linux, and zero-client P2P access."
+      content="9 calm, local-first open-source tools for mpv, anime/media, home NAS, portable & mobile Linux, verified FOSS discovery, and zero-client P2P access."
     />
     <meta name="twitter:image" content="https://beingnoability.github.io/assets/og-card.png" />
 
@@ -70,7 +70,7 @@
         <nav class="nav-links" aria-label="Primary">
           <a href="#quick-launch" data-i18n="nav.webTools">免装直玩</a>
           <a href="#projects" data-i18n="nav.projects">小物明信片</a>
-          <a class="nav-boba" href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="nav.sponsor">请喝奶茶 ♡</a>
+          <a class="nav-boba" id="nav-sponsor" href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="nav.sponsor">请喝奶茶 ♡</a>
         </nav>
 
         <div class="topbar-controls">
@@ -115,7 +115,7 @@
             </h1>
 
             <p class="hero-lede" data-i18n="hero.lede">
-              ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS 与装机真正在用的小工具一个个捏顺手、寄给你免费开源。
+              ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS、随身/手机 Linux 与开源装机真正在用的小工具一个个捏顺手、寄给你免费开源。
             </p>
 
             <div class="trait-tags">
@@ -150,7 +150,7 @@
               <div class="atelier-top">
                 <div class="atelier-meta">
                   <div class="atelier-kicker" data-i18n="atelier.kicker">SKY POST · POSTCARD</div>
-                  <div class="atelier-from" data-i18n="atelier.from">FROM: Lv.0 小窝 · 7 款小物</div>
+                  <div class="atelier-from" data-i18n="atelier.from">FROM: Lv.0 小窝 · 9 款小物</div>
                 </div>
 
                 <!-- Circular Postmark & Wavy Lines + Real Perforated Cat-Paw Stamp Button -->
@@ -314,6 +314,10 @@
                   <span data-i18n="quick.mpvhub">mpvhub 插件商店</span>
                   <span class="quick-arrow" aria-hidden="true">↗</span>
                 </a>
+                <a class="quick-key" href="https://beingnoability.github.io/RelDock/" target="_blank" rel="noopener">
+                  <span data-i18n="quick.reldock">RelDock 开源软件工作台</span>
+                  <span class="quick-arrow" aria-hidden="true">↗</span>
+                </a>
                 <a class="quick-key" href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">
                   <span data-i18n="quick.gfl">GoForLinux 配方屋</span>
                   <span class="quick-arrow" aria-hidden="true">↗</span>
@@ -368,8 +372,11 @@
           <a href="https://beingnoability.github.io/OpenList-Glass/" target="_blank" rel="noopener">OpenList-Glass</a>
           <a href="https://github.com/BeingNoAbility/PoolDeck" target="_blank" rel="noopener">PoolDeck</a>
           <a href="https://beingnoability.github.io/GoForLinux/" target="_blank" rel="noopener">GoForLinux</a>
+          <a href="https://github.com/BeingNoAbility/AegisBox" target="_blank" rel="noopener">AegisBox</a>
+          <a href="https://beingnoability.github.io/RelDock/" target="_blank" rel="noopener">RelDock</a>
           <a href="https://github.com/BeingNoAbility/WebRTC-Gateway" target="_blank" rel="noopener">WebRTC-Gateway</a>
-          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="footer.sponsor">请喝奶茶 ♡</a>
+          <a href="https://afdian.com/a/BeingNoAbility" target="_blank" rel="noopener" data-i18n="footer.afdian">爱发电 ♡</a>
+          <a href="https://ko-fi.com/beingnoability" target="_blank" rel="noopener">Ko-fi ♡</a>
         </div>
       </div>
     </footer>

@@ -1,15 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
   <defs>
-    <linearGradient id="bg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0F172A"/>
-      <stop offset="1" stop-color="#1E293B"/>
+    <linearGradient id="gfl-bg" x1="468" y1="36" x2="44" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="0.52" stop-color="#0E7C73"/>
+      <stop offset="1" stop-color="#084C47"/>
     </linearGradient>
-    <linearGradient id="accent" x1="128" y1="144" x2="392" y2="368" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#6366F1"/>
-    </linearGradient>
+    <radialGradient id="gfl-spark-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F97316" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bg)" stroke="#334155" stroke-width="12"/>
-  <path d="M156 184L244 256L156 328" stroke="url(#accent)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="268" y1="328" x2="364" y2="328" stroke="#38BDF8" stroke-width="40" stroke-linecap="round"/>
+  <!-- Squircle container + subtle studio inner rim -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#gfl-bg)"/>
+  <rect x="40" y="40" width="432" height="432" rx="98" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="3.5"/>
+  <!-- Launchpad G: unified geometric G monogram launching seamlessly into a 45 deg arrow -->
+  <path
+    d="M 248 132 A 136 136 0 1 0 384 268 H 272.04 L 344 196.04 V 232 H 378 V 138 H 284 V 172 H 319.96 L 248 243.96 V 302 H 344.17 A 102 102 0 1 1 248 166 Z"
+    fill="#FFFFFF"
+  />
+  <!-- Warm Ubuntu amber-orange launch spark -->
+  <circle cx="412" cy="104" r="40" fill="url(#gfl-spark-glow)"/>
+  <circle cx="412" cy="104" r="18" fill="#F97316"/>
 </svg>

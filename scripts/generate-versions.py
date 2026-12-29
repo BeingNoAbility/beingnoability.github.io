@@ -21,23 +21,27 @@ PROJECTS = [
     {"id": "openlist-glass", "repo": "OpenList-Glass", "source": "package"},
     {"id": "pooldeck", "repo": "PoolDeck", "source": "release"},
     {"id": "goforlinux", "repo": "GoForLinux", "source": "release-semver"},
+    {"id": "aegisbox", "repo": "AegisBox", "source": "release"},
+    {"id": "reldock", "repo": "RelDock", "source": "release-or-static", "default": "Live"},
     {"id": "webrtc-gateway", "repo": "WebRTC-Gateway", "source": "release"},
     {"id": "webrtc-gateway-gui", "repo": "WebRTC-Gateway-GUI", "source": "release"},
 ]
 
 FALLBACK_VERSIONS = {
-    "mpvhub": "v1.2.1",
-    "uvu-player": "v1.2.0",
-    "orbis": "v3.1.4",
+    "mpvhub": "v1.4.1",
+    "uvu-player": "v1.3.1",
+    "orbis": "v3.2.1",
     "openlist-glass": "v1.2.0",
     "pooldeck": "v1.7.3",
-    "goforlinux": "v1.0.0-rc.6",
+    "goforlinux": "v1.0.0",
+    "aegisbox": "v1.1.2",
+    "reldock": "Live",
     "webrtc-gateway": "v5.1.0",
     "webrtc-gateway-gui": "v1.8.0",
 }
 
 
-def github_get_json(url: str) -> object | None:
+def github_get_json(url: str, *, quiet_404: bool = False) -> object | None:
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "beingnoability-pages-builder",
@@ -50,6 +54,11 @@ def github_get_json(url: str) -> object | None:
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
             return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        if quiet_404 and exc.code == 404:
+            return None
+        print(f"[warn] Failed to fetch {url}: {exc}", file=sys.stderr)
+        return None
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
         print(f"[warn] Failed to fetch {url}: {exc}", file=sys.stderr)
         return None
@@ -99,6 +108,14 @@ def fetch_version(project: dict[str, str]) -> str | None:
                 if re.match(r"^v\d", tag):
                     return tag
         return None
+
+    if source == "release-or-static":
+        data = github_get_json(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest", quiet_404=True)
+        if isinstance(data, dict):
+            tag = str(data.get("tag_name", "")).strip()
+            if tag:
+                return tag
+        return project.get("default")
 
     data = github_get_json(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest")
     if isinstance(data, dict):
