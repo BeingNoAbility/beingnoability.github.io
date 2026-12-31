@@ -183,14 +183,14 @@
     <!-- ================= LEFT POSTCARD TYPOGRAPHY & SOFT 6:3:1 TAGS ================= -->
     <rect x="44" y="38" width="248" height="26" rx="8" fill="#FFFFFF" stroke="#9ACCF8" stroke-width="1.3" stroke-dasharray="4 3"/>
     <circle cx="59" cy="51" r="4" fill="#F48AB8"/>
-    <text x="71" y="55.2" fill="#2D6FB3" font-family="ui-rounded, 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="11.8" font-weight="800">晴空邮局 · Lv.0 无能力者的手搓小窝</text>
+    <text x="71" y="55.2" fill="#2D6FB3" font-family="ui-rounded, 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="11.8" font-weight="800">晴空小邮筒 · Lv.0 软绵绵开源手账</text>
 
     <text x="44" y="110" font-family="ui-rounded, 'Hiragino Maru Gothic ProN', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="35" font-weight="900">
       <tspan fill="#304769">Hi, I'm </tspan><tspan fill="#55A7F4">BeingNo</tspan><tspan fill="#F48AB8">Ability</tspan>
     </text>
 
-    <text x="44" y="146" fill="#375175" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="14.8" font-weight="700">名为「无能力者」，遇到不顺手的软件就会忍不住自己搓一个。</text>
-    <text x="44" y="170" fill="#647DA2" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12.8" font-weight="600">宅家折腾影音追番、NAS 与装机 · 拒绝强制云账号，偏爱干净顺手的小工具。</text>
+    <text x="44" y="146" fill="#375175" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="14.8" font-weight="700">名为「无能力者」，遇到不顺手的软件就会忍不住自己揉一个～</text>
+    <text x="44" y="170" fill="#647DA2" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12.8" font-weight="600">宅家追番、撸 NAS、折腾 Linux 与装机 · 拒绝云账号，偏爱软乎顺手的小家伙。</text>
 
     <!-- 3 Soft Sky-Dominant Postcard Tags (60:30:8:2) -->
     <g transform="translate(44, 196)" font-family="ui-rounded, 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif" font-size="12" font-weight="800">
@@ -210,7 +210,7 @@
         <ellipse cx="13.1" cy="7.5" rx="1.25" ry="1.75" transform="rotate(26 13.1 7.5)"/>
         <path d="M8 7.8 C5.8 7.8 4.2 9.4 4.2 11.3 C4.2 12.7 5.3 13.8 6.6 13.8 C7.3 13.8 7.6 13.4 8 13.4 C8.4 13.4 8.7 13.8 9.4 13.8 C10.7 13.8 11.8 12.7 11.8 11.3 C11.8 9.4 10.2 7.8 8 7.8 Z"/>
       </g>
-      <text x="292" y="18.2" fill="#2D6FB3">懒人友好派</text>
+      <text x="292" y="18.2" fill="#2D6FB3">懒人点点派</text>
     </g>
   </g>
 

@@ -5,26 +5,26 @@
 
   var QUOTES = {
     zh: [
-      "名字叫「无能力者 (Lv.0)」，没有超能力，只能靠一行行手搓代码通关日常啦。",
-      "唔姆……NAS 顶上暖呼呼的最适合睡懒觉了，戳醒我就顺手逛逛下面的明信片小工具吧～",
-      "NAS 里的番剧和漫画囤得比看得还快……松鼠党应该都懂这种安全感吧！",
-      "能用两行代码换上好看皮肤的事，绝不让你重装整个服务端 (｀・ω・´)",
-      "原版 mpv 很好用，就是手改配置太折腾——干脆给它配个可视化面板和插件商店。",
-      "把原生 Linux 桌面和容器安全塞进主力机，还不碰相册、卸载不留痕，折腾党安心多了。",
-      "深夜改完最后一个小细节、看着界面丝滑跑起来的感觉，爽感不亚于单抽出金 ✦",
-      "这里每款工具都是我自己每天在用的，哪里不顺手我自己第一个受不了。",
-      "有好玩的脑洞或者抓到了野生 Bug？随时来 GitHub 拍拍我，看到都会回～"
+      "名字叫「无能力者 (Lv.0)」，没有超能力，只能窝在电脑前一行行把小工具搓得软乎顺手啦～",
+      "喵呜…小铃铛响啦！NAS 顶上暖烘烘的，既然把我戳醒了，就去挑一张喜欢的明信片带走嘛 (´｡• ω •｡`)",
+      "NAS 里的番剧和漫画越囤越多……松鼠党应该都懂这种满满当当的安全感吧！",
+      "能悄悄贴两行小代码换好看皮肤的事，才不舍得让你重装整个服务端呢 (｀・ω・´)",
+      "原版 mpv 很好用，就是手改配置太折腾啦——干脆给它搭个软乎面板和插件小铺！",
+      "在主力机里搭个超乖的原生 Linux 和容器小窝，不碰相册、卸载连灰都不留，折腾起来超安心～",
+      "深夜修完最后一个小细节、看着界面丝滑跑起来的瞬间，快乐完全不亚于单抽出金 ✦",
+      "这里每只小家伙都是我自己每天在用的，哪里不贴手我自己第一个受不了！",
+      "有好玩的脑洞或者抓到了野生小 Bug？随时来 GitHub 拍拍我，看到都会回哒～"
     ],
     en: [
-      "Named 'BeingNoAbility (Lv.0)' — no superpowers here, just crafting cozy tools to clear daily life.",
-      "Mmh… the warm NAS top is prime nap territory! Since you poked me awake, go peek at the postcards below~",
-      "My NAS anime backlog grows way faster than I can watch it... fellow data hoarders understand that peace of mind!",
-      "If 2 lines of code can give your cloud drive a glass makeover, nobody should have to reinstall a server (｀・ω・´)",
-      "Stock mpv is awesome, just tedious to configure by hand — so I built a cozy control center and plugin store for it.",
-      "Running a native Linux desktop & OCI containers on a daily phone without touching photos or leaving clutter feels awesome.",
+      "Named 'BeingNoAbility (Lv.0)' — zero superpowers here, just gently crafting comfy daily tools line by line~",
+      "Mrow… my little bell rang! The NAS top is so toasty, since you booped me awake go grab a postcard below~ (´｡• ω •｡`)",
+      "My NAS anime backlog grows way faster than I can watch it... fellow data hoarders know that cozy peace of mind!",
+      "If 2 tiny lines of code can give your drive a sparkly makeover, nobody should suffer a server reinstall (｀・ω・´)",
+      "Stock mpv is awesome, just scary to configure by hand — so I built a cozy panel and plugin shop for it!",
+      "A super well-behaved native Linux + container nook on your phone that never peeks at photos and leaves zero dust~",
       "Squashing that last 2 AM UI stutter hits with the exact same dopamine rush as pulling an SSR ✦",
-      "Every app here is something I actually use at home every day — if it's annoying, I'm the first victim.",
-      "Got a fun idea or spotted a wild bug? Come say hi on GitHub anytime!"
+      "Every little app here is something I use at home daily — if it's clunky, I'm the very first victim!",
+      "Got a fun idea or spotted a wild little bug? Come boop me on GitHub anytime!"
     ]
   };
 
@@ -36,14 +36,14 @@
       version: "v1.4.1",
       category: "media",
       logo: "assets/logos/mpvhub.svg",
-      badge: { zh: "插件商店", en: "32 Plugins" },
+      badge: { zh: "插件小铺", en: "Plugin Shop" },
       friendlyPlatforms: {
         zh: "电脑三端 · 手机扫码遥控",
         en: "Win / Mac / Linux · QR Phone Remote"
       },
       summary: {
-        zh: "原版 mpv 的可视化控制中心、签名插件/着色器商店、快捷键管理与手机扫码遥控。",
-        en: "Visual control center, signed plugin & shader store, keybindings manager, and QR phone remote for stock mpv."
+        zh: "不用再对着黑框手改 mpv.conf 啦！滑滑按钮调画质、逛 32 款签名插件铺，躺床上拿手机扫码就能切集～",
+        en: "No more hand-editing scary mpv.conf files! Slide knobs for quality, browse 32 signed plugins & pilot playback from bed by phone~"
       },
       highlights: {
         zh: [
@@ -92,7 +92,7 @@
         {
           primary: true,
           url: "https://beingnoability.github.io/mpvhub-registry/",
-          label: { zh: "逛插件商店", en: "Plugin Store" }
+          label: { zh: "逛插件铺", en: "Visit Shop" }
         },
         {
           primary: false,
@@ -119,8 +119,8 @@
         en: "Android Phone · Android TV"
       },
       summary: {
-        zh: "无海报墙、直来直去的 Android / TV 目录视频播放器，可选配弹幕与 Bangumi 评论插件。",
-        en: "Clean, no-bloat Android & Android TV folder video player with optional Danmaku & Bangumi comments."
+        zh: "干干净净不抢戏的安卓 / 电视目录小播放器，点开文件夹就能看，追番时再把弹幕和 Bangumi 剧评接进来！",
+        en: "A sweet, quiet Android & TV folder player that skips poster clutter — pop in Danmaku & Bangumi episode chats whenever you want!"
       },
       highlights: {
         zh: [
@@ -171,7 +171,7 @@
         {
           primary: true,
           url: "https://github.com/BeingNoAbility/UvU-Player/releases",
-          label: { zh: "下载 APK", en: "Download APK" }
+          label: { zh: "抱走 APK", en: "Grab APK" }
         },
         {
           primary: false,
@@ -193,8 +193,8 @@
         en: "Desktop · Mobile · Android TV"
       },
       summary: {
-        zh: "全能三端 OpenList / WebDAV 管家：电脑双栏、手机单手、TV 海报墙影院与压缩包漫画直翻。",
-        en: "Multi-screen OpenList & WebDAV media hub: dual-pane desktop, one-hand mobile & TV poster cinema."
+        zh: "把 OpenList / WebDAV 变成三端小影院：电脑双栏、手机单手刷、电视铺满海报墙，压缩包漫画免解压直接翻页～",
+        en: "Turns OpenList & WebDAV into a comfy 3-screen cinema: dual-pane PC, one-hand phone, TV poster wall & instant zipped manga~"
       },
       highlights: {
         zh: [
@@ -239,7 +239,7 @@
         {
           primary: true,
           url: "https://github.com/BeingNoAbility/Orbis/releases",
-          label: { zh: "下载安装包", en: "Download" }
+          label: { zh: "带回家", en: "Take Home" }
         },
         {
           primary: false,
@@ -255,14 +255,14 @@
       version: "v1.2.0",
       category: "media",
       logo: "assets/logos/openlist-glass.svg",
-      badge: { zh: "两行换肤", en: "2-Line UI" },
+      badge: { zh: "两行换装", en: "2-Line Skin" },
       friendlyPlatforms: {
         zh: "网页即装即用 · 全端自适应",
         en: "2-Line Web Plugin · Mobile & Desktop PWA"
       },
       summary: {
-        zh: "后台贴 2 行代码免改服务端，自动换上苹果 / 安卓 / Win11 毛玻璃皮肤。",
-        en: "Paste 2 lines with zero server edits to dress OpenList in adaptive Apple, Material 3, or Fluent skins."
+        zh: "悄悄贴上 2 行小代码，不惊动服务端，网盘立马按你的苹果 / 安卓 / Win11 设备换上通透毛玻璃新皮肤！",
+        en: "Tuck in 2 tiny lines without waking your server and watch your cloud drive slip into frosty Apple, Material 3, or Win11 outfits!"
       },
       highlights: {
         zh: [
@@ -307,7 +307,7 @@
         {
           primary: true,
           url: "https://beingnoability.github.io/OpenList-Glass/demo/",
-          label: { zh: "在线试衣间", en: "Live Demo" }
+          label: { zh: "进换装间", en: "Dress-Up" }
         },
         {
           primary: false,
@@ -328,14 +328,14 @@
       version: "v1.7.3",
       category: "homelab",
       logo: "assets/logos/pooldeck.svg",
-      badge: { zh: "说人话NAS", en: "TrueNAS" },
+      badge: { zh: "暖心NAS", en: "Sweet NAS" },
       friendlyPlatforms: {
         zh: "电脑三端 · Android 手机",
         en: "Win / Mac / Linux · Android"
       },
       summary: {
-        zh: "说人话的本地 TrueNAS 25.10+ 面板：可视化硬盘仓、3-2-1 备份、改前预览与一键只读锁。",
-        en: "Calm, local-first TrueNAS 25.10+ deck with visual drive bays, 3-2-1 backup, previews & read-only lock."
+        zh: "给 TrueNAS 戴上软乎乎的翻译帽：硬盘温度和 3-2-1 备份像家电面板一样好懂，点下只读锁就不怕手滑啦～",
+        en: "Puts a cozy translator hat on TrueNAS: drive temps & 3-2-1 backups look clear as home appliances, plus a slip-proof Read-Only Lock~"
       },
       highlights: {
         zh: [
@@ -408,14 +408,14 @@
       version: "v1.0.0",
       category: "homelab",
       logo: "assets/logos/goforlinux.svg",
-      badge: { zh: "点奶茶装机", en: "Linux USB" },
+      badge: { zh: "奶茶装机", en: "Boba USB" },
       friendlyPlatforms: {
         zh: "网页配方屋 · 桌面 & CLI",
         en: "Web Recipe Shop · Desktop & CLI"
       },
       summary: {
-        zh: "装机前实时预览桌面风格、预配驱动与常用软件，一键做出 Ubuntu 26.04 启动盘或随身移动固态 Linux To Go。",
-        en: "Live-preview desktop styles and pre-pack drivers & apps before flashing an Ubuntu 26.04 USB or portable Linux To Go SSD."
+        zh: "装机也能像点奶茶选配料！刷盘前先看桌面长啥样，一键烤出 Ubuntu 26.04 启动盘或随身固态小电脑～",
+        en: "Build Linux like ordering boba! Peek at your desktop first, pick toppings & drivers, then bake an Ubuntu 26.04 USB or pocket SSD~"
       },
       highlights: {
         zh: [
@@ -472,7 +472,7 @@
         {
           primary: true,
           url: "https://beingnoability.github.io/GoForLinux/",
-          label: { zh: "网页捏配方", en: "Recipe Shop" }
+          label: { zh: "调个配方", en: "Mix Recipe" }
         },
         {
           primary: false,
@@ -493,14 +493,14 @@
       version: "v1.1.2",
       category: "homelab",
       logo: "assets/logos/aegisbox.svg",
-      badge: { zh: "手机Linux", en: "Linux & OCI" },
+      badge: { zh: "乖巧Linux", en: "Cozy Linux" },
       friendlyPlatforms: {
-        zh: "Android 13–16+ · KernelSU Root",
+        zh: "Android 13–16+ · KernelSU",
         en: "Android 13–16+ · KernelSU Root"
       },
       summary: {
-        zh: "在 KernelSU Root 的安卓手机上运行原生 Linux 桌面与 OCI 容器——彻底隔离、零内核侵入、卸载 100% 无痕。",
-        en: "Run native Linux desktops & OCI containers on KernelSU-rooted Android — strict isolation, zero kernel mods & traceless uninstall."
+        zh: "在 KernelSU 手机里搭一个超乖的原生 Linux + 容器小窝：不改内核、不偷看相册，不想用了卸载连灰都不留！",
+        en: "A super well-behaved native Linux + container nook inside KernelSU Android: zero kernel pokes, never peeks at photos, leaves zero dust!"
       },
       highlights: {
         zh: [
@@ -545,7 +545,7 @@
         {
           primary: true,
           url: "https://github.com/BeingNoAbility/AegisBox/releases",
-          label: { zh: "下载 APK", en: "Download APK" }
+          label: { zh: "抱走 APK", en: "Grab APK" }
         },
         {
           primary: false,
@@ -561,14 +561,14 @@
       version: "Live",
       category: "homelab",
       logo: "assets/logos/reldock.svg",
-      badge: { zh: "软件工作台", en: "App Dock" },
+      badge: { zh: "软件货架", en: "App Shelf" },
       friendlyPlatforms: {
-        zh: "网页直用 · 四端官方包 · 一键 Fork",
+        zh: "网页直用 · 四端包 · 可 Fork",
         en: "Web App · 4 OSes · 1-Click Fork"
       },
       summary: {
-        zh: "严格零成本、可一键 Fork 的跨平台开源软件工作台：直连四端官方安装包、供应链哈希核验、10ms 版本雷达与换机导出。",
-        en: "Zero-cost forkable GitHub Pages open-source app workbench with verified official installers, 10ms version radar & stack exporters."
+        zh: "零花钱还能一键 Fork 的开源软件小货架：四端官方包都过防伪体检，10ms 查新版，换机清单一键揣进兜里～",
+        en: "A free forkable open-source goodie shelf: safety-checked installers for 4 OSes, 10ms version radar & pocketable new-PC lists~"
       },
       highlights: {
         zh: [
@@ -591,7 +591,7 @@
         {
           primary: true,
           url: "https://beingnoability.github.io/RelDock/",
-          label: { zh: "打开工作台", en: "Open Workbench" }
+          label: { zh: "逛逛货架", en: "Browse Shelf" }
         },
         {
           primary: false,
@@ -612,18 +612,18 @@
       category: "connect",
       logo: "assets/logos/webrtc-gateway.svg",
       guiLogo: "assets/logos/webrtc-gateway-gui.svg",
-      badge: { zh: "免装连回家", en: "Zero-VPN" },
+      badge: { zh: "溜回家里", en: "Sneak Home" },
       friendlyPlatforms: {
-        zh: "普通浏览器点开即连 · 全平台服务端",
+        zh: "浏览器点开即连 · 全平台服务",
         en: "Any Modern Browser · Cross-Platform"
       },
       summary: {
-        zh: "发条链接即可用普通浏览器 P2P 加密直连家里 NAS / 本地 AI（Ollama、ComfyUI），访客免装 VPN 与客户端。",
-        en: "Zero-client P2P browser access to your home NAS or local AI (Ollama / ComfyUI) — friends just click a link."
+        zh: "甩条链接给朋友，普通浏览器点开就能加密溜回你家 NAS 和本地 AI（Ollama、ComfyUI），免装 VPN；还配了傻瓜桌面小开关！",
+        en: "Toss a friend a plain link to sneak straight into your home NAS or local AI (Ollama / ComfyUI) via browser — zero VPNs, plus a friendly desktop switch!"
       },
       guiSummary: {
-        zh: "告别命令行的官方跨平台桌面开关：内置核心与常用服务预设、实时 TX/RX 曲线、单文件直传及扫码分享小账本。",
-        en: "Official desktop companion: bundles core binary, Ollama/Jellyfin/NAS presets, live TX/RX charts, single-file share & QR ledger."
+        zh: "给不想碰黑框框的你准备的官方桌面小面板：点几下选好服务，还能看实时速度波浪线、发单文件和扫码收链接～",
+        en: "A gentle desktop switchboard for folks who hate terminals: presets, live speed squiggles, quick file drop & QR passbook~"
       },
       highlights: {
         zh: [
@@ -697,93 +697,93 @@
 
   var I18N = {
     zh: {
-      "page.title": "BeingNoAbility 的手搓小窝 ✦ 晴空开源小物铺",
+      "page.title": "BeingNoAbility 的晴空手搓小窝 ✦ 懒猫开源手账",
       "brand.lvl": "LV.0",
-      "nav.webTools": "免装直玩",
-      "nav.projects": "小物明信片",
-      "nav.sponsor": "请喝奶茶 ♡",
+      "nav.webTools": "免装试玩",
+      "nav.projects": "明信片摊",
+      "nav.sponsor": "投喂奶茶 ♡",
       "theme.toggle": "切换晴空 / 星夜模式",
-      "mascot.pokeAria": "戳一戳趴在 NAS 上睡懒觉的猫猫",
-      "hero.eyebrow": "晴空邮局 · Lv.0 无能力者的手搓明信片",
-      "hero.titleLead": "你好呀，欢迎来到我的",
-      "hero.titleGrad": "手搓软件小窝",
-      "hero.lede": "ID 叫 BeingNoAbility（无能力者）。受不了臃肿全家桶、强制云账号和反人类多端界面，于是把平时宅家折腾影音追番、NAS、随身/手机 Linux 与开源装机真正在用的小工具一个个捏顺手、寄给你免费开源。",
-      "trait.1": "本地优先 · 拒绝云账号",
-      "trait.2": "桌面 / 手机 / TV 各自顺手",
-      "trait.3": "能点一下绝不敲十行命令",
-      "atelier.kicker": "SKY POST · POSTCARD",
-      "atelier.from": "FROM: Lv.0 小窝 · 9 款小物",
-      "vn.speaker": "Dear Visitor ♡",
-      "vn.poke": "戳猫",
-      "quick.label": "免装直玩",
-      "quick.mpvhub": "mpvhub 插件商店",
-      "quick.reldock": "RelDock 开源软件工作台",
+      "mascot.pokeAria": "戳醒趴在 NAS 上睡懒觉的小猫",
+      "hero.eyebrow": "晴空小邮筒 · Lv.0 软绵绵开源手账",
+      "hero.titleLead": "嗨呀，欢迎钻进我的",
+      "hero.titleGrad": "晴空手搓小窝",
+      "hero.lede": "我是 BeingNoAbility（Lv.0 无能力者）～讨厌乱弹窗的全家桶和烦人云账号，平时宅家追番、撸 NAS、给手机和 U 盘装 Linux 时，顺手把趁手的小家伙们都捏得圆润好用、免费开源分享给你！",
+      "trait.1": "乖乖本地跑 · 零云账号",
+      "trait.2": "电脑手机电视都贴手",
+      "trait.3": "点点按钮就好啦",
+      "atelier.kicker": "SKY POST · CAT DIARY",
+      "atelier.from": "FROM: 暖呼呼猫窝 · 9 只小物",
+      "vn.speaker": "趴在 NAS 上的猫 ♡",
+      "vn.poke": "戳醒我",
+      "quick.label": "点开就能玩",
+      "quick.mpvhub": "mpvhub 插件小铺",
+      "quick.reldock": "RelDock 软件货架",
       "quick.gfl": "GoForLinux 配方屋",
-      "quick.olgDemo": "OpenList-Glass 试衣间",
-      "quick.olgGen": "两行代码生成器",
-      "quick.wrtc": "连回家配置助手",
-      "projects.title": "小物明信片",
-      "projects.sub": "点任意明信片的「截图 & 详情」查看完整亮点与真机界面",
-      "filter.all": "全部",
+      "quick.olgDemo": "OpenList-Glass 换装间",
+      "quick.olgGen": "两行换肤生成",
+      "quick.wrtc": "连回家小助手",
+      "projects.title": "小物明信片摊",
+      "projects.sub": "点任意卡片的「看图 & 详情」，偷看每个小家伙的真机模样～",
+      "filter.all": "全都看",
       "filter.media": "追番影音",
-      "filter.homelab": "NAS · 系统",
+      "filter.homelab": "NAS · 折腾",
       "filter.connect": "连回家",
       "card.details": "看详情",
-      "card.detailsShots": "截图 & 详情",
-      "gui.note": "♡ 附赠小信笺 · 官方懒人桌面开关",
+      "card.detailsShots": "看图 & 详情",
+      "gui.note": "♡ 贴心附赠 · 怕敲命令专用的小开关",
       "gui.download": "下载懒人桌面版",
       "gui.repo": "GUI 仓库",
-      "detail.badgeSuffix": "晴空明信片详情",
-      "detail.highlights": "核心亮点",
+      "detail.badgeSuffix": "明信片手账",
+      "detail.highlights": "亮点笔记",
       "detail.close": "关闭详情",
       "detail.prev": "上一张",
       "detail.next": "下一张",
-      "footer.copy": "BeingNoAbility 的晴空小窝 · 愿你今天也用上干净顺手的好工具",
+      "footer.copy": "BeingNoAbility 的晴空小窝 · 愿你今天也被干净可爱的好工具治愈 ♡",
       "footer.afdian": "爱发电 ♡"
     },
     en: {
-      "page.title": "BeingNoAbility's Sky Postcard Atelier ✦ Local-First Indie Tools",
+      "page.title": "BeingNoAbility's Fluffy App Hideout ✦ Sleepy Cat Journal",
       "brand.lvl": "LV.0",
-      "nav.webTools": "Web Demos",
+      "nav.webTools": "Play Live",
       "nav.projects": "Postcards",
       "nav.sponsor": "Ko-fi ♡",
       "theme.toggle": "Switch Sky / Starlight theme",
-      "mascot.pokeAria": "Poke the lazy sleeping cat on the NAS",
-      "hero.eyebrow": "Sky Post · Lv.0 Indie Maker's Postcards",
-      "hero.titleLead": "Hey! Welcome to my",
-      "hero.titleGrad": "Cozy App Lab",
-      "hero.lede": "I go by BeingNoAbility (Lv.0). Tired of bloated suites, forced cloud logins, and cramped multi-device UIs — so I craft calm, local-first open-source tools for media, NAS, Linux & FOSS workflows.",
-      "trait.1": "Local-First · No Cloud",
-      "trait.2": "Native PC, Phone & TV",
-      "trait.3": "1-Click Over CLI",
-      "atelier.kicker": "SKY POST · POSTCARD",
-      "atelier.from": "FROM: Lv.0 Atelier · 9 Apps",
-      "vn.speaker": "Dear Visitor ♡",
-      "vn.poke": "Poke",
-      "quick.label": "Try in Browser",
-      "quick.mpvhub": "mpvhub Plugins",
-      "quick.reldock": "RelDock App Dock",
+      "mascot.pokeAria": "Boop the sleepy cat napping on the NAS",
+      "hero.eyebrow": "Sky Mailbox · Lv.0 Fluffy Open-Source Diary",
+      "hero.titleLead": "Hihi! Come curl up in my",
+      "hero.titleGrad": "Fluffy App Hideout",
+      "hero.lede": "I'm BeingNoAbility (Lv.0)~ Not a fan of noisy suites or nagging cloud logins, so I squish all 9 local-first apps I use for anime, NAS & Linux into comfy, free open-source goodies for you!",
+      "trait.1": "Cozy Local · No Login",
+      "trait.2": "Comfy on Every Screen",
+      "trait.3": "Tap Buttons, Skip CLI",
+      "atelier.kicker": "SKY POST · CAT DIARY",
+      "atelier.from": "FROM: Warm NAS Nap · 9 Apps",
+      "vn.speaker": "Sleepy NAS Cat ♡",
+      "vn.poke": "Boop",
+      "quick.label": "Click & Play",
+      "quick.mpvhub": "mpvhub Store",
+      "quick.reldock": "RelDock Shelf",
       "quick.gfl": "GoForLinux Recipes",
       "quick.olgDemo": "OpenList-Glass Demo",
-      "quick.olgGen": "2-Line Generator",
-      "quick.wrtc": "WebRTC Config",
-      "projects.title": "App Postcards",
-      "projects.sub": "Click UI & Details on any postcard for highlights & real screenshots",
+      "quick.olgGen": "2-Line Skin",
+      "quick.wrtc": "WebRTC Helper",
+      "projects.title": "Postcard Stand",
+      "projects.sub": "Tap Peek & Info on any card to see real screenshots and cute little details~",
       "filter.all": "All",
       "filter.media": "Anime & Media",
-      "filter.homelab": "NAS & Systems",
-      "filter.connect": "Connect Home",
-      "card.details": "Details",
-      "card.detailsShots": "UI & Details",
-      "gui.note": "♡ Enclosed Note · Official Desktop Switchboard",
+      "filter.homelab": "NAS & Tinkering",
+      "filter.connect": "Tunnel Home",
+      "card.details": "Info",
+      "card.detailsShots": "Peek & Info",
+      "gui.note": "♡ Sweet Bonus · Friendly Desktop Switch",
       "gui.download": "Download Desktop GUI",
       "gui.repo": "GUI Repo",
-      "detail.badgeSuffix": "SKY POSTCARD",
+      "detail.badgeSuffix": "CAT POSTCARD",
       "detail.highlights": "Highlights",
       "detail.close": "Close details",
       "detail.prev": "Previous screenshot",
       "detail.next": "Next screenshot",
-      "footer.copy": "BeingNoAbility's Sky Postcard Atelier · Hope you find something comfy today",
+      "footer.copy": "BeingNoAbility's Fluffy Hideout · Hope a tidy little tool brightens your day ♡",
       "footer.afdian": "Afdian ♡"
     }
   };
@@ -818,7 +818,7 @@
 
   function formatQuoteHtml(text) {
     var escaped = escapeHtml("「" + text + "」");
-    return escaped.replace(/(\(｀・ω・´\)|\(｡･ω･｡\)ﾉ♡)/g, '<span class="nowrap">$1</span>');
+    return escaped.replace(/(\(｀・ω・´\)|\(｡･ω･｡\)ﾉ♡|\(´｡• ω •｡`\))/g, '<span class="nowrap">$1</span>');
   }
 
   function renderQuote() {
